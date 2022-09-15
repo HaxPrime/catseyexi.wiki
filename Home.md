@@ -1,5 +1,5 @@
 # Zeni Notorious Monsters
-Tier three and tier four monsters are customized. All are immune to sleep, lullaby, bind, gravity and, silence. All have rage timers. Each monster is weak to at least one element. These fights are balanced for twelve to eighteen players. Some will require alternative strategies and precise gameplay.
+Tier three and tier four monsters are customized. All are immune to bind, gravity, lullaby, silence, sleep and, slow. All are susceptible to stun and paralyze. All have rage timers. Each monster is weak to at least one element. These fights are balanced for twelve to eighteen players. Some will require alternative strategies and precise gameplay.
 ### Armed Gears
 Uses mighty strikes every two minutes.  
 Weak to ice element.  
@@ -36,6 +36,7 @@ Rages after thirty minutes.
 Uses benediction once at twenty five percent health.  
 Occasional MP drain on attack that can not be removed.  
 Blaze spikes that can not be removed.  
+Absorbs fire elemental damage.  
 Weak to ice element.  
 Weak to thunder element.    
 Rages after thirty minutes.  
@@ -48,4 +49,35 @@ Weak to light element.
 Weak to dark element.   
 Absorbs water elemental damage.  
 Rages after thirty minutes.
-
+### Experimental Lamia
+Uses eagle eye shot at one hundred, seventy five, fifty and, twenty five percent health.  
+Will summon two helpers.  
+Occasional enwater that can not be removed.  
+Absorbs water elemental damage.  
+Weak to thunder element.  
+Rages after thirty minutes.
+### Nuhn
+Uses hundred fists at one hundred, seventy five, fifty and, twenty five percent health.  
+Occasional endrain that can not be removed.  
+Absorbs water elemental damage.  
+Weak to wind element.  
+Enwater that can not be removed.  
+Rages after thirty minutes.  
+### Tinnin
+Uses mighty strikes every two minutes.  
+Absorbs water elemental damage.  
+Weak to earth element.  
+Weak to thunder element.  
+Rages after sixty minutes.  
+### Sarameya
+Uses chain spell at ninety, seventy, fifty, thirty and, ten percent health.  
+Absorbs fire elemental damage.  
+Weak to water elemental damage.  
+Occasional additional effect of poison.  
+Powerful health regen effect while blaze spikes is active.  
+Rages after sixty minutes. 
+### Tyger
+Absorbs thunder elemental damage.  
+Weak to earth element.  
+Weak to ice element.  
+Rages after sixty minutes. 
