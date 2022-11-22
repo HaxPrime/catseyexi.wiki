@@ -368,64 +368,57 @@ Values not listed below are unchanged from their origin.
 </details>
 
 ### Great Katana
-<details><summary>  </summary>
+<details><summary> Tachi: Gecko </summary>
 
-* 
-* 
-* 
-* 
+* Adjusted FTP mod.
+* Raised STR mod.
+* Raised ATK mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.ftp100 = 1.5625`   | `params.ftp100 = 1.75` | 
+|  `params.ftp300 = 2.5`  | `params.ftp300 = 2.0`   |   
+| `params.str_wsc = 0.75`  | `params.str_wsc = 1.0`      |   
+|  `params.atk100 = 2`      |   `params.atk100 = 2.2` |                                     
+|       `params.atk200 = 2`                                   |  `params.atk200 = 2.2`                       |
+|     `params.atk300 = 2`                     |                      `params.atk300 = 2.2`           |
 
 </details>
-<details><summary>  </summary>
+<details><summary> Tachi: Kasha </summary>
 
-* 
-* 
-* 
-* 
+* Raise FTP mod.
+* Adjusted STR mod.
+* Raise ATK mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.ftp100 = 1.56`   | `params.ftp100 = 2` | 
+|  `params.ftp200 = 1.88`  | `params.ftp200 = 2.6875`   |   
+| `params.ftp300 = 2.5`  | `params.ftp300 = 4.125`      |   
+|  `params.str_wsc = 0.75`      |   `params.str_wsc = 0.5` |                                     
+|       `params.atk100 = 1.5`                                   |  `params.atk100 = 1.65`                       |
+|     `params.atk200 = 1.5`                     |                      `params.atk200 = 1.65`           |
+|      `params.atk300 = 1.5`                   |       `params.atk300 = 1.65`                       |
 
 </details>
-<details><summary>  </summary>
+<details><summary> Tachi: Rana </summary>
 
-* 
-* 
-* 
-* 
+* Raised FTP mod.
+* Raised STR mod.
+* Raised ACC mod.
+* Raised ATK mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.ftp100 = 1`   | `params.ftp100 = 2` | 
+|  `params.ftp200 = 1`  | `params.ftp200 = 2`   |   
+| `params.ftp300 = 1`  | `params.ftp300 = 2`      |   
+|  `params.str_wsc = 0.35`      |   `params.str_wsc = 0.8` |                                     
+|       `params.acc100 = 0.8`                                   |  `params.acc100 = 1.0`                       |
+|     `params.acc200 = 0.9`                     |                      `params.acc200 = 1.0`           |
+|      `params.atk100 = 1`                   |       `params.atk100 = 1.175`                       |
+|  `params.atk200 = 1`  |  `params.atk200 = 1.175`  |
+|  `params.atk300 = 1`  | `params.atk300 = 1.175`
 
 </details>
 <details><summary>  </summary>
