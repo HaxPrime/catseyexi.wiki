@@ -725,64 +725,35 @@ Values not listed below are unchanged from their origin.
 </details>
 
 ### Polearm
-<details><summary>  </summary>
+<details><summary> Geirskogul </summary>
 
-* 
-* 
-* 
-* 
+* Adjust FTP mods.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.ftp100 = 3`   | `params.ftp100 = 2.8` | 
+|  `params.ftp200 = 3`  | `params.ftp200 = 2.8`   |   
+| `params.ftp300 = 3`  | `params.ftp300 = 2.8`      |   
 
 </details>
-<details><summary>  </summary>
+<details><summary> Skewer </summary>
 
-* 
-* 
-* 
-* 
+* Adjust ATK mod. 
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.atk100 = 1`   | `params.atk100 = 0.8` | 
+|  `params.atk200 = 1`  | `params.atk200 = 0.8`   |   
+| `params.atk300 = 1`  | `params.atk300 = 0.8`      |   
 
 </details>
-<details><summary>  </summary>
+<details><summary> Stardiver </summary>
 
-* 
-* 
-* 
-* 
+* Adjust STR formula.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.str_wsc = player:getMerit(xi.merit.STARDIVER) * 0.17`   | `params.str_wsc = player:getMerit(xi.merit.POLEARM) * 0.040` | 
 
 </details>
 <details><summary>  </summary>
