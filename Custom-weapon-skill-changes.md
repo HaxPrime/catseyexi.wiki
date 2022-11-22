@@ -421,24 +421,13 @@ Values not listed below are unchanged from their origin.
 |  `params.atk300 = 1`  | `params.atk300 = 1.175`
 
 </details>
-<details><summary>  </summary>
+<details><summary> Tachi: Shoha </summary>
 
-* 
-* 
-* 
-* 
+* Adjusted STR mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.str_wsc = 0.17`   | `params.str_wsc = 0.0 + (player:getMerit(xi.merit.STR) * 0.11)` | 
 
 </details>
 
@@ -590,86 +579,68 @@ Values not listed below are unchanged from their origin.
 </details>
 
 ### Katana
-<details><summary>  </summary>
+<details><summary> Blade: Jin </summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
-
-</details>
-<details><summary>  </summary>
-
-* 
-* 
-* 
-* 
+* Raised STR mod.
+* Raised DEX mod.
+* Raised CRIT mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.str_wsc = 0.3`   | `params.str_wsc = 0.4` | 
+|  `params.dex_wsc = 0.3`  | `params.dex_wsc = 0.4`   |   
+| `params.crit100 = 0.1`  | `params.crit100 = 0.15`      |   
 
 </details>
-<details><summary>  </summary>
+<details><summary> Blade: Kamu </summary>
 
-* 
-* 
-* 
-* 
+* Raised STR mod.
+* Raised INT mod.
+* Raised ATK mod.
+
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.str_wsc = 0.5`   | `params.str_wsc = 0.6` | 
+|  `params.int_wsc = 0.5`  | `params.int_wsc = 0.6`   |   
+| `params.atk100 = 1.3`  | `params.atk100 = 1.75`      |   
+|  `params.atk200 = 1.3`      |   `params.atk200 = 1.75` |                                     
+|       `params.atk300 = 1.3`                                   |  `params.atk300 = 1.75`                       |
 
 </details>
-<details><summary>  </summary>
+<details><summary> Blade: Metsu </summary>
 
-* 
-* 
-* 
-* 
+* Raised DEX mod.
+* Raised ATK mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+|  `params.dex_wsc = 0.6`   | `params.dex_wsc = 0.8` | 
+|  `params.atk100 = 1`  | `params.atk100 = 1.25`   |   
+| `params.atk200 = 1`  | `params.atk200 = 1.25`      |   
+|  `params.atk300 = 1`      |   `params.atk300 = 1.25` |                                     
 
 </details>
+<details><summary> Blade: Shun </summary>
+
+* Raised DEX mod.
+
+| Old       | New          | 
+| ------------- |:-------------:| 
+|  `params.dex_wsc = player:getMerit(xi.merit.BLADE_SHUN) * 0.17`   | `params.dex_wsc = player:getMerit(xi.merit.DEX) * 0.1` | 
+
+</details>
+<details><summary> Blade: Ten </summary>
+
+* Raised FTP mod.
+
+| Old       | New          | 
+| ------------- |:-------------:| 
+|  `params.ftp100 = 2.5`   | `params.ftp100 = 3.5` | 
+|  `params.ftp100 = 2.75`   | `params.ftp100 = 9.5` | 
+|  `params.ftp100 = 3`  | `params.ftp100 = 12.5`   |   
+</details>
+
 
 ### Marksmanship
 <details><summary>  </summary>
