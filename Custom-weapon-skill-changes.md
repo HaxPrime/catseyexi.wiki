@@ -756,26 +756,6 @@ Values not listed below are unchanged from their origin.
 |  `params.str_wsc = player:getMerit(xi.merit.STARDIVER) * 0.17`   | `params.str_wsc = player:getMerit(xi.merit.POLEARM) * 0.040` | 
 
 </details>
-<details><summary>  </summary>
-
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
-
-</details>
 
 ### Scythe
 <details><summary>  </summary>
