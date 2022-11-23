@@ -1,5 +1,9 @@
 # Custom weapon skill changes 
 Values not listed below are unchanged from their origin.  
+Adoulin weapon skill changes are **NOT** live on CatsEyeXI.  
+You can find the rest of the weapon skill formulas here;  
+https://github.com/CatsAndBoats/catseyexi/tree/mods/scripts/globals/weaponskills
+
 ### Archery
 <details><summary> Apex Arrow </summary> 
 
