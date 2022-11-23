@@ -3,23 +3,11 @@ Values not listed below are unchanged from their origin.
 ### Archery
 <details><summary> Apex Arrow </summary> 
 
- * Raised FTP mod. 
- * Raised STR mod. 
- * Raised ATK mod. 
- * Removed accuracy penalty. "Accuracy varies with TP" 
+ * Adjusted AGI mod. 
 
 | Old       | New          | 
 | ------------- |:-------------:| 
-|  `params.ftp100 = 1.25`   | `params.ftp100 = 1.75` | 
-|  `params.ftp200 = 1.25`  | `params.ftp200 = 1.75`   |   
-| `params.ftp300 = 1.25`  | `params.ftp300 = 1.75`      |   
-|  `params.str_wsc = 0.5`      |   `params.str_wsc = 1.2` |                                     
-|       `params.acc100 = 0.8`                                   |  `params.acc100 = 1.0`                       |
-|     `params.acc200 = 0.9`                     |                      `params.acc200 = 1.0`           |
-|      `params.atk100 = 1.0`                   |       `params.atk100 = 1.1`                       |
-|  `params.atk200 = 1.0`  |  `params.atk200 = 1.1`  |
-|  `params.atk300 = 1.0`  | `params.atk300 = 1.1`
-
+|  `params.agi_wsc = 0.0 + (player:getMerit(xi.merit.APEX_ARROW) * 0.17)`      |   `params.agi_wsc = .98` |                                     
 
 </details>
 <details><summary> Empyreal Arrow </summary>
@@ -368,7 +356,7 @@ Values not listed below are unchanged from their origin.
 </details>
 
 ### Great Katana
-<details><summary> Tachi: Gecko </summary>
+<details><summary> Tachi: Geckko </summary>
 
 * Adjusted FTP mod.
 * Raised STR mod.
@@ -377,6 +365,7 @@ Values not listed below are unchanged from their origin.
 | Old       | New          | 
 | ------------- |:-------------:| 
 |  `params.ftp100 = 1.5625`   | `params.ftp100 = 1.75` | 
+| `params.ftp200 = 1.88` | `params.ftp200 = 1.88` |
 |  `params.ftp300 = 2.5`  | `params.ftp300 = 2.0`   |   
 | `params.str_wsc = 0.75`  | `params.str_wsc = 1.0`      |   
 |  `params.atk100 = 2`      |   `params.atk100 = 2.2` |                                     
@@ -416,6 +405,7 @@ Values not listed below are unchanged from their origin.
 |  `params.str_wsc = 0.35`      |   `params.str_wsc = 0.8` |                                     
 |       `params.acc100 = 0.8`                                   |  `params.acc100 = 1.0`                       |
 |     `params.acc200 = 0.9`                     |                      `params.acc200 = 1.0`           |
+| `params.acc300 = 1` | `params.acc300 = 1` |
 |      `params.atk100 = 1`                   |       `params.atk100 = 1.175`                       |
 |  `params.atk200 = 1`  |  `params.atk200 = 1.175`  |
 |  `params.atk300 = 1`  | `params.atk300 = 1.175`
@@ -424,6 +414,7 @@ Values not listed below are unchanged from their origin.
 <details><summary> Tachi: Shoha </summary>
 
 * Adjusted STR mod.
+* Merits into strength attribute modify this weaponskill. Up to ten upgraded levels of strength. 
 
 | Old       | New          | 
 | ------------- |:-------------:| 
@@ -624,6 +615,7 @@ Values not listed below are unchanged from their origin.
 <details><summary> Blade: Shun </summary>
 
 * Raised DEX mod.
+* Merits into dexterity attribute modify this weaponskill. Up to ten upgraded levels of dexterity. 
 
 | Old       | New          | 
 | ------------- |:-------------:| 
@@ -728,12 +720,14 @@ Values not listed below are unchanged from their origin.
 <details><summary> Geirskogul </summary>
 
 * Adjust FTP mods.
+* AGI mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
 |  `params.ftp100 = 3`   | `params.ftp100 = 2.8` | 
 |  `params.ftp200 = 3`  | `params.ftp200 = 2.8`   |   
 | `params.ftp300 = 3`  | `params.ftp300 = 2.8`      |   
+| `params.agi_wsc = 0.6` | `params.agi_wsc = 0.6` |
 
 </details>
 <details><summary> Skewer </summary>
@@ -860,13 +854,15 @@ Values not listed below are unchanged from their origin.
 * Raised FTP mod.
 * Raised INT mod.
 * Raised ATK mod.
+* CHR mod.
 
 | Old       | New          | 
 | ------------- |:-------------:| 
 |  `params.ftp100 = 3`   | `params.ftp100 = 3.2` | 
 |  `params.ftp200 = 3`  | `params.ftp200 = 3.2`   |   
 | `params.ftp300 = 3` | `params.ftp300 = 3.2` |
-|  `params.int_wsc = 0.0`      |   `params.int_wsc = 1.3` |                                   
+|  `params.int_wsc = 0.0`      |   `params.int_wsc = 1.3` |    
+| `params.chr_wsc = 0.6` | `params.chr_wsc = 0.6` |                               
 |      `params.atk100 = 1`                   |       `params.atk100 = 1.5`                       |
 |  `params.atk200 = 1`  |  `params.atk200 = 1.5`  |
 |  `params.atk300 = 1`  | `params.atk300 = 1.5`
@@ -894,6 +890,7 @@ Values not listed below are unchanged from their origin.
 | ------------- |:-------------:| 
 |  `params.ftp100 = 2`   | `params.ftp100 = 3` | 
 |  `params.ftp200 = 2.5`  | `params.ftp200 = 3`   |   
+| `params.ftp300 = 3` | `params.ftp300 = 3` |
 |  `params.mnd_wsc = 0.5`      |   `params.mnd_wsc = 1` |  
 | `params.str_wsc = 0.3` | `params.str_wsc = 0.8` |                                   
 |      `params.atk100 = 1`                   |       `params.atk100 = 1.5`                       |
