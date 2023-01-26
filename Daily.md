@@ -33,7 +33,7 @@ Kinetic units are awarded to the player upon completion of a daily quest. These 
 <details><summary> Reward Table, click to open </summary>             
 
 
-|  **Kinetic Units**  | **REWARD**       |    **TITLE REQUIRED**         |
+|  **KINETIC UNITS**  | **REWARD**       |    **TITLE REQUIRED**         |
 | ------------- |:-------------:| 	:-------------:|
 |	700      | Vile Elixir               |                           |
 |   800      | Battledore                |                           |
