@@ -90,7 +90,7 @@ Obsidian Fragments are awarded to the player upon completion of a daily quest. T
 |   3000     | Nomad Cap                 |                           |
 |   3000     | Trumpet Shell             |                           |
 |   3000     | Cobalt Ore                |                           |
-|   3000     | Wolfram Ingot             |                           |
+|   3000     | Wolfram Steel             |                           |
 |   4500     | Amir Puggaree             |                           |
 |   4500     | Amir Korazin              |                           |
 |   4500     | Amir Kolluks              |                           |
