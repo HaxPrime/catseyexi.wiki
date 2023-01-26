@@ -25,7 +25,8 @@ Speak with one of the five goblin npcs in Lower Jeuno (H-8) to take on the daily
 Kinetic units are awarded to the player upon completion of a daily quest. These can be exchanged with Gronk in Lower Jeuno (H-8). To obtain endgame reward items you must have cleared that content before and obtained the title granted. 
 
 |  **REWARD**  | **TITLE**       |  
-| ------------- |:-------------:| 	
+| :-------------: |:-------------:| 	
+|  Apoc Nigh   | `Breaker of the Chains`|
 |	COP rings     | `Averter of the Apocalypse`          |
 | Divine Might earrings| `Pentacide Perpetrator`|
 
@@ -195,10 +196,10 @@ Kinetic units are awarded to the player upon completion of a daily quest. These 
 |   10500    | Raja's Ring               |`Averter of the Apocalypse`|
 |   10500    | Tamas Ring                |`Averter of the Apocalypse`|
 |   10500    | Sattva Ring               |`Averter of the Apocalypse`|
-|   10500    | Static Earring            |                           |
-|   10500    | Magnetic Earring          |                           |
-|   10500    | Hollow Earring            |                           |
-|   10500    | Ethereal Earring          |                           |
+|   10500    | Static Earring            |`Breaker of the Chains`    |
+|   10500    | Magnetic Earring          |`Breaker of the Chains`    |
+|   10500    | Hollow Earring            |`Breaker of the Chains`    |
+|   10500    | Ethereal Earring          |`Breaker of the Chains`    |
 |   10500    | Knight's Earring          |`Pentacide Perpetrator`    |
 |   10500    | Abyssal Earring           |`Pentacide Perpetrator`    |
 |   10500    | Beastly Earring           |`Pentacide Perpetrator`    |
