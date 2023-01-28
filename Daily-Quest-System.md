@@ -17,6 +17,24 @@ Speak with one of the five goblin npcs in Lower Jeuno (H-8) to take on the daily
 |  Saltlik |  400 Obsidian Fragments  | Kill a random NM from a random zone |
 |  Beetrix  | 500 Obsidian Fragments | Trade a certain R/Ex item obtained from a random zone |
 
+### Dificulty
+
+---
+The objectives assigned by the goblins vary in difficulty from very easy to incredible tough. It's not a guarantee you will complete all five quests everyday. 
+
+
+* Fishstix may send you to dungeons filled with dangerous enemies. 
+* Murdoc can ask for monster kills that have few spawns or long repops.
+* Mistrix can assign you objectives that require guild key items. 
+* Saltlik can assign you powerful and rare notorious monsters to hunt. 
+* Beetrix can ask for very rare items.
+
+### Reset Option
+
+---
+If you find the objective assigned to you too difficult you now have the option to reset the requested objective. 
+ Trade the goblin exactly 50,000 gil and the objective will change. You can reset each goblin three times per vana day. Once you complete the quest it can not be reset further. After three resets it can not be reset further.
+
 ### Rewards
 
 ---
