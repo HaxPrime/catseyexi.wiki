@@ -38,8 +38,11 @@ If you find the objective assigned to you too difficult you now have the option 
 ### Tracking Progress
 
 ---
-You can view your daily quest progress and objectives with the custom player command   
-`!playercommandhere`
+You can view your daily quest progress for Murdoc with the custom player command:    
+`!dailykills`    
+
+![image](https://user-images.githubusercontent.com/108164867/215296402-84e55b9c-9ca3-4270-aba4-7722f81ae29d.png)    
+
 
 ### Rewards
 
