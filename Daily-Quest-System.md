@@ -33,7 +33,7 @@ The objectives assigned by the goblins vary in difficulty from very easy to incr
 
 ---
 If you find the objective assigned to you too difficult you now have the option to reset the requested objective. 
- Trade the goblin exactly 50,000 gil and the objective will change. You can reset each goblin three times per vana day. Once you complete the quest it can not be reset further. After three resets it can not be reset further.
+ Trade the goblin exactly 50,000 gil and the objective will change. You can only use the reset three times per vana day. Your three resets apply to all five goblins together. Once you complete the quest it can not be reset further. After three resets it can not be reset further.
 
 ### Tracking Progress
 
