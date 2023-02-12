@@ -16,7 +16,11 @@ CatsEyeXI is using boosted rates as a quality of life adjustment.
 
 There is no crafting myth active here. Your cardinal direction, day of the week, or weather active will have **ZERO** impact on the final results.  
 
-You can skill up 11 levels over the items natural cap.
+You can skill up 11 levels over the items natural cap.  
+
+Lastsynth works, here's a useful macro.  
+![image](https://user-images.githubusercontent.com/108164867/218290909-b939850c-a22f-4d5f-bc8e-2e5ffbaabdf2.png)
+
 
 ### Crafting bonus items  
 In addition to guild point purchased items, the following items are also available.
