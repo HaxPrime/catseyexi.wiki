@@ -37,9 +37,16 @@ In addition to guild point purchased items, the following items are also availab
 
 ### Crafting Torques
 These can found in treasure caskets inside dungeons while completing grounds of valor objectives.
-|  **ITEM**      | **OBTAINED FROM**   | **NOTES**|
-| ------------- |:-------------:|    :-------------:               |
-| ![image](https://user-images.githubusercontent.com/108164867/218288841-6203fb67-cc12-4e78-95b4-e35b9a7eadd2.png)  | [Login campaign](https://github.com/CatsAndBoats/catseyexi/wiki/Login-Campaigns) | |
+|  **ITEM**      | **OBTAINED FROM**|
+| ------------- |    :-------------:|
+| ![image](https://user-images.githubusercontent.com/108164867/218293775-00660cc4-8f74-4770-910a-e4bfcbec4544.png)	 | Ve'Lugannon Palace |
+| ![image](https://user-images.githubusercontent.com/108164867/218293823-69f06ae5-bc21-4e3f-8088-c306187e0839.png)       | Temple of Uggalepih |
+| ![image](https://user-images.githubusercontent.com/108164867/218293838-9e9b57cf-72ad-4736-9a73-efb9fb4842ac.png)       | The Boyahda Tree|
+| ![image](https://user-images.githubusercontent.com/108164867/218293846-341f2fb1-29c8-4e1c-b4ea-03e4ee477597.png)       | Gustav Tunnel|
+| ![image](https://user-images.githubusercontent.com/108164867/218293857-d278d9e6-70bd-443b-a522-bf2e5b5eb40d.png)       | Den of Rancor|
+| ![image](https://user-images.githubusercontent.com/108164867/218293867-4550d336-6b6d-45df-a829-1d9b3a19ef31.png)       | Ifrit's Cauldron |
+| ![image](https://user-images.githubusercontent.com/108164867/218293873-623ea421-2e70-4e24-9ed6-d29d78c1593b.png)       | Quicksand Caves|
+| ![image](https://user-images.githubusercontent.com/108164867/218293884-c09016e5-5298-475d-a961-eccfc0739dd7.png)       | The Shrine of Ru'Avitau  |
 
 ### header
 ---
