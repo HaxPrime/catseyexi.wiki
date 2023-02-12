@@ -41,33 +41,6 @@ These can found in treasure caskets inside dungeons while completing grounds of 
 | ------------- |:-------------:|    :-------------:               |
 | ![image](https://user-images.githubusercontent.com/108164867/218288841-6203fb67-cc12-4e78-95b4-e35b9a7eadd2.png)  | [Login campaign](https://github.com/CatsAndBoats/catseyexi/wiki/Login-Campaigns) | |
 
-### Dificulty
-
+### header
 ---
-The objectives assigned by the goblins vary in difficulty from very easy to incredible tough. It's not a guarantee you will complete all five quests everyday. 
 
-
-* Fishstix may send you to dungeons filled with dangerous enemies. 
-* Murdoc can ask for monster kills that have few spawns or long repops.
-* Mistrix can assign you objectives that require guild key items. 
-* Saltlik can assign you powerful and rare notorious monsters to hunt. 
-* Beetrix can ask for very rare items.
-
-### Reset Option
-
----
-If you find the objective assigned to you too difficult you now have the option to reset the requested objective. 
- Trade the goblin exactly 50,000 gil and the objective will change. You can only use the reset three times per vana day. Your three resets apply to all five goblins together. Once you complete the quest it can not be reset further. After three resets it can not be reset further.
-
-### Tracking Progress
-
----
-You can view your daily quest progress for Murdoc with the custom player command:    
-`!dailykills`    
-
-![image](https://user-images.githubusercontent.com/108164867/215296402-84e55b9c-9ca3-4270-aba4-7722f81ae29d.png)    
-
-
-### Rewards
-
----
