@@ -33,7 +33,13 @@ In addition to guild point purchased items, the following items are also availab
 | ![image](https://user-images.githubusercontent.com/108164867/218288986-e7f61874-f61c-4925-8a4c-d5597f15ee79.png) | [Login campaign](https://github.com/CatsAndBoats/catseyexi/wiki/Login-Campaigns) | |
 | ![image](https://user-images.githubusercontent.com/108164867/218289000-6936d282-c169-441e-b4a3-a25de9c88009.png) | [Custom quest!](https://github.com/CatsAndBoats/catseyexi/wiki/Kupo-Shield) | |
 | ![image](https://user-images.githubusercontent.com/108164867/218289033-aa944b13-f3ad-4e5f-b7ea-e90711ced9d3.png) | [Login campaign](https://github.com/CatsAndBoats/catseyexi/wiki/Login-Campaigns) | |
-| ![image](https://user-images.githubusercontent.com/108164867/218289059-d9cdfdd3-234a-4751-b991-1b4c4f5671b9.png) | [Login campaign](https://github.com/CatsAndBoats/catseyexi/wiki/Login-Campaigns) | Synth skill gain +25% |
+| ![image](https://user-images.githubusercontent.com/108164867/218289059-d9cdfdd3-234a-4751-b991-1b4c4f5671b9.png) | [Login campaign](https://github.com/CatsAndBoats/catseyexi/wiki/Login-Campaigns) | Synth skill gain +25% |  
+
+### Crafting Torques
+These can found in treasure caskets inside dungeons while completing grounds of valor objectives.
+|  **ITEM**      | **OBTAINED FROM**   | **NOTES**|
+| ------------- |:-------------:|    :-------------:               |
+| ![image](https://user-images.githubusercontent.com/108164867/218288841-6203fb67-cc12-4e78-95b4-e35b9a7eadd2.png)  | [Login campaign](https://github.com/CatsAndBoats/catseyexi/wiki/Login-Campaigns) | |
 
 ### Dificulty
 
