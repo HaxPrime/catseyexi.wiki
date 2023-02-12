@@ -3,7 +3,7 @@
 
 Welcome to the CatsEyeXI crafting guide! This will guide will review some basics and provide an optimal skill up path for each craft.
 
-### General information
+### General Information
 
 ---
 CatsEyeXI is using boosted rates as a quality of life adjustment.
@@ -22,7 +22,7 @@ Lastsynth works, here's a useful macro.
 ![image](https://user-images.githubusercontent.com/108164867/218290909-b939850c-a22f-4d5f-bc8e-2e5ffbaabdf2.png)
 
 
-### Crafting bonus items  
+### Crafting Bonus Items  
 In addition to guild point purchased items, the following items are also available.
 
 |  **ITEM**      | **OBTAINED FROM**   | **NOTES**|
@@ -62,4 +62,14 @@ Mega moglification is available after placing a crafting stall in your moghouse.
 |![image](https://user-images.githubusercontent.com/108164867/218314909-590f4fde-34f1-47cf-a625-ba8caeb48cb1.png)|   Water Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Fastwater Fishing Rod, Fishermen's Emblem |
 |![image](https://user-images.githubusercontent.com/108164867/218314950-e67ac1b6-8bb6-4a26-b178-d02dc3ef4a58.png)|Light Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Phrygian Gold Ingot, Goldsmiths' Emblem |
 |![image](https://user-images.githubusercontent.com/108164867/218314984-65f2048e-429d-4a07-8518-2e2ca7b460cc.png)|Ice Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Manticore Leather, Tanners' Emblem   |
-|![image](https://user-images.githubusercontent.com/108164867/218315020-028fb3aa-e0be-4533-93fb-bfec1e8c2e61.png)|Earth Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Twill Damask, Weavers' Emblem      |
+|![image](https://user-images.githubusercontent.com/108164867/218315020-028fb3aa-e0be-4533-93fb-bfec1e8c2e61.png)|Earth Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Twill Damask, Weavers' Emblem      |  
+
+### Crafting Food
+---  
+
+### Garbagio
+---  
+
+### Recipes
+---  
+
