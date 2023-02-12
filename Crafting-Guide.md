@@ -73,7 +73,7 @@ Mega moglification is available after placing a crafting stall in your moghouse.
 |![image](https://user-images.githubusercontent.com/108164867/218342905-70471c00-e48d-4d26-9f85-b2a78f822af0.png)|Crafted|                   |
 |![image](https://user-images.githubusercontent.com/108164867/218342725-44da5f97-7702-4ecf-8101-ba910174a272.png)|[Curio vendor moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)|                   |
 |![image](https://user-images.githubusercontent.com/108164867/218342771-a5b5b426-2592-4a95-b7ad-44bd9c407e15.png)|[Curio vendor moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)|                   |
-|![image](https://user-images.githubusercontent.com/108164867/218343076-1643334b-7704-4f33-9ddd-4a3ade6f0122.png)|Crafted|Kitron can be found from harvesting in Wajoam Woodlands or Bhaflau Thickets.|
+|![image](https://user-images.githubusercontent.com/108164867/218343076-1643334b-7704-4f33-9ddd-4a3ade6f0122.png)|Crafted|Kitron can be found from harvesting in Bhaflau Thickets or Wajoam Woodlands.|
 ### Garbagio
 ---  
 
