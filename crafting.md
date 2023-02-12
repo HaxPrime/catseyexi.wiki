@@ -53,13 +53,13 @@ These can found in treasure caskets inside dungeons while completing grounds of 
 Mega moglification is available after placing a crafting stall in your moghouse. This will give you + 5 skill to your craft. Trade your items to a synergy furnace to receive your crafting stall. This is a custom synergy recipe for CatsEyeXI.
  
  |  **ITEM**      | **MATERIALS**|
-| ------------- |    :-------------:|
-|Alchemists' Stall|   Lightning Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Elixir, Alchemists' Emblem                          | 
-|Blacksmiths' Stall|   Fire Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Dark Adaman Ingot, Blacksmiths' Emblem              |
-|Boneworkers' Stal|   Dark Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Marid Tusk, Boneworkers' Emblem                     |
-|Carpenters' Stall|   Earth Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Bundling Twine, Carpenters' Emblem                      |
-|Culinarians' Stal|   Wind Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Wild Onion, Culinarians' Emblem     |
-|Fishermen's Stall|   Water Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Fastwater Fishing Rod, Fishermen's Emblem               |
-|Goldsmiths' Stall|   Light Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Phrygian Gold Ingot, Goldsmiths' Emblem            |
-|Tanners' Stall   |   Ice Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Manticore Leather, Tanners' Emblem   |
-|Weavers' Stall   |   Earth Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Twill Damask, Weavers' Emblem      |
+| ------------- | :-------------:|
+|![image](https://user-images.githubusercontent.com/108164867/218314404-c2ada0a5-6264-4e41-addb-1e0a837ab17c.png)|Lightning Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Elixir, Alchemists' Emblem | 
+|![image](https://user-images.githubusercontent.com/108164867/218314481-5a0c2a09-fff0-4b49-8052-2efdc8a377f7.png)|Fire Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Dark Adaman Ingot, Blacksmiths' Emblem|
+|![image](https://user-images.githubusercontent.com/108164867/218314522-e260eecd-ba9c-4297-b770-d58125893210.png)|Dark Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Marid Tusk, Boneworkers' Emblem |
+|![image](https://user-images.githubusercontent.com/108164867/218314583-03b990fe-0724-47e2-8584-dea22a333cc6.png)|Earth Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Bundling Twine, Carpenters' Emblem|
+|![image](https://user-images.githubusercontent.com/108164867/218314699-55ebff78-dd43-4f90-827b-be6c506cc750.png)|Wind Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Wild Onion, Culinarians' Emblem|
+|![image](https://user-images.githubusercontent.com/108164867/218314909-590f4fde-34f1-47cf-a625-ba8caeb48cb1.png)|   Water Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Fastwater Fishing Rod, Fishermen's Emblem |
+|![image](https://user-images.githubusercontent.com/108164867/218314950-e67ac1b6-8bb6-4a26-b178-d02dc3ef4a58.png)|Light Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Phrygian Gold Ingot, Goldsmiths' Emblem |
+|![image](https://user-images.githubusercontent.com/108164867/218314984-65f2048e-429d-4a07-8518-2e2ca7b460cc.png)|Ice Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Manticore Leather, Tanners' Emblem   |
+|![image](https://user-images.githubusercontent.com/108164867/218315020-028fb3aa-e0be-4533-93fb-bfec1e8c2e61.png)|Earth Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Twill Damask, Weavers' Emblem      |
