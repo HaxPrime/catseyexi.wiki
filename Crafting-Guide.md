@@ -68,14 +68,15 @@ Mega moglification is available after placing a crafting stall in your moghouse.
 ---  
 |  **ITEM**      | **OBTAINED FROM**   | **NOTES**|
 | ------------- |:-------------:|    :-------------:|
-|               |               |                   |
-|               |               |                   |
-|               |               |                   |
-|               |               |                   |
-|               |               |                   |
-|               |               |                   |
-|               |               |                   |
-|               |               |                   |
+|![image](https://user-images.githubusercontent.com/108164867/218342551-c054921c-f600-4440-8c3d-a0b323d4412d.png)|[Curio vendor moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)|                   |
+|![image](https://user-images.githubusercontent.com/108164867/218342656-61cd9be2-51a1-4e79-9d57-62d4423b2615.png)|[Curio vendor moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)|                   |
+|      tiny rusk         |               |                   |
+|    coconut rusk           |               |                   |
+|
+![image](https://user-images.githubusercontent.com/108164867/218342725-44da5f97-7702-4ecf-8101-ba910174a272.png)|[Curio vendor moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)|                   |
+|![image](https://user-images.githubusercontent.com/108164867/218342771-a5b5b426-2592-4a95-b7ad-44bd9c407e15.png)|[Curio vendor moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)|                   |
+|  tiny macaron             |               |                   |
+|   kitrin macaron         |               |                   |
 ### Garbagio
 ---  
 
