@@ -24,7 +24,7 @@ In addition to guild point purchased items, the following items are also availab
 |  **ITEM**      | **BONUS**         | **OBTAINED FROM**|
 | ------------- |:-------------:|    :-------------:               |
 | ![image](https://user-images.githubusercontent.com/108164867/218288841-6203fb67-cc12-4e78-95b4-e35b9a7eadd2.png) | Synthesis success +1% | [Login campaign](https://github.com/CatsAndBoats/catseyexi/wiki/Login-Campaigns) |
-| ![image](https://user-images.githubusercontent.com/108164867/218289861-28833531-3633-41af-a2c6-4a4ff47ccd7c.png) | 100 Obsidian Fragments | Find a “secret” treasure chest in a random zone |
+| ![image](https://user-images.githubusercontent.com/108164867/218289861-28833531-3633-41af-a2c6-4a4ff47ccd7c.png) | Latent: Rank initiate or < synthesis material loss -1%. Dispenses crystals. | [Curio vendor moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle) |
 | ![image](https://user-images.githubusercontent.com/108164867/218288893-6d908b27-d08f-4015-8151-cf14d3965057.png)    |   200 Obsidian Fragments |Kill a random amount of a certain random type of mob in a random zone|
 |  ![image](https://user-images.githubusercontent.com/108164867/218288986-e7f61874-f61c-4925-8a4c-d5597f15ee79.png)       |      300 Obsidian Fragments| Craft a random signed normal quality item |
 |  ![image](https://user-images.githubusercontent.com/108164867/218289000-6936d282-c169-441e-b4a3-a25de9c88009.png) |Synthesis skill +3  | [Custom quest!](https://github.com/CatsAndBoats/catseyexi/wiki/Kupo-Shield) |
