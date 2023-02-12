@@ -48,6 +48,18 @@ These can found in treasure caskets inside dungeons while completing grounds of 
 | ![image](https://user-images.githubusercontent.com/108164867/218293873-623ea421-2e70-4e24-9ed6-d29d78c1593b.png)       | Quicksand Caves|
 | ![image](https://user-images.githubusercontent.com/108164867/218293884-c09016e5-5298-475d-a961-eccfc0739dd7.png)       | The Shrine of Ru'Avitau  |
 
-### header
+### Crafting Stalls
 ---
-
+Mega moglification is available after placing a crafting stall in your moghouse. This will give you + 5 skill to your craft. Trade your items to a synergy furnace to receive your crafting stall. This is a custom synergy recipe for CatsEyeXI.
+ 
+ |  **ITEM**      | **MATERIALS**|
+| ------------- |    :-------------:|
+|Alchemists' Stall|   Lightning Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Elixir, Alchemists' Emblem                          | 
+|Blacksmiths' Stall|   Fire Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Dark Adaman Ingot, Blacksmiths' Emblem              |
+|Boneworkers' Stal|   Dark Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Marid Tusk, Boneworkers' Emblem                     |
+|Carpenters' Stall|   Earth Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Bundling Twine, Carpenters' Emblem                      |
+|Culinarians' Stal|   Wind Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Wild Onion, Culinarians' Emblem     |
+|Fishermen's Stall|   Water Cluster x12, Beech Lumber, Oak Lumber x4, Grass Cloth, Fastwater Fishing Rod, Fishermen's Emblem               |
+|Goldsmiths' Stall|   Light Cluster x12, Iron Sheet x3, Rosewood Lumber x2, Silk Cloth, Phrygian Gold Ingot, Goldsmiths' Emblem            |
+|Tanners' Stall   |   Ice Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Manticore Leather, Tanners' Emblem   |
+|Weavers' Stall   |   Earth Cluster x12, Darksteel Ingot, Maple Lumber x3, Gold Ingot, Red Grass Cloth, Twill Damask, Weavers' Emblem      |
