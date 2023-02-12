@@ -66,7 +66,16 @@ Mega moglification is available after placing a crafting stall in your moghouse.
 
 ### Crafting Food
 ---  
-
+|  **ITEM**      | **OBTAINED FROM**   | **NOTES**|
+| ------------- |:-------------:|    :-------------:|
+|               |               |                   |
+|               |               |                   |
+|               |               |                   |
+|               |               |                   |
+|               |               |                   |
+|               |               |                   |
+|               |               |                   |
+|               |               |                   |
 ### Garbagio
 ---  
 
