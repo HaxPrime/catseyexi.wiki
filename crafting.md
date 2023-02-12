@@ -50,7 +50,7 @@ These can found in treasure caskets inside dungeons while completing grounds of 
 
 ### Crafting Stalls
 ---
-Mega moglification is available after placing a crafting stall in your moghouse. This will give you + 5 skill to your craft. Trade your items to a synergy furnace to receive your crafting stall. This is a custom synergy recipe for CatsEyeXI.
+Mega moglification is available after placing a crafting stall in your moghouse. This will give you + 5 skill to your craft. Trade your items to a [synergy furnace](https://github.com/CatsAndBoats/catseyexi/wiki/Synergy-Items) to receive your crafting stall. This is a custom [synergy recipe](https://github.com/CatsAndBoats/catseyexi/wiki/Synergy-Items) for CatsEyeXI.
  
  |  **ITEM**      | **MATERIALS**|
 | ------------- | :-------------:|
