@@ -189,7 +189,7 @@ Click below to view the suggested skill up path for your craft.
 |92	    |[Muscle Belt](https://www.bg-wiki.com/ffxi/Muscle_Belt)              |                         |
 |95	    |[Ruby Ring](https://www.bg-wiki.com/ffxi/Ruby_Ring)                |                         |
 |97	    |[Flame Ring](https://www.bg-wiki.com/ffxi/Flame_Ring)        |                         |
-|105        |[Hepatizon Ingot](https://www.bg-wiki.com/ffxi/Hepatizon_Ingot)|    | Hepatizon ore is a custom drop from sky nms.| 
+|105        |[Hepatizon Ingot](https://www.bg-wiki.com/ffxi/Hepatizon_Ingot)|  Hepatizon ore is a custom drop from sky nms.| 
 </details>
 <details><summary>Leathercraft</summary>
 
