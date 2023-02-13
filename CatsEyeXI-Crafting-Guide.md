@@ -185,11 +185,11 @@ Click below to view the suggested skill up path for your craft.
 |75	    |[Jadeite Ring](https://www.bg-wiki.com/ffxi/Jadeite_Ring)             |                         |
 |81	    |[Zircon](https://www.bg-wiki.com/ffxi/Zircon)                   |                         |
 |85	    |[Platinum Bangles](https://www.bg-wiki.com/ffxi/Platinum_Bangles)         |                         |
-|89         |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Orichalcum_Ingot)         |Orichalcum ores can be obtain with chocobo digging in Bhaflau Thickets and Rolanberry Fields. They are also added as a custom drop to mining in Halvung and Ifrit's Cauldron.
+|89         |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Orichalcum_Ingot)         |Orichalcum ores can be obtained with chocobo digging in Bhaflau Thickets and Rolanberry Fields. They are also added as a custom drop to mining in Halvung and Ifrit's Cauldron.
 |92	    |[Muscle Belt](https://www.bg-wiki.com/ffxi/Muscle_Belt)              |                         |
 |95	    |[Ruby Ring](https://www.bg-wiki.com/ffxi/Ruby_Ring)                |                         |
-|97	    |Blizzard Scythe          |                         |
-|105        |[Hepatizon Ingot](https://www.bg-wiki.com/ffxi/Hepatizon_Ingot)|    | Hepatizon ore is a custom drop from sky nms.
+|97	    |[Flame Ring](https://www.bg-wiki.com/ffxi/Flame_Ring)        |                         |
+|105        |[Hepatizon Ingot](https://www.bg-wiki.com/ffxi/Hepatizon_Ingot)|    | Hepatizon ore is a custom drop from sky nms.| 
 </details>
 <details><summary>Leathercraft</summary>
 
@@ -236,7 +236,7 @@ Click below to view the suggested skill up path for your craft.
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|
 |0-50	|    Woodworking Kits      |                       | 
-|5	    |[Maple Lumber](https://www.bg-wiki.com/ffxi/Maple_Lumber){:target="_blank"}|                       |
+|5	    |[Maple Lumber](https://www.bg-wiki.com/ffxi/Maple_Lumber)|                       |
 |8	    |[Ash Lumber](https://www.bg-wiki.com/ffxi/Ash_Lumber)            |                       |
 |13     |    [Willow Lumber](https://www.bg-wiki.com/ffxi/Willow_Lumber)         |                       |
 |19     |    [Walnut Lumber](https://www.bg-wiki.com/ffxi/Walnut_Lumber)         |                       |
@@ -254,8 +254,10 @@ Click below to view the suggested skill up path for your craft.
 |77     |    [Clothespole ](https://www.bg-wiki.com/ffxi/Clothespole)          |                       |
 |81     |    [Cabinet](https://www.bg-wiki.com/ffxi/Cabinet)               |                       |
 |88     |    [Half Partition](https://www.bg-wiki.com/ffxi/Half_Partition)        |                       |
+|94     |[Eight-Sided Pole](https://www.bg-wiki.com/ffxi/Eight-Sided_Pole)| |
 |97     |    [Kapor Lumber](https://www.bg-wiki.com/ffxi/Kapor_Lumber)          |                       |
 |100	|    [Vejovis Wand](https://www.bg-wiki.com/ffxi/Vejovis_Wand)          |                       |
+|105    |[Pristine Sap](https://www.bg-wiki.com/ffxi/Pristine_Sap)| | Check the auction house for divine sap.|
 
 </details>
 
