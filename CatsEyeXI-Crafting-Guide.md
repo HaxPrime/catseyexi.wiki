@@ -228,28 +228,28 @@ Click below to view the suggested skill up path for your craft.
 </details>
 <details><summary>Woodworking</summary>
 
-| **Natural skill cap**	|      **RECIPE**        | **NOTES** |
+| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|
-|0-50	|    Woodworking Kits      |                       |
+|0-50	|    Woodworking Kits      |                       | 
 |5	    |[Maple Lumber](https://www.bg-wiki.com/ffxi/Maple_Lumber)|                       |
-|8	    |    Ash Lumber            |                       |
-|13     |    Willow Lumber         |                       |
-|19     |    Walnut Lumber         |                       |
-|25     |    Elm Lumber            |                       |
-|28     |    Chestnut Lumber       |                       |
-|32     |    Chestnut Wand         |                       |
-|35     |    Oak Lumber            |                       |
-|40     |    Oak Table             |                       |
-|45     |    Rosewood Lumber       |                       |
-|51     |    Mahogany Lumber       |                       |
-|55     |    Oak Pole              |                       |
-|61     |    Ebony Lumber          |                       |
-|68     |    Mahogany Pole         |                       |
-|71     |    Ebony Harp            |                       |
-|77     |    Clothespole           |                       |
-|81     |    Cabinet               |                       |
-|88     |    Half Partition        |                       |
-|97     |    Kapor Lumber          |                       |
-|100	|    Vejovis Wand          |                       |
+|8	    |[Ash Lumber](https://www.bg-wiki.com/ffxi/Ash_Lumber)            |                       |
+|13     |    [Willow Lumber](https://www.bg-wiki.com/ffxi/Willow_Lumber)         |                       |
+|19     |    [Walnut Lumber](https://www.bg-wiki.com/ffxi/Walnut_Lumber)         |                       |
+|25     |    [Elm Lumber](https://www.bg-wiki.com/ffxi/Elm_Lumber)            |                       |
+|28     |    [Chestnut Lumber](https://www.bg-wiki.com/ffxi/Chestnut_Lumber)       |                       |
+|32     |    [Chestnut Wand](https://www.bg-wiki.com/ffxi/Chestnut_Wand)         |                       |
+|35     |    [Oak Lumber](https://www.bg-wiki.com/ffxi/Oak_Lumber)            |                       |
+|40     |    [Oak Table](https://www.bg-wiki.com/ffxi/Oak_Table)             |                       |
+|45     |    [Rosewood Lumber](https://www.bg-wiki.com/ffxi/Rosewood_Lbr.)       |                       |
+|51     |    [Mahogany Lumber ](https://www.bg-wiki.com/ffxi/Mahogany_Lbr.)      |                       |
+|55     |    [Oak Pole ](https://www.bg-wiki.com/ffxi/Oak_Pole)             |                       |
+|61     |    [Ebony Lumber ](https://www.bg-wiki.com/ffxi/Ebony_Lumber)         |                       |
+|68     |    [Mahogany Pole](https://www.bg-wiki.com/ffxi/Mahogany_Pole)         |                       |
+|71     |    [Ebony Harp](https://www.bg-wiki.com/ffxi/Ebony_Harp)            |                       |
+|77     |    [Clothespole ](https://www.bg-wiki.com/ffxi/Clothespole)          |                       |
+|81     |    [Cabinet](https://www.bg-wiki.com/ffxi/Cabinet)               |                       |
+|88     |    [Half Partition](https://www.bg-wiki.com/ffxi/Half_Partition)        |                       |
+|97     |    [Kapor Lumber](https://www.bg-wiki.com/ffxi/Kapor_Lumber)          |                       |
+|100	|    [Vejovis Wand](https://www.bg-wiki.com/ffxi/Vejovis_Wand)          |                       |
 
 </details>
