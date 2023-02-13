@@ -76,6 +76,7 @@ Mega moglification is available after placing a crafting stall in your moghouse.
 |![image](https://user-images.githubusercontent.com/108164867/218343076-1643334b-7704-4f33-9ddd-4a3ade6f0122.png)|Crafted|Kitron can be found from harvesting in Bhaflau Thickets or Wajoam Woodlands.|
 ### Garbagio
 ---  
+![image](https://user-images.githubusercontent.com/108164867/218380347-7a96ce1a-da11-44fe-9924-0110e5a99b9f.png)
 Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC cursed armor will return 3 to 12 tatters that correspond to the cursed armor traded. Use this if you are trying for a rare high quality synthesis and have an inventory full of normal quality items.
 Click here to learn more about Garbagio.
 
