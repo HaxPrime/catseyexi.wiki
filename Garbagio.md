@@ -104,24 +104,20 @@ Click below to see all the equipment you can trade Garbagio.
 |Cursed Leggings -1  |
 
 </details>
-<details><summary>  </summary>
+<details><summary>Phantasmal</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+| Cursed Armor |
+| ------------- |
+|Cursed Helm          |
+|Cursed Helm -1	      |
+|Cursed Breastplate   |
+|Cursed Breastplate -1|
+|Cursed Gauntlets     |
+|Cursed Gauntlets -1  |
+|Cursed Cuishes       |
+|Cursed Cuishes -1	  |
+|Cursed Sabatons      |
+|Cursed Sabatons -1   |
 
 </details>
 <details><summary>  </summary>
