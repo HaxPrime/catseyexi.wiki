@@ -85,8 +85,8 @@ Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC
 
 ### Recipes
 ---  
-### Alchemy
-<details><summary>  </summary>
+Click below to view the suggested skill up path for your craft.
+<details><summary>Alchemy</summary>
 
 * 
 * 
@@ -106,7 +106,7 @@ Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC
 |  ` `  | ` `
 
 </details>
-<details><summary>  </summary>
+<details><summary>Bonecraft</summary>
 
 * 
 * 
@@ -126,7 +126,7 @@ Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC
 |  ` `  | ` `
 
 </details>
-<details><summary>  </summary>
+<details><summary>Clothcraft</summary>
 
 * 
 * 
@@ -146,7 +146,7 @@ Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC
 |  ` `  | ` `
 
 </details>
-<details><summary>  </summary>
+<details><summary>Cooking</summary>
 
 * 
 * 
@@ -166,9 +166,7 @@ Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC
 |  ` `  | ` `
 
 </details>
-
-### Bonecraft
-<details><summary>  </summary>
+<details><summary>Goldsmithing</summary>
 
 * 
 * 
@@ -188,7 +186,7 @@ Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC
 |  ` `  | ` `
 
 </details>
-<details><summary>  </summary>
+<details><summary>Leathercraft</summary>
 
 * 
 * 
@@ -208,7 +206,7 @@ Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC
 |  ` `  | ` `
 
 </details>
-<details><summary>  </summary>
+<details><summary>Smithing</summary>
 
 * 
 * 
@@ -228,23 +226,30 @@ Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC
 |  ` `  | ` `
 
 </details>
-<details><summary>  </summary>
+<details><summary>Woodworking</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+| **Natural skill cap**	|      **RECIPE**        | **NOTES** |
+| ------------- |:-------------:|    :-------------:|
+|0-50	|    Woodworking Kits      |                       |
+|5	    |[Maple Lumber](https://www.bg-wiki.com/ffxi/Maple_Lumber)|                       |
+|8	    |    Ash Lumber            |                       |
+|13     |    Willow Lumber         |                       |
+|19     |    Walnut Lumber         |                       |
+|25     |    Elm Lumber            |                       |
+|28     |    Chestnut Lumber       |                       |
+|32     |    Chestnut Wand         |                       |
+|35     |    Oak Lumber            |                       |
+|40     |    Oak Table             |                       |
+|45     |    Rosewood Lumber       |                       |
+|51     |    Mahogany Lumber       |                       |
+|55     |    Oak Pole              |                       |
+|61     |    Ebony Lumber          |                       |
+|68     |    Mahogany Pole         |                       |
+|71     |    Ebony Harp            |                       |
+|77     |    Clothespole           |                       |
+|81     |    Cabinet               |                       |
+|88     |    Half Partition        |                       |
+|97     |    Kapor Lumber          |                       |
+|100	|    Vejovis Wand          |                       |
 
 </details>
