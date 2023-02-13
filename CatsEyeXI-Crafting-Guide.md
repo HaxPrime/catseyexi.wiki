@@ -257,7 +257,7 @@ Click below to view the suggested skill up path for your craft.
 |94     |[Eight-Sided Pole](https://www.bg-wiki.com/ffxi/Eight-Sided_Pole)| |
 |97     |    [Kapor Lumber](https://www.bg-wiki.com/ffxi/Kapor_Lumber)          |                       |
 |100	|    [Vejovis Wand](https://www.bg-wiki.com/ffxi/Vejovis_Wand)          |                       |
-|105    |[Pristine Sap](https://www.bg-wiki.com/ffxi/Pristine_Sap)| | Check the auction house for divine sap.|
+|105    |[Pristine Sap](https://www.bg-wiki.com/ffxi/Pristine_Sap)| Check the auction house for divine sap.|
 
 </details>
 
