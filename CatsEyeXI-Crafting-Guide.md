@@ -168,23 +168,27 @@ Click below to view the suggested skill up path for your craft.
 </details>
 <details><summary>Goldsmithing</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
-
+| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
+| ------------- |:-------------:|    :-------------:|
+|0-50	|Goldsmithing Kits        |                         |
+|3	    |Copper Ingot             |                         |
+|9	    |Brass Hairpin            |                         |
+|15	    |Brass Ring               |                         |
+|20	    |Silver Ingot             |                         |
+|27	    |Silver Hairpin           |                         |
+|32	    |Silver Ring              |                         |
+|40	    |Mythril Ingot            |                         |
+|47	    |Mythril Ring             |                         |
+|53	    |Gold Ingot               |                         |
+|60	    |Gold Ring                |                         |
+|63	    |Platinum Ingot           |                         |
+|70	    |Platinum Ring            |                         |
+|75	    |Jadeite Ring             |                         |
+|81	    |Zircon                   |                         |
+|85	    |Platinum Bangles         |                         |
+|92	    |Muscle Belt              |                         |
+|95	    |Ruby Ring                |                         |
+|97	    |Blizzard Scythe          |                         |
 </details>
 <details><summary>Leathercraft</summary>
 
@@ -231,7 +235,7 @@ Click below to view the suggested skill up path for your craft.
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|
 |0-50	|    Woodworking Kits      |                       | 
-|5	    |[Maple Lumber](https://www.bg-wiki.com/ffxi/Maple_Lumber)|                       |
+|5	    |[Maple Lumber](https://www.bg-wiki.com/ffxi/Maple_Lumber){:target="_blank" rel="noopener"}|                       |
 |8	    |[Ash Lumber](https://www.bg-wiki.com/ffxi/Ash_Lumber)            |                       |
 |13     |    [Willow Lumber](https://www.bg-wiki.com/ffxi/Willow_Lumber)         |                       |
 |19     |    [Walnut Lumber](https://www.bg-wiki.com/ffxi/Walnut_Lumber)         |                       |
@@ -253,3 +257,21 @@ Click below to view the suggested skill up path for your craft.
 |100	|    [Vejovis Wand](https://www.bg-wiki.com/ffxi/Vejovis_Wand)          |                       |
 
 </details>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
