@@ -170,24 +170,26 @@ Click below to view the suggested skill up path for your craft.
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|
 |0-50	|Goldsmithing Kits        |                         |
-|3	    |Copper Ingot             |                         |
-|9	    |Brass Hairpin            |                         |
-|15	    |Brass Ring               |                         |
-|20	    |Silver Ingot             |                         |
-|27	    |Silver Hairpin           |                         |
-|32	    |Silver Ring              |                         |
-|40	    |Mythril Ingot            |                         |
-|47	    |Mythril Ring             |                         |
-|53	    |Gold Ingot               |                         |
-|60	    |Gold Ring                |                         |
-|63	    |Platinum Ingot           |                         |
-|70	    |Platinum Ring            |                         |
-|75	    |Jadeite Ring             |                         |
-|81	    |Zircon                   |                         |
-|85	    |Platinum Bangles         |                         |
-|92	    |Muscle Belt              |                         |
-|95	    |Ruby Ring                |                         |
+|3	    |[Copper Ingot](https://www.bg-wiki.com/ffxi/Copper_Ingot)             |                         |
+|9	    |[Brass Hairpin](https://www.bg-wiki.com/ffxi/Brass_Ingot)            |                         |
+|15	    |[Brass Ring](https://www.bg-wiki.com/ffxi/Brass_Ring)               |                         |
+|20	    |[Silver Ingot](https://www.bg-wiki.com/ffxi/Silver_Ingot)             |                         |
+|27	    |[Silver Hairpin](https://www.bg-wiki.com/ffxi/Silver_Hairpin)           |                         |
+|32	    |[Silver Ring](https://www.bg-wiki.com/ffxi/Silver_Ring)              |                         |
+|40	    |[Mythril Ingot](https://www.bg-wiki.com/ffxi/Mythril_Ingot)            |                         |
+|47	    |[Mythril Ring](https://www.bg-wiki.com/ffxi/Mythril_Ring)             |                         |
+|53	    |[Gold Ingot](https://www.bg-wiki.com/ffxi/Gold_Ingot)               |                         |
+|60	    |[Gold Ring](https://www.bg-wiki.com/ffxi/Gold_Ring)                |                         |
+|63	    |[Platinum Ingot](https://www.bg-wiki.com/ffxi/Platinum_Ingot)           |                         |
+|70	    |[Platinum Ring](https://www.bg-wiki.com/ffxi/Platinum_Ring)            |                         |
+|75	    |[Jadeite Ring](https://www.bg-wiki.com/ffxi/Jadeite_Ring)             |                         |
+|81	    |[Zircon](https://www.bg-wiki.com/ffxi/Zircon)                   |                         |
+|85	    |[Platinum Bangles](https://www.bg-wiki.com/ffxi/Platinum_Bangles)         |                         |
+|89         |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Orichalcum_Ingot)         |Orichalcum ores can be obtain with chocobo digging in Bhaflau Thickets and Rolanberry Fields. They are also added as a custom drop to mining in Halvung and Ifrit's Cauldron.
+|92	    |[Muscle Belt](https://www.bg-wiki.com/ffxi/Muscle_Belt)              |                         |
+|95	    |[Ruby Ring](https://www.bg-wiki.com/ffxi/Ruby_Ring)                |                         |
 |97	    |Blizzard Scythe          |                         |
+|105        |[Hepatizon Ingot](https://www.bg-wiki.com/ffxi/Hepatizon_Ingot)|    | Hepatizon ore is a custom drop from sky nms.
 </details>
 <details><summary>Leathercraft</summary>
 
