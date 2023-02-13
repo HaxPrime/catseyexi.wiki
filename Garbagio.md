@@ -120,24 +120,20 @@ Click below to see all the equipment you can trade Garbagio.
 |Cursed Sabatons -1   |
 
 </details>
-<details><summary>  </summary>
+<details><summary>Wyrmal</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
+| Cursed Armor |
+| ------------- |
+|Cursed Mask                  |
+|Cursed Mask -1	              |
+|Cursed Mail                  |
+|Cursed Mail -1	              |
+|Cursed Finger Gauntlets      |
+|Cursed Finger Gauntlets -1	  |
+|Cursed Cuisses               |
+|Cursed Cuisses -1            |
+|Cursed Greaves               |
+|Cursed Greaves -1            |
 
 </details>
 
