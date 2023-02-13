@@ -235,7 +235,7 @@ Click below to view the suggested skill up path for your craft.
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|
 |0-50	|    Woodworking Kits      |                       | 
-|5	    |[Maple Lumber](https://www.bg-wiki.com/ffxi/Maple_Lumber){:target="_blank" rel="noopener"}|                       |
+|5	    |[Maple Lumber](https://www.bg-wiki.com/ffxi/Maple_Lumber){:target="_blank"}|                       |
 |8	    |[Ash Lumber](https://www.bg-wiki.com/ffxi/Ash_Lumber)            |                       |
 |13     |    [Willow Lumber](https://www.bg-wiki.com/ffxi/Willow_Lumber)         |                       |
 |19     |    [Walnut Lumber](https://www.bg-wiki.com/ffxi/Walnut_Lumber)         |                       |
