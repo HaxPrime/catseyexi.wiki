@@ -20,6 +20,7 @@ You can skill up 11 levels over the items natural cap.
 Lastsynth works, here's a useful macro.  
 ![image](https://user-images.githubusercontent.com/108164867/218290909-b939850c-a22f-4d5f-bc8e-2e5ffbaabdf2.png)
 
+Taking your craft to 110 level skill is possible but, you will have challenges as this is level 75 cap and many of the materials post skill cap 100 are not available. Take advantage of skill ups over natural recipe caps.  
 
 ### Crafting Bonus Items  
 In addition to guild point purchased items, the following items are also available.
@@ -261,7 +262,7 @@ Click below to view the suggested skill up path for your craft.
 |94	    |[Adaman Chain](https://www.bg-wiki.com/ffxi/Adaman_Chain)|                   |
 |98         |[Thokcha Ingot](https://www.bg-wiki.com/ffxi/Thokcha_Ingot)|Thokcha ore is a custom drop from sky nms.|
 |99	    |[Wootz Ingot](https://www.bg-wiki.com/ffxi/Wootz_Ingot)|                   |
-|
+|104        |[Bahadur](https://www.bg-wiki.com/ffxi/Bahadur)|Check the auction house for jacaranda lumber or logs.|
 </details>
 <details><summary>Woodworking</summary>
 
