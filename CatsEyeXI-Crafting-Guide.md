@@ -200,7 +200,7 @@ Click below to view the suggested skill up path for your craft.
 |92	    |[Muscle Belt](https://www.bg-wiki.com/ffxi/Muscle_Belt)              |                         |
 |95	    |[Ruby Ring](https://www.bg-wiki.com/ffxi/Ruby_Ring)                |                         |
 |97	    |[Flame Ring](https://www.bg-wiki.com/ffxi/Flame_Ring)        |                         |
-|105        |[Hepatizon Ingot](https://www.bg-wiki.com/ffxi/Hepatizon_Ingot)|  Hepatizon ore is a custom drop from sky nms.| 
+|105        |[Hepatizon Ingot](https://www.bg-wiki.com/ffxi/Hepatizon_Ingot)|Hepatizon ore is a custom drop from sky nms.| 
 </details>
 <details><summary>Leathercraft</summary>
 
@@ -235,26 +235,33 @@ Click below to view the suggested skill up path for your craft.
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|	
 |0-50	|Smithing Kits           |                   |
-|3	    |Bronze Ingot            |                   |
-|10	    |Bronze Mace             |                   |
-|15	    |Tin Ingot               |                   |
-|20	    |Iron Ingot              |                   |
-|24	    |Mace                    |                   |
-|30	    |Iron Chain              |                   |
-|35	    |Targe                   |                   |
-|41	    |Iron Mittens            |                   |
-|47	    |Padded Armor            |                   |
-|52	    |Darksteel Ingot         |                   |
-|55	    |Darksteel Sheet         |                   |
-|59	    |Darksteel Scales        |                   |
-|62	    |Darksteel Bolt Heads    |                   |
-|67	    |Dweomer Steel           |                   |
-|74	    |Dark Bronze Ingot       |                   |
-|79	    |Karimata Arrowheads     |                   |
-|83	    |Darksteel Nodowa        |                   |
-|90	    |Adaman Ingot            |                   |
-|94	    |Adaman Chain            |                   |
-|100	|Adaman Kris             |                   |
+|4	    |[Bronze Sheet](https://www.bg-wiki.com/ffxi/Bronze_Sheet)|                   |
+|10	    |[Bronze Scales](https://www.bg-wiki.com/ffxi/Bronze_Scales)|                   |
+|15	    |[Tin Ingot](https://www.bg-wiki.com/ffxi/Tin_Ingot)|                   |
+|20	    |[Iron Ingot](https://www.bg-wiki.com/ffxi/Iron_Ingot)|                   |
+|24	    |[Debahocho](https://www.bg-wiki.com/ffxi/Debahocho) |                   |
+|26	    |[Iron Scales](https://www.bg-wiki.com/ffxi/Iron_Scales)|                   |
+|30	    |[Iron Chain](https://www.bg-wiki.com/ffxi/Iron_Chain)|                   |
+|36         |[Steel Sheet](https://www.bg-wiki.com/ffxi/Steel_Sheet)| |
+|41	    |[Iron Mittens](https://www.bg-wiki.com/ffxi/Iron_Mittens)|                   |
+|47	    |[Mythril Pick](https://www.bg-wiki.com/ffxi/Mythril_Pick)|                   |
+|52	    |[Darksteel Ingot         ](https://www.bg-wiki.com/ffxi/Darksteel_Ingot)|                   |
+|55	    |[Darksteel Sheet         ](https://www.bg-wiki.com/ffxi/Darksteel_Sheet)|                   |
+|59	    |[Darksteel Scales](https://www.bg-wiki.com/ffxi/Darksteel_Scales)|                   |
+|62	    |[Darksteel Bolt Heads](https://www.bg-wiki.com/ffxi/Darksteel_Bolt_Heads)|                   |
+|64	    |[Darksteel Mufflers](https://www.bg-wiki.com/ffxi/Darksteel_Mufflers)|Buy chain mittens from the spark shop.|
+|66         |[Nodowa](https://www.bg-wiki.com/ffxi/Nodowa)| |
+|70         |[Hien](https://www.bg-wiki.com/ffxi/Hien)| |
+|73	    |[Darksteel Pick](https://www.bg-wiki.com/ffxi/Darksteel_Pick)|                   |
+|75	    |[Darksteel Leggings](https://www.bg-wiki.com/ffxi/Darksteel_Leggings)|                   |
+|80	    |[Katzbalger](https://www.bg-wiki.com/ffxi/Katzbalger)|Buy broadsword from the sparks shop.|
+|83         |[Darksteel Nodowa](https://www.bg-wiki.com/ffxi/Darksteel_Nodowa)| |
+|84         |[Thick Mufflers](https://www.bg-wiki.com/ffxi/Thick_Mufflers)| |
+|90	    |[Adaman Ingot](https://www.bg-wiki.com/ffxi/Adaman_Ingot)|Adaman ores can be farmed in Gustav Tunnel from Pygmtoise.|
+|94	    |[Adaman Chain](https://www.bg-wiki.com/ffxi/Adaman_Chain)|                   |
+|98         |[Thokcha Ingot](https://www.bg-wiki.com/ffxi/Thokcha_Ingot)|Thokcha ore is a custom drop from sky nms.|
+|99	    |[Wootz Ingot](https://www.bg-wiki.com/ffxi/Wootz_Ingot)|                   |
+|
 </details>
 <details><summary>Woodworking</summary>
 
