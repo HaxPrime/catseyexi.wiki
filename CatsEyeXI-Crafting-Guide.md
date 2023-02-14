@@ -87,23 +87,34 @@ Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC
 Click below to view the suggested skill up path for your craft.
 <details><summary>Alchemy</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
-
+| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
+| ------------- |:-------------:|    :-------------:|	
+|0-50	|Alchemy Kits          |                     |
+|6	    |[Tsurara](https://www.bg-wiki.com/ffxi/Tsurara)|                     |
+|9	    |[Cornstarch](https://www.bg-wiki.com/ffxi/Cornstarch)|                     |
+|11	    |[Poison Dust](https://www.bg-wiki.com/ffxi/Poison_Dust)          |Giant stinger from bees in Wajoam Woodlands.|
+|16	    |[Mercury](https://www.bg-wiki.com/ffxi/Mercury)|                     |
+|18	    |[Poison Potion](https://www.bg-wiki.com/ffxi/Poison_Potion)|                     |
+|24	    |[Silent Oil](https://www.bg-wiki.com/ffxi/Silent_Oil)|                     |
+|29	    |[Yellow Textile Dye](https://www.bg-wiki.com/ffxi/Yellow_Txt._Dye)|                     |
+|34	    |[Artificial Lens](https://www.bg-wiki.com/ffxi/Artificial_Lens)|                     |
+|40	    |[Potion](https://www.bg-wiki.com/ffxi/Potion)|                     |
+|45	    |[Carbon Fiber](https://www.bg-wiki.com/ffxi/Carbon_Fiber)|                     |
+|50	    |[Ether](https://www.bg-wiki.com/ffxi/Ether)|                     |
+|56	    |[Cermet Chunk](https://www.bg-wiki.com/ffxi/Cermet_Chunk)|                     |
+|60	    |[Hi-Potion](https://www.bg-wiki.com/ffxi/Hi-Potion)|                     |
+|61	    |[Venom Dust](https://www.bg-wiki.com/ffxi/Venom_Dust)|                     |
+|68	    |[Venom Potion](https://www.bg-wiki.com/ffxi/Venom_Potion)|                     |
+|71	    |[Holy Maul](https://www.bg-wiki.com/ffxi/Holy_Maul)|Buy maul from sparks shop.|
+|75	    |[Venom Kukri](https://www.bg-wiki.com/ffxi/Venom_Kukri)|                     |
+|78	    |[Paralyze Potion](https://www.bg-wiki.com/ffxi/Paralyze_Potion)|Buy paralysis dust from Lower Jeuno goblin shop.|
+|81	    |[Holy Wand](https://www.bg-wiki.com/ffxi/Holy_Wand)|Buy mythic wands from sparks shop.|
+|86         |[Stun Kukri](https://www.bg-wiki.com/ffxi/Stun_Kukri)|Buy cermet kukri from sparks shop.|
+|87	    |[Holy Leather](https://www.bg-wiki.com/ffxi/Holy_Leather)|                     |
+|91         |[Mamushito](https://www.bg-wiki.com/ffxi/Mamushito)|Buy shinobi-gatana from sparks shop.|
+|93	    |[Icarus Wing](https://www.bg-wiki.com/ffxi/Icarus_Wing)       |                     |
+|97	    |[Ice Shield](https://www.bg-wiki.com/ffxi/Ice_Shield)|Buy diamond shield from sparks shop.|
+|102	    |[Sun Water](https://www.bg-wiki.com/ffxi/Sun_Water)|Philosopher's stone can be obtained from chocobo digging in east and west Altepa Desert. |
 </details>
 <details><summary>Bonecraft</summary>
 
