@@ -232,23 +232,29 @@ Click below to view the suggested skill up path for your craft.
 </details>
 <details><summary>Smithing</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
-
+| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
+| ------------- |:-------------:|    :-------------:|	
+|0-50	|Smithing Kits           |                   |
+|3	    |Bronze Ingot            |                   |
+|10	    |Bronze Mace             |                   |
+|15	    |Tin Ingot               |                   |
+|20	    |Iron Ingot              |                   |
+|24	    |Mace                    |                   |
+|30	    |Iron Chain              |                   |
+|35	    |Targe                   |                   |
+|41	    |Iron Mittens            |                   |
+|47	    |Padded Armor            |                   |
+|52	    |Darksteel Ingot         |                   |
+|55	    |Darksteel Sheet         |                   |
+|59	    |Darksteel Scales        |                   |
+|62	    |Darksteel Bolt Heads    |                   |
+|67	    |Dweomer Steel           |                   |
+|74	    |Dark Bronze Ingot       |                   |
+|79	    |Karimata Arrowheads     |                   |
+|83	    |Darksteel Nodowa        |                   |
+|90	    |Adaman Ingot            |                   |
+|94	    |Adaman Chain            |                   |
+|100	|Adaman Kris             |                   |
 </details>
 <details><summary>Woodworking</summary>
 
