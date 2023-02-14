@@ -193,23 +193,31 @@ Click below to view the suggested skill up path for your craft.
 </details>
 <details><summary>Leathercraft</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
-
+| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
+| ------------- |:-------------:|    :-------------:|	
+|0-50	|Leathercraft Kits  |              |
+|2	    |[Sheep Leather](https://www.bg-wiki.com/ffxi/Sheep_Leather)      |              |
+|7	    |[Rabbit Mantle](https://www.bg-wiki.com/ffxi/Rabbit_Mantle)      |              |
+|11	    |[Solea](https://www.bg-wiki.com/ffxi/Solea)              |              |
+|17	    |[Lizard Cesti](https://www.bg-wiki.com/ffxi/Lizard_Cesti)       |              |
+|21	    |[Dhalmel Leather](https://www.bg-wiki.com/ffxi/Dhalmel_Leather)    |              |
+|27	    |[Dhalmel Mantle](https://www.bg-wiki.com/ffxi/Dhalmel_Mantle)     |              |
+|31	    |[Parchment](https://www.bg-wiki.com/ffxi/Parchment)          |              |
+|35	    |[Ram Leather](https://www.bg-wiki.com/ffxi/Ram_Leather)        |              |
+|43	    |[Waistbelt](https://www.bg-wiki.com/ffxi/Waistbelt)          |              |
+|49	    |[Ram Mantle](https://www.bg-wiki.com/ffxi/Ram_Mantle)         |              |
+|53	    |[Raptor Strap](https://www.bg-wiki.com/ffxi/Raptor_Strap)       |              |
+|58	    |[Raptor Jerkin](https://www.bg-wiki.com/ffxi/Raptor_Jerkin)      |              |
+|61	    |[Tiger Leather](https://www.bg-wiki.com/ffxi/Tiger_Leather)      |              |
+|62	    |[Hard Leather Ring](https://www.bg-wiki.com/ffxi/Hard_Leather_Ring)  |              |
+|69	    |[Beak Jerkin](https://www.bg-wiki.com/ffxi/Beak_Jerkin)        |              |
+|71	    |[Coeurl Leather](https://www.bg-wiki.com/ffxi/Coeurl_Leather)     |              |
+|75	    |[Tiger Mantle ](https://www.bg-wiki.com/ffxi/Tiger_Mantle)      |              |
+|80	    |[Manticore Leather](https://www.bg-wiki.com/ffxi/Manticore_Lth.)  |              |
+|85	    |[Coeurl Mantle ](https://www.bg-wiki.com/ffxi/Coeurl_Mantle)     |              |
+|89	    |[Coeurl Jerkin ](https://www.bg-wiki.com/ffxi/Coeurl_Jerkin)     |              |
+|95	    |[Tiger Mask   ](https://www.bg-wiki.com/ffxi/Tiger_Mask)      |              |
+|102	    |[Panther Mask](https://www.bg-wiki.com/ffxi/Panther_Mask)	    |              |
 </details>
 <details><summary>Smithing</summary>
 
