@@ -185,23 +185,32 @@ Click below to view the suggested skill up path for your craft.
 </details>
 <details><summary>Cooking</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
-
+| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
+| ------------- |:-------------:|    :-------------:|	
+|0-50	|Cooking Kits           |                |
+|3	    |Carrot Broth           |                |
+|4	    |Hard-boiled Egg        |                |
+|10	    |Orange Juice           |                |
+|14	    |Tortilla               |                |
+|20	    |Selbina Butter         |                |
+|22	    |Baked Popoto           |                |
+|29	    |Insect Ball            |                |
+|34	    |Iron Bread             |                |
+|40	    |Ulbuconut Milk         |                |
+|42	    |Pie Dough              |                |
+|48	    |Apple Pie              |                |
+|51	    |Orange au Lait         |                |
+|56	    |Mulsum                 |                |
+|60	    |Yagudo Drink           |                |
+|62	    |Apple au Lait          |                |
+|68	    |Colored Egg            |                |
+|72	    |Pear au Lait           |                |
+|79	    |Chocomilk              |                |
+|81	    |Pamama au Lait         |                |
+|86	    |Marron Glace           |                |
+|90	    |Fried Pototo           |                |
+|97	    |Dawn Mulsum            |                |
+|105	|Dragon Fruit au Lait   |                |
 </details>
 <details><summary>Goldsmithing</summary>
 
