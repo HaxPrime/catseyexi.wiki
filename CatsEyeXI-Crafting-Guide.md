@@ -22,6 +22,8 @@ Lastsynth works, here's a useful macro.
 
 Taking your craft to 110 level skill is possible but, you will have challenges as this is level 75 cap and many of the materials post skill cap 100 are not available. Take advantage of skill ups over natural recipe caps.  
 
+
+
 ### Crafting Bonus Items  
 In addition to guild point purchased items, the following items are also available.
 
@@ -79,13 +81,21 @@ Mega moglification is available after placing a crafting stall in your moghouse.
 ![image](https://user-images.githubusercontent.com/108164867/218380347-7a96ce1a-da11-44fe-9924-0110e5a99b9f.png)
 Garbagio is a custom CatsEyeXI NPC located in Port Jeuno (I-8). Trading this NPC cursed armor will return 3 to 12 tatters that correspond to the cursed armor traded. Use this if you are trying for a rare high quality synthesis and have an inventory full of normal quality items.  
 
-[Click here to learn more about Garbagio.](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)
+[Click here to learn more about Garbagio.](https://github.com/CatsAndBoats/catseyexi/wiki/Garbagio)  
+
+### Farming rare items
+---
+Many synthesis recipes require you to farm the items directly from the monsters. Our website has a very powerful item lookup tool. Use this to find the best camps and targets to gather rare materials.  
+[Visit CatsEyeXI.com](https://www.catseyexi.com/)  
+Log in and at the top click database tools and then items.  
+![image](https://user-images.githubusercontent.com/108164867/219165781-a008932a-1779-4e77-923c-c8a6878fb49b.png)
+
 
 
 
 ### Recipes
 ---  
-Click below to view the suggested skill up path for your craft.
+Click below to view the suggested skill up path for your craft. Crafting kits are sold by guild vendors. They increase exponentially in cost as you level up.
 <details><summary>Alchemy</summary>
 
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
