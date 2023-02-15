@@ -119,23 +119,31 @@ Click below to view the suggested skill up path for your craft.
 </details>
 <details><summary>Bonecraft</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
-
+| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
+| ------------- |:-------------:|    :-------------:|	
+|0-50	    |Bonecraft Kits          |                  |
+|4	    |Bone Hairpin            |                  |
+|10	    |Bone Arrowheads         |                  |
+|16	    |Gelatin                 |                  |
+|21	    |Carapace Powder         |                  |
+|25	    |Beetle Ring             |                  |
+|31	    |Beetle Gorget           |                  |
+|33	    |Beetle Arrowheads       |                  |
+|37	    |Horn Ring               |                  |
+|41	    |Bone Knife              |                  |
+|43	    |Horn Arrowheads         |                  |
+|47	    |Horn                    |                  |
+|53	    |Scorpion Arrowheads     |                  |
+|60	    |Scorpion Ring           |                  |
+|64	    |Scorpion Mask           |                  |
+|69	    |Beast Horn              |                  |
+|78	    |Marid Tusk Arrowheads   |                  |
+|81	    |Marid Ring              |                  |
+|87	    |Dragon Mask             |                  |
+|93	    |Carapace Helm           |                  |
+|97	    |Scorpion Helm           |                  |
+|100	    |Chronos Tooth           |                  |
+|100	    |Hajduk Ring             |                  |
 </details>
 <details><summary>Clothcraft</summary>
 
