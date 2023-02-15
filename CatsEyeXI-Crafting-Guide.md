@@ -164,10 +164,15 @@ Click below to view the suggested skill up path for your craft.
 |72	    |[Black Chocobo Fletchings](https://www.bg-wiki.com/ffxi/Black_Chocobo_Fletchings)  |                 |
 |77         |[Colibri Fletchings](https://www.bg-wiki.com/ffxi/Colibri_Fletchings)| |
 |78	    |[Rainbow Thread](https://www.bg-wiki.com/ffxi/Rainbow_Thread)d             |                 |
-|88	    |Wamoura Silk               |                 |
-|94	    |Rainbow Cape               |                 |
-|98	    |Wyrdweave                  |                 |
-|100	    |Swith Cape                 |                 |
+|80         |[Rainbow Cloth](https://www.bg-wiki.com/ffxi/Rainbow_Cloth)| |
+|82         |[Puk Fletchings](https://www.bg-wiki.com/ffxi/Puk_Fletchings)| |
+|84         |[Rainbow Headband](https://www.bg-wiki.com/ffxi/Rainbow_Headband)| |
+|88	    |[Wamoura Silk](https://www.bg-wiki.com/ffxi/Wamoura_Silk)          |                 |
+|90         |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth)| |
+|94	    |[Rainbow Cape](https://www.bg-wiki.com/ffxi/Rainbow_Cape)              |                 |
+|98	    |[Wyrdweave](https://www.bg-wiki.com/ffxi/Wyrdweave)            |Farm the wyrdstrand from king crawlers in Crawler's Nest.|
+|100	    |[Swith Cape](https://www.bg-wiki.com/ffxi/Swith_Cape)                |                 |
+|103       |[Spolia Chapeau](https://www.bg-wiki.com/ffxi/Spolia_Chapeau)| |
 </details>
 <details><summary>Cooking</summary>
 
