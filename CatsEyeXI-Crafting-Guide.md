@@ -188,29 +188,29 @@ Click below to view the suggested skill up path for your craft.
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|	
 |0-50	|Cooking Kits           |                |
-|3	    |Carrot Broth           |                |
-|4	    |Hard-boiled Egg        |                |
-|10	    |Orange Juice           |                |
-|14	    |Tortilla               |                |
-|20	    |Selbina Butter         |                |
-|22	    |Baked Popoto           |                |
-|29	    |Insect Ball            |                |
-|34	    |Iron Bread             |                |
-|40	    |Ulbuconut Milk         |                |
-|42	    |Pie Dough              |                |
-|48	    |Apple Pie              |                |
-|51	    |Orange au Lait         |                |
-|56	    |Mulsum                 |                |
-|60	    |Yagudo Drink           |                |
-|62	    |Apple au Lait          |                |
-|68	    |Colored Egg            |                |
-|72	    |Pear au Lait           |                |
-|79	    |Chocomilk              |                |
-|81	    |Pamama au Lait         |                |
-|86	    |Marron Glace           |                |
-|90	    |Fried Pototo           |                |
-|97	    |Dawn Mulsum            |                |
-|105	|Dragon Fruit au Lait   |                |
+|3	    |[Carrot Broth           ](https://www.bg-wiki.com/ffxi/Carrot_Broth)|                |
+|4	    |[Hard-boiled Egg        ](https://www.bg-wiki.com/ffxi/Hard-boiled_Egg)|                |
+|10	    |[Orange Juice           ](https://www.bg-wiki.com/ffxi/Orange_Juice)|                |
+|14	    |[Tortilla               ](https://www.bg-wiki.com/ffxi/Tortilla)|                |
+|20	    |[Selbina Butter         ](https://www.bg-wiki.com/ffxi/Selbina_Butter)|                |
+|22	    |[Baked Popoto           ](https://www.bg-wiki.com/ffxi/Baked_Popoto)|                |
+|29	    |[Insect Ball            ](https://www.bg-wiki.com/ffxi/Insect_Ball)|                |
+|34	    |[Iron Bread             ](https://www.bg-wiki.com/ffxi/Iron_Bread)|                |
+|40	    |[Ulbuconut Milk         ](https://www.bg-wiki.com/ffxi/Ulbuconut_Milk)|                |
+|42	    |[Pie Dough              ](https://www.bg-wiki.com/ffxi/Pie_Dough)|                |
+|48	    |[Apple Pie              ](https://www.bg-wiki.com/ffxi/Apple_Pie)|                |
+|51	    |[Orange au Lait         ](https://www.bg-wiki.com/ffxi/Orange_au_Lait)|                |
+|56	    |[Mulsum                 ](https://www.bg-wiki.com/ffxi/Mulsum)|                |
+|60	    |[Yagudo Drink           ](https://www.bg-wiki.com/ffxi/Yagudo_Drink)|                |
+|62	    |[Apple au Lait          ](https://www.bg-wiki.com/ffxi/Apple_au_Lait)|                |
+|68	    |[Colored Egg            ](https://www.bg-wiki.com/ffxi/Colored_Egg)|                |
+|72	    |[Pear au Lait           ](https://www.bg-wiki.com/ffxi/Pear_au_Lait)|                |
+|79	    |[Chocomilk              ](https://www.bg-wiki.com/ffxi/Chocomilk)|                |
+|81	    |[Pamama au Lait         ](https://www.bg-wiki.com/ffxi/Pamama_au_Lait)|                |
+|86	    |[Marron Glace           ](https://www.bg-wiki.com/ffxi/Marron_Glace)|                |
+|90	    |[Fried Pototo           ](https://www.bg-wiki.com/ffxi/Fried_Popoto)|                |
+|97	    |[Dawn Mulsum            ](https://www.bg-wiki.com/ffxi/Dawn_Mulsum)|                |
+|105	|[Dragon Fruit au Lait   ](https://www.bg-wiki.com/ffxi/D._Fruit_au_Lait)| |
 </details>
 <details><summary>Goldsmithing</summary>
 
