@@ -139,23 +139,35 @@ Click below to view the suggested skill up path for your craft.
 </details>
 <details><summary>Clothcraft</summary>
 
-* 
-* 
-* 
-* 
-
-| Old       | New          | 
-| ------------- |:-------------:| 
-|  ` `   | ` ` | 
-|  ` `  | ` `   |   
-| ` `  | ` `      |   
-|  ` `      |   ` ` |                                     
-|       ` `                                   |  ` `                       |
-|     ` `                     |                      ` `           |
-|      ` `                   |       ` `                       |
-|  ` `  |  ` `  |
-|  ` `  | ` `
-
+| **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
+| ------------- |:-------------:|    :-------------:|	
+|0-50	    |Clothcraft Kits            |                 |             
+|3	    |[Grass Thread](https://www.bg-wiki.com/ffxi/Grass_Thread)               |                 |
+|4	    |[Grass Cloth](https://www.bg-wiki.com/ffxi/Grass_Cloth)                |                 |
+|8	    |[Cape](https://www.bg-wiki.com/ffxi/Cape)                       |                 |
+|11	    |[Cotton Thread](https://www.bg-wiki.com/ffxi/Cotton_Thread)              |                 |
+|12	    |[Cotton Cloth](https://www.bg-wiki.com/ffxi/Cotton_Cloth)               |                 |
+|18	    |[Cotton Cape](https://www.bg-wiki.com/ffxi/Cotton_Cape)                |                 |
+|22	    |[Linen Cloth](https://www.bg-wiki.com/ffxi/Linen_Cloth)                |                 |
+|27	    |[Linen Robe](https://www.bg-wiki.com/ffxi/Linen_Robe)                 |                 |
+|32	    |[Linen Slacks](https://www.bg-wiki.com/ffxi/Linen_Slacks)               |                 |
+|35	    |[Wool Thread](https://www.bg-wiki.com/ffxi/Wool_Thread)                |                 |
+|37	    |[Wool Cloth](https://www.bg-wiki.com/ffxi/Wool_Cloth)                 |                 |
+|43	    |[Hemp Gorget](https://www.bg-wiki.com/ffxi/Hemp_Gorget)                |                 |
+|45	    |[Velvet Cloth](https://www.bg-wiki.com/ffxi/Velvet_Cloth)               |                 |
+|51	    |[Silk Thread](https://www.bg-wiki.com/ffxi/Silk_Thread)                 |                 |
+|53         [Silk Cloth](https://www.bg-wiki.com/ffxi/Silk_Cloth)| |
+|55         |[Karakul Thread](https://www.bg-wiki.com/ffxi/Karakul_Thread)| |
+|57	    |[Karakul Cloth](https://www.bg-wiki.com/ffxi/Karakul_Cloth)              |                 |
+|62	    |[Green Ribbon](https://www.bg-wiki.com/ffxi/Green_Ribbon)              |                 |
+|67	    |[Apkallu Fletchings](https://www.bg-wiki.com/ffxi/Apkallu_Fletchings) |                 |
+|72	    |[Black Chocobo Fletchings](https://www.bg-wiki.com/ffxi/Black_Chocobo_Fletchings)  |                 |
+|77         |[Colibri Fletchings](https://www.bg-wiki.com/ffxi/Colibri_Fletchings)| |
+|78	    |[Rainbow Thread](https://www.bg-wiki.com/ffxi/Rainbow_Thread)d             |                 |
+|88	    |Wamoura Silk               |                 |
+|94	    |Rainbow Cape               |                 |
+|98	    |Wyrdweave                  |                 |
+|100	    |Swith Cape                 |                 |
 </details>
 <details><summary>Cooking</summary>
 
