@@ -134,7 +134,7 @@ Click below to view the suggested skill up path for your craft.
 |43	    |[Horn Arrowheads         ](https://www.bg-wiki.com/ffxi/Horn_Arrowheads)|                  |
 |47	    |[Horn                    ](https://www.bg-wiki.com/ffxi/Horn)|                  |
 |53	    |[Scorpion Arrowheads     ](https://www.bg-wiki.com/ffxi/Scp._Arrowhd.)|                  |
-|60	    |[Scorpion Ring           |](https://www.bg-wiki.com/ffxi/Scorpion_Ring)                  |
+|60	    |[Scorpion Ring           ](https://www.bg-wiki.com/ffxi/Scorpion_Ring)|                  |
 |64	    |[Scorpion Mask          ](https://www.bg-wiki.com/ffxi/Scorpion_Mask) |                  |
 |69	    |[Beast Horn              ](https://www.bg-wiki.com/ffxi/Beast_Horn)|                  |
 |78	    |[Marid Tusk Arrowheads   ](https://www.bg-wiki.com/ffxi/M._Tusk_Arwhds.)|                  |
