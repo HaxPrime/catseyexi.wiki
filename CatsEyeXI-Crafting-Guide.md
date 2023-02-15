@@ -172,7 +172,7 @@ Click below to view the suggested skill up path for your craft.
 |67	    |[Apkallu Fletchings](https://www.bg-wiki.com/ffxi/Apkallu_Fletchings) |                 |
 |72	    |[Black Chocobo Fletchings](https://www.bg-wiki.com/ffxi/Black_Chocobo_Fletchings)  |                 |
 |77         |[Colibri Fletchings](https://www.bg-wiki.com/ffxi/Colibri_Fletchings)| |
-|78	    |[Rainbow Thread](https://www.bg-wiki.com/ffxi/Rainbow_Thread)d             |                 |
+|78	    |[Rainbow Thread](https://www.bg-wiki.com/ffxi/Rainbow_Thread)             |                 |
 |80         |[Rainbow Cloth](https://www.bg-wiki.com/ffxi/Rainbow_Cloth)| |
 |82         |[Puk Fletchings](https://www.bg-wiki.com/ffxi/Puk_Fletchings)| |
 |84         |[Rainbow Headband](https://www.bg-wiki.com/ffxi/Rainbow_Headband)| |
