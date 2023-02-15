@@ -156,7 +156,7 @@ Click below to view the suggested skill up path for your craft.
 |43	    |[Hemp Gorget](https://www.bg-wiki.com/ffxi/Hemp_Gorget)                |                 |
 |45	    |[Velvet Cloth](https://www.bg-wiki.com/ffxi/Velvet_Cloth)               |                 |
 |51	    |[Silk Thread](https://www.bg-wiki.com/ffxi/Silk_Thread)                 |                 |
-|53         [Silk Cloth](https://www.bg-wiki.com/ffxi/Silk_Cloth)| |
+|53         |[Silk Cloth](https://www.bg-wiki.com/ffxi/Silk_Cloth)| |
 |55         |[Karakul Thread](https://www.bg-wiki.com/ffxi/Karakul_Thread)| |
 |57	    |[Karakul Cloth](https://www.bg-wiki.com/ffxi/Karakul_Cloth)              |                 |
 |62	    |[Green Ribbon](https://www.bg-wiki.com/ffxi/Green_Ribbon)              |                 |
