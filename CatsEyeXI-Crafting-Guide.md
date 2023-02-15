@@ -103,7 +103,7 @@ Click below to view the suggested skill up path for your craft. Crafting kits ar
 |0-50	|Alchemy Kits          |                     |
 |6	    |[Tsurara](https://www.bg-wiki.com/ffxi/Tsurara)|                     |
 |9	    |[Cornstarch](https://www.bg-wiki.com/ffxi/Cornstarch)|                     |
-|11	    |[Poison Dust](https://www.bg-wiki.com/ffxi/Poison_Dust)          |Giant stinger from bees in Wajoam Woodlands.|
+|11	    |[Poison Dust](https://www.bg-wiki.com/ffxi/Poison_Dust)          |Giant stinger from bees in Wajaom Woodlands.|
 |16	    |[Mercury](https://www.bg-wiki.com/ffxi/Mercury)|                     |
 |18	    |[Poison Potion](https://www.bg-wiki.com/ffxi/Poison_Potion)|                     |
 |24	    |[Silent Oil](https://www.bg-wiki.com/ffxi/Silent_Oil)|                     |
