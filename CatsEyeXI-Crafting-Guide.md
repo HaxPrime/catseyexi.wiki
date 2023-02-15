@@ -122,28 +122,29 @@ Click below to view the suggested skill up path for your craft.
 | **NATURAL SKILL CAP**	|      **RECIPE**        | **NOTES** |
 | ------------- |:-------------:|    :-------------:|	
 |0-50	    |Bonecraft Kits          |                  |
-|4	    |Bone Hairpin            |                  |
-|10	    |Bone Arrowheads         |                  |
-|16	    |Gelatin                 |                  |
-|21	    |Carapace Powder         |                  |
-|25	    |Beetle Ring             |                  |
-|31	    |Beetle Gorget           |                  |
-|33	    |Beetle Arrowheads       |                  |
-|37	    |Horn Ring               |                  |
-|41	    |Bone Knife              |                  |
-|43	    |Horn Arrowheads         |                  |
-|47	    |Horn                    |                  |
-|53	    |Scorpion Arrowheads     |                  |
-|60	    |Scorpion Ring           |                  |
-|64	    |Scorpion Mask           |                  |
-|69	    |Beast Horn              |                  |
-|78	    |Marid Tusk Arrowheads   |                  |
-|81	    |Marid Ring              |                  |
-|87	    |Dragon Mask             |                  |
-|93	    |Carapace Helm           |                  |
-|97	    |Scorpion Helm           |                  |
-|100	    |Chronos Tooth           |                  |
-|100	    |Hajduk Ring             |                  |
+|4	    |[Bone Hairpin            ](https://www.bg-wiki.com/ffxi/Bone_Hairpin)|                  |
+|10	    |[Bone Arrowheads         ](https://www.bg-wiki.com/ffxi/Bone_Arrowhd.)|                  |
+|16	    |[Gelatin                 ](https://www.bg-wiki.com/ffxi/Gelatin)|                  |
+|21	    |[Carapace Powder         ](https://www.bg-wiki.com/ffxi/Carap._Powder)|                  |
+|25	    |[Beetle Ring             ](https://www.bg-wiki.com/ffxi/Beetle_Ring)|                  |
+|31	    |[Beetle Gorget           ](https://www.bg-wiki.com/ffxi/Beetle_Gorget)|                  |
+|33	    |[Beetle Arrowheads       ](https://www.bg-wiki.com/ffxi/Beetle_Arrowhd.)|                  |
+|37	    |[Horn Ring               ](https://www.bg-wiki.com/ffxi/Horn_Ring)|                  |
+|41	    |[Bone Knife              ](https://www.bg-wiki.com/ffxi/Bone_Knife)|                  |
+|43	    |[Horn Arrowheads         ](https://www.bg-wiki.com/ffxi/Horn_Arrowheads)|                  |
+|47	    |[Horn                    ](https://www.bg-wiki.com/ffxi/Horn)|                  |
+|53	    |[Scorpion Arrowheads     ](https://www.bg-wiki.com/ffxi/Scp._Arrowhd.)|                  |
+|60	    |[Scorpion Ring           |](https://www.bg-wiki.com/ffxi/Scorpion_Ring)                  |
+|64	    |[Scorpion Mask          ](https://www.bg-wiki.com/ffxi/Scorpion_Mask) |                  |
+|69	    |[Beast Horn              ](https://www.bg-wiki.com/ffxi/Beast_Horn)|                  |
+|78	    |[Marid Tusk Arrowheads   ](https://www.bg-wiki.com/ffxi/M._Tusk_Arwhds.)|                  |
+|81	    |[Marid Ring              ](https://www.bg-wiki.com/ffxi/Marid_Ring)|                  |
+|87	    |[Dragon Mask             ](https://www.bg-wiki.com/ffxi/Dragon_Mask)|                  |
+|93	    |[Carapace Helm           ](https://www.bg-wiki.com/ffxi/Carapace_Helm)|                  |
+|97	    |[Scorpion Helm           ](https://www.bg-wiki.com/ffxi/Scorpion_Helm)|                  |
+|99         |[Wyvern Helm             ](https://www.bg-wiki.com/ffxi/Wyvern_Helm)| |
+|100	    |[Chronos Tooth           ](https://www.bg-wiki.com/ffxi/Chronos_Tooth)|                  |
+
 </details>
 <details><summary>Clothcraft</summary>
 
