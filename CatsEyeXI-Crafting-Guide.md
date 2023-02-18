@@ -1,5 +1,3 @@
-![image](https://user-images.githubusercontent.com/108164867/219170803-13a40db9-8294-4111-b41e-837593ca82e9.png)
-
 Welcome to the CatsEyeXI crafting guide! This will guide will review some basics and provide an optimal skill up path for each craft.
 
 ### General Information
