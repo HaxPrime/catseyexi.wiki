@@ -2,20 +2,27 @@
 This is the documentation for any and all custom drops on CatsEyeXI.  
 Click below to view our changes.  
 
+<details><summary>COP Wyrms</summary>  
 
+</details>
+<details><summary>Dynamis</summary>  
 
-### <details><summary>Dryadic</summary>  
+</details>
+<details><summary>Escha - Ru'Aun</summary>  
 
-| Cursed Armor |
-| ------------- |
-|Cursed Kabuto      |
-|Cursed Kabuto -1	|
-|Cursed Togi        |
-|Cursed Togi -1	    |
-|Cursed Kote        |
-|Cursed Kote -1	    |
-|Cursed Haidate     |
-|Cursed Haidate -1	|
-|Cursed Sune-Ate    |
-|Cursed Sune-Ate -1 |
+</details>
+<details><summary>Lesser Notorious Monsters</summary>  
+
+</details>
+<details><summary>Normal Monsters</summary>  
+
+</details>
+<details><summary>Sky</summary>  
+
+</details>
+<details><summary>TOUA HNM</summary>  
+
+</details>
+<details><summary>Three Kings</summary>  
+
 </details>
