@@ -49,3 +49,36 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 | xipivot       |         
  
 ### Windower  
+ |  **Addons**  |          | **Plug-ins**|
+| ------------- |----------|------------| 
+|autjoin        |          |autoexec    |
+|azuresets      |          |binder      |
+|barfiller      |          |config      |
+|battlemod      |          |delaymenot  |
+|blualert       |          |infobar     |
+|cancel         |          |sandbox     |
+|clock          |          |ssorganizer |
+|consolebg      |          |timers      |
+|distance       |          |weathermon  |
+|enternity      |          |
+|equipviewer    |          |
+|fastcs         |          |
+|fastfollow     |          |
+|findall        |          |
+|gearswap       |          |
+|infobar        |          |
+|invtracker     |          |
+|scoreboard     |          |
+|sellnpc        |          |
+|send           |          |
+|setbgm         |          |
+|shortcut       |          |
+|skillchains    |          |
+|stopwatch      |          |
+|targetinfo     |          |
+|thtracker      |          |
+|timestamp      |          |
+|tparty         |          |
+|tresurepool    |          |
+|xipivot        |          |
+|xivbar         |          |
