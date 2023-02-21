@@ -8,8 +8,44 @@ Using unapproved addons or plugins is an actionable offense and may result in ac
 BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 
 ---  
-### Ashita V3
-
-###  Ashita V4  
-
+### Ashita
+|  **Addons**    |          | **Plug-ins**|
+| ------------- |----------|------------|
+| autojoin      |          |ashitacast     |
+| blumon        |          |dashcam        |
+| blusets       |          |dats           |
+| checker       |          |deeps          |
+| clock         |          |duration       |
+| debuff        |          |hardwaremouse  |
+| distance      |          |legacyac       |
+| drawdistance  |          |lootwhore      |  
+| enternity     |          |minimap        |
+| fastcs        |          |multisend      |
+| filters       |          |screenshot     |
+| find          |          |shorthand      |
+| findall       |          |statustimers   |
+| fps           |          |watchexp       |      
+| hxui          |
+| ibar          |
+| macrofix      |
+| mapdot        |
+| mobdb         |
+| npcit         |
+| pbar          |
+| petinfo       |
+| points        |
+| pupsets       |
+| recast        |
+| rolltracker   |
+| scoreboard    |
+| sellnpc       |
+| sexchange     |
+| skillchains   |
+| sparks        |
+| status        |
+| timers        |
+| timestamp     |
+| tparty        |
+| xipivot       |         
+ 
 ### Windower  
