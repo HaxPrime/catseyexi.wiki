@@ -1,4 +1,4 @@
-### About   
+### <ins>About</ins>   
 This is the approved addon and plug-in list for CatsEyeXI.  
 If you have any questions or would like to see something new reviewed and possibly added to this list then please contact the staff.  
 Cure Please is allowed as long as the player is in control and present while in use.  
@@ -8,8 +8,8 @@ Using unapproved addons or plugins is an actionable offense and may result in ac
 BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 
 ---  
-### Ashita
-|  **Addons**    |          | **Plug-ins**|
+### <ins>Ashita</ins>
+| **Addons**    |          | **Plug-ins**|
 | ------------- |----------|------------|
 | autojoin      |          |ashitacast     |
 | blumon        |          |dashcam        |
@@ -48,7 +48,7 @@ BELLHOP IS STRICTLY FORBIDDEN, AS IT CAN CRASH THE SERVER!
 | tparty        |
 | xipivot       |         
  
-### Windower  
+### <ins>Windower</ins>  
  |  **Addons**  |          | **Plug-ins**|
 | ------------- |----------|------------| 
 |autjoin        |          |autoexec    |
