@@ -1,4 +1,5 @@
-### This is the approved addon and plug-in list for CatsEyeXI.  
+### About   
+This is the approved addon and plug-in list for CatsEyeXI.  
 If you have any questions or would like to see something new reviewed and possibly added to this list then please contact the staff.  
 Cure Please is allowed as long as the player is in control and present while in use.  
 
