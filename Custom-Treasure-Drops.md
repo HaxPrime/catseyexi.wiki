@@ -43,8 +43,14 @@ Click below to view our changes.
 | | [Netherpact Chain](https://www.bg-wiki.com/ffxi/Netherpact_Chain) |20% |
 | | [Succor Ring](https://www.bg-wiki.com/ffxi/Succor_Ring) |5% |
 | | | |
-|[**Apocalyptic Beast**](https://www.bg-wiki.com/ffxi/Apocalyptic_Beast)    |           |              |
-|[**Cirrate Christelle**](https://www.bg-wiki.com/ffxi/Cirrate_Christelle)   |           |              |
+|[**Apocalyptic Beast**](https://www.bg-wiki.com/ffxi/Apocalyptic_Beast)    | [Fatality Belt](https://www.bg-wiki.com/ffxi/Fatality_Belt) |10%  |
+| | [Netherspirit Chain](https://www.bg-wiki.com/ffxi/Netherspirit_Chain) | 20%|
+| | [Zilant Ring](https://www.bg-wiki.com/ffxi/Zilant_Ring) |5% |
+| | | |
+|[**Cirrate Christelle**](https://www.bg-wiki.com/ffxi/Cirrate_Christelle)   |  [Jinx Ampulla](https://www.bg-wiki.com/ffxi/Jinx_Ampulla) | 10%|
+| | [Nethereye Chain](https://www.bg-wiki.com/ffxi/Nethereye_Chain) | 20%|
+| | [Veela Ring](https://www.bg-wiki.com/ffxi/Veela_Ring) |5% |
+| | | |
 |[**Diabolos Club**](https://www.bg-wiki.com/ffxi/Diabolos_Club)        |           |              |
 |[**Diabolos Diamond**](https://www.bg-wiki.com/ffxi/Diabolos_Diamond)    |           |              |
 |[**Diabolos Heart**](https://www.bg-wiki.com/ffxi/Diabolos_Heart)       |           |              |
