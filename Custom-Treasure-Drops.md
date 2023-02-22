@@ -149,11 +149,11 @@ Click below to view our changes.
 | | [Chunk Of Mulcibar's Scoria](https://www.bg-wiki.com/ffxi/Mulcibar%27s_Scoria) |50% |
 | | [Dorje](https://www.bg-wiki.com/ffxi/Dorje) |10% |
 | | [Hachiryu Haramaki](https://www.bg-wiki.com/ffxi/Hachiryu_Haramaki) |10% |
+| | [Ixion Cloak](https://www.bg-wiki.com/ffxi/Ixion_Cloak)  |20% |
 | | [Nanatsusayanotachi](https://www.bg-wiki.com/ffxi/Nanatsusaya) | 10%|
+| | [Ree Habalo's Headgear](https://www.bg-wiki.com/ffxi/Ree%27s_Headgear)  |20% |
 | | [Shenlong's Baghnakhs](https://www.bg-wiki.com/ffxi/Shlng._Baghnakhs) |10% |
 | | [Wise Strap](https://www.bg-wiki.com/ffxi/Wise_Strap) |5% |
-| | [Ixion Cloak](https://www.bg-wiki.com/ffxi/Ixion_Cloak)  |20% |
-| | [Ree Habalo's Headgear](https://www.bg-wiki.com/ffxi/Ree%27s_Headgear)  |20% |
 | | | |
 |[**Escha Seiryu**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#seiryu)  |                 |               |
 |[**Escha Suzaku**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#suzaku)  |                 |               |
