@@ -87,7 +87,14 @@ Click below to view our changes.
 | | [Netherfield Chain](https://www.bg-wiki.com/ffxi/Netherfield_Chain) | 20%|
 | | [Verthandi's Gem](https://www.bg-wiki.com/ffxi/Verthandi%27s_Gem) |5% |
 | | | |
-|[**Dynamis Lord**](https://www.bg-wiki.com/ffxi/Dynamis_Lord)         |           |              |
+|[**Dynamis Lord**](https://www.bg-wiki.com/ffxi/Dynamis_Lord)         | [Hecate's Cape](https://www.bg-wiki.com/ffxi/Hecate%27s_Cape) | 10%|
+| | [Nightfall](https://www.bg-wiki.com/ffxi/Nightfall) |5%|
+| | [Nocturnus Helm](https://www.bg-wiki.com/ffxi/Nocturnus_Helm) |5%|
+| | [Nocturnus Mail](https://www.bg-wiki.com/ffxi/Nocturnus_Mail) | 5%|
+| | [Reign Grip](https://www.bg-wiki.com/ffxi/Reign_Grip) | 10%|
+| | [Rubber Harness](https://www.bg-wiki.com/ffxi/Rubber_Harness) |20% |
+| | [Tiercel Necklace](https://www.bg-wiki.com/ffxi/Tiercel_Necklace) | 10%|
+| | | |
 |[**Goblin Golem**](https://www.bg-wiki.com/ffxi/Goblin_Golem)         |           |              |
 |[**Gu'Dha Effigy**](https://www.bg-wiki.com/ffxi/Gu%27Dha_Effigy)        |           |              |
 |[**Overlord's Tombstone**](https://www.bg-wiki.com/ffxi/Overlord%27s_Tombstone) |           |              |
