@@ -155,18 +155,18 @@ Click below to view our changes.
 | | [Shenlong's Baghnakhs](https://www.bg-wiki.com/ffxi/Shlng._Baghnakhs) |10% |
 | | [Wise Strap](https://www.bg-wiki.com/ffxi/Wise_Strap) |5% |
 | | | |
-|[**Escha Seiryu**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#seiryu)  | [Bodb's Pigaches](https://www.bg-wiki.com/ffxi/Bodb%27s_Pigaches) | |
-| | [Cashmere Wool](https://www.bg-wiki.com/ffxi/Cashmere_Wool)           | |
-| | [Cashmere Wool](https://www.bg-wiki.com/ffxi/Cashmere_Wool) | |
-| | [Crapaud Earring](https://www.bg-wiki.com/ffxi/Crapaud_Earring)         | |
-| | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)           | |
-| | [Ea's Crackows](https://www.bg-wiki.com/ffxi/Ea%27s_Crackows)            | |
-| | [Freyr's Ledelsens](https://www.bg-wiki.com/ffxi/Freyr%27s_Ledelsens)        | |
-| | [Koschei Crackows](https://www.bg-wiki.com/ffxi/Koschei_Crackows)        | |
-| | [Phobos's Sabatons](https://www.bg-wiki.com/ffxi/Phobos%27s_Sabat.)        | |
-| | [Prester](https://www.bg-wiki.com/ffxi/Prester)                 | |
-| | [Tsukikazu Sune-ate](https://www.bg-wiki.com/ffxi/T.kazu_Sune-Ate)      | |
-| | [Zha'Go's Barbut](https://www.bg-wiki.com/ffxi/Zha'Go's_Barbut)          | |
+|[**Escha Seiryu**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#seiryu)  | [Bodb's Pigaches](https://www.bg-wiki.com/ffxi/Bodb%27s_Pigaches) |10% |
+| | [Cashmere Wool](https://www.bg-wiki.com/ffxi/Cashmere_Wool)           |60% |
+| | [Cashmere Wool](https://www.bg-wiki.com/ffxi/Cashmere_Wool) |100% |
+| | [Crapaud Earring](https://www.bg-wiki.com/ffxi/Crapaud_Earring)         |10%|
+| | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)           |60% |
+| | [Ea's Crackows](https://www.bg-wiki.com/ffxi/Ea%27s_Crackows)            |10% |
+| | [Freyr's Ledelsens](https://www.bg-wiki.com/ffxi/Freyr%27s_Ledelsens)        |10% |
+| | [Koschei Crackows](https://www.bg-wiki.com/ffxi/Koschei_Crackows)        |15% |
+| | [Phobos's Sabatons](https://www.bg-wiki.com/ffxi/Phobos%27s_Sabat.)        |10% |
+| | [Prester](https://www.bg-wiki.com/ffxi/Prester)                 | 15%|
+| | [Tsukikazu Sune-ate](https://www.bg-wiki.com/ffxi/T.kazu_Sune-Ate)      |10% |
+| | [Zha'Go's Barbut](https://www.bg-wiki.com/ffxi/Zha'Go's_Barbut)          | 10%|
 | | | |
 |[**Escha Suzaku**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#suzaku)  |                 |               |
 </details>
