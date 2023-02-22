@@ -131,17 +131,17 @@ Click below to view our changes.
 | | [Macha's Pigaches](https://www.bg-wiki.com/ffxi/Macha%27s_Pigaches) |10% |
 | | [Nimue's Tights](https://www.bg-wiki.com/ffxi/Nimue%27s_Tights) |10% |
 | | | |
-|[**Escha Genbu**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#genbu)   | Behemoth Hide | |
-| | Behemoth Hide (group 1) | |
-| | Deimoss Gauntlets | |
-| | Enlils Kolluks | |
-| | Fenian Ring | |
-| | Freya's Gloves | |
-| | Gnadbhods Helm | |
-| | Hikazu Gote | |
-| | Machas Cuffs | |
-| | Ruler | |
-| | Witch Sash | |
+|[**Escha Genbu**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#genbu)   | [Behemoth Hide](https://www.bg-wiki.com/ffxi/Behemoth_Hide) |60% |
+| | [Behemoth Hide](https://www.bg-wiki.com/ffxi/Behemoth_Hide) |100% |
+| | [Deimos's Gauntlets](https://www.bg-wiki.com/ffxi/Deimos%27s_Gnt.) |10% |
+| | [Enlil's Kolluks](https://www.bg-wiki.com/ffxi/Enlil%27s_Kolluks) |10% |
+| | [Fenian Ring](https://www.bg-wiki.com/ffxi/Fenian_Ring) |15% |
+| | [Freya's Gloves](https://www.bg-wiki.com/ffxi/Freya%27s_Gloves) |10% |
+| | [Gnadbhod's Helm](https://www.bg-wiki.com/ffxi/Gnadbhod%27s_Helm) |5% |
+| | [Hikazu Gote](https://www.bg-wiki.com/ffxi/Hikazu_Gote) |10% |
+| | [Macha's Cuffs](https://www.bg-wiki.com/ffxi/Macha%27s_Cuffs) |10% |
+| | [Ruler](https://www.bg-wiki.com/ffxi/Ruler) | 15%|
+| | [Witch Sash](https://www.bg-wiki.com/ffxi/Witch_Sash) |10% |
 | | | |
 |[**Escha Kirin**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#kirin)   |                 |               |
 |[**Escha Seiryu**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#seiryu)  |                 |               |
