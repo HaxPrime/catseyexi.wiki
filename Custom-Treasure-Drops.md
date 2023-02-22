@@ -215,7 +215,10 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | -------------|:-------------:|:-------------:|
-|[**Brigandish Blade**](https://www.bg-wiki.com/ffxi/Brigandish_Blade)|               |                   |
+|[**Brigandish Blade**](https://www.bg-wiki.com/ffxi/Brigandish_Blade)| Bloodwood Lumber |10% |
+| | Palladian Brass Ore |10% |
+| | Phrygian Ore | 10%|
+| | Thokcha Ore | 10%|
 | | | |
 |[**Byakko**](https://www.bg-wiki.com/ffxi/Byakko)         |               |                   |
 | | | |
