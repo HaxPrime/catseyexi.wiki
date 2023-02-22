@@ -184,21 +184,21 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-| [Ash Dragon](https://www.bg-wiki.com/ffxi/Ash_Dragon)             | |               |
+| [Ash Dragon](https://www.bg-wiki.com/ffxi/Ash_Dragon)             | [Dragon Staff](https://www.bg-wiki.com/ffxi/Dragon_Staff)|30% |
+| | |                                                                                 
+| [Bune](https://www.bg-wiki.com/ffxi/Bune)                   | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)|25%|
 | | |                                                                                 |
-| [Bune](https://www.bg-wiki.com/ffxi/Bune)                   | |                     |
+| [Guivre ](https://www.bg-wiki.com/ffxi/Guivre)                | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)| 25%|
 | | |                                                                                 |
-| [Guivre ](https://www.bg-wiki.com/ffxi/Guivre)                | |                   |
+| [Novv the Whitehearted](https://www.bg-wiki.com/ffxi/Novv_the_Whitehearted)  | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |  10%  |
 | | |                                                                                 |
-| [Novv the Whitehearted](https://www.bg-wiki.com/ffxi/Novv_the_Whitehearted)  | |    |
+| [Ocean Sahagin](https://www.bg-wiki.com/ffxi/Ocean_Sahagin)          | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |     33%       |
 | | |                                                                                 |
-| [Ocean Sahagin](https://www.bg-wiki.com/ffxi/Ocean_Sahagin)          | |            |
+| [Roc](https://www.bg-wiki.com/ffxi/Roc)                    | [Shining Cloth](https://www.bg-wiki.com/ffxi/Shining_Cloth) |     25%                 |
 | | |                                                                                 |
-| [Roc](https://www.bg-wiki.com/ffxi/Roc)                    | |                      |
+| [Ungur](https://www.bg-wiki.com/ffxi/Ungur)                  | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)|        25%    |
 | | |                                                                                 |
-| [Ungur](https://www.bg-wiki.com/ffxi/Ungur)                  | |                    |
-| | |                                                                                 |
-| [Zuug the Shoreleaper](https://www.bg-wiki.com/ffxi/Zuug_the_Shoreleaper)   | |     |
+| [Zuug the Shoreleaper](https://www.bg-wiki.com/ffxi/Zuug_the_Shoreleaper)   | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |   10%  |
 </details>
 <details><summary>Normal Monsters</summary>  
 
