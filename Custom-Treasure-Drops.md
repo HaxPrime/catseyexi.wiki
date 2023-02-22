@@ -110,7 +110,10 @@ Click below to view our changes.
 | | [Nyx Gorget](https://www.bg-wiki.com/ffxi/Nyx_Gorget) |10% |
 | | [Rubber Cap](https://www.bg-wiki.com/ffxi/Rubber_Cap) |20% |
 | | | |
-|[**Tzee Xicu Idol**](https://www.bg-wiki.com/ffxi/Tzee_Xicu_Idol)       |           |              |
+|[**Tzee Xicu Idol**](https://www.bg-wiki.com/ffxi/Tzee_Xicu_Idol)       | [Blobnag Ring](https://www.bg-wiki.com/ffxi/Blobnag_Ring) |5% |
+| | [Pagondas Earring](https://www.bg-wiki.com/ffxi/Pagondas_Earring) | 10%|
+| | [Rubber Gloves](https://www.bg-wiki.com/ffxi/Rubber_Gloves) | 20%|
+| | [Veela Cape](https://www.bg-wiki.com/ffxi/Veela_Cape) |10% |
 </details>
 <details><summary>Escha - Ru'Aun</summary>  
 
