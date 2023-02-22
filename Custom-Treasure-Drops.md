@@ -168,7 +168,17 @@ Click below to view our changes.
 | | [Tsukikazu Sune-ate](https://www.bg-wiki.com/ffxi/T.kazu_Sune-Ate)      |10% |
 | | [Zha'Go's Barbut](https://www.bg-wiki.com/ffxi/Zha'Go's_Barbut)          | 10%|
 | | | |
-|[**Escha Suzaku**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#suzaku)  |                 |               |
+|[**Escha Suzaku**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#suzaku)  | [Anu's Gaiters](https://www.bg-wiki.com/ffxi/Anu%27s_Gaiters) |10% |
+| | [Cuchulain's Belt](https://www.bg-wiki.com/ffxi/Cuchulain%27s_Belt)     | 10%|
+| | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)       | 60%|
+| | [Enhancing Mantle](https://www.bg-wiki.com/ffxi/Enhancing_Mantle)    |15% |
+| | [Enyo's Leggings](https://www.bg-wiki.com/ffxi/Enyo%27s_Leggings)      | 10%|
+| | [Hoshikazu Kyahan](https://www.bg-wiki.com/ffxi/H.kazu_Kyahan)    | 10%|
+| | [Karasutengu Kogake](https://www.bg-wiki.com/ffxi/Karasutengu)  |10% |
+| | [Nemain's Sabots](https://www.bg-wiki.com/ffxi/Nemain%27s_Sabots)      |10% |
+| | [Njord's Ledelsens](https://www.bg-wiki.com/ffxi/Njord%27s_Ledelsens)    | 10%|
+| | [Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot)    | 60%|
+| | [Roundel Earring](https://www.bg-wiki.com/ffxi/Roundel_Earring)     |15% |
 </details>
 <details><summary>Lesser Notorious Monsters</summary>  
 
