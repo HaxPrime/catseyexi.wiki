@@ -95,8 +95,16 @@ Click below to view our changes.
 | | [Rubber Harness](https://www.bg-wiki.com/ffxi/Rubber_Harness) |20% |
 | | [Tiercel Necklace](https://www.bg-wiki.com/ffxi/Tiercel_Necklace) | 10%|
 | | | |
-|[**Goblin Golem**](https://www.bg-wiki.com/ffxi/Goblin_Golem)         |           |              |
-|[**Gu'Dha Effigy**](https://www.bg-wiki.com/ffxi/Gu%27Dha_Effigy)        |           |              |
+|[**Goblin Golem**](https://www.bg-wiki.com/ffxi/Goblin_Golem)         | [Fierce Belt](https://www.bg-wiki.com/ffxi/Fierce_Belt) |10% |
+| | [Galdr Ring](https://www.bg-wiki.com/ffxi/Galdr_Ring) | 5%|
+| | [Repelling Collar](https://www.bg-wiki.com/ffxi/Repelling_Collar) |10% |
+| | [Rubber Chausses](https://www.bg-wiki.com/ffxi/Rubber_Chausses) |20% |
+| | | |
+|[**Gu'Dha Effigy**](https://www.bg-wiki.com/ffxi/Gu%27Dha_Effigy)        | [Choreia Earring](https://www.bg-wiki.com/ffxi/Choreia_Earring) |10% |
+| | [Corneus Ring](https://www.bg-wiki.com/ffxi/Corneus_Ring) |5% |
+| | [Halting Stole](https://www.bg-wiki.com/ffxi/Halting_Stole) | 10%|
+| | [Rubber Soles](https://www.bg-wiki.com/ffxi/Rubber_Soles) | 20%|
+| | | |
 |[**Overlord's Tombstone**](https://www.bg-wiki.com/ffxi/Overlord%27s_Tombstone) |           |              |
 |[**Tzee Xicu Idol**](https://www.bg-wiki.com/ffxi/Tzee_Xicu_Idol)       |           |              |
 </details>
