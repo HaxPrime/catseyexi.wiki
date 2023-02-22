@@ -215,19 +215,29 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | -------------|:-------------:|:-------------:|
-|Brigandish Blade| 1               |                   |
-|                |2|             |
-|Byakko          |               |                   |
-|Despot          |               |                   |
-|Faust           |               |                   |
-|Genbu           |               |                   |
-|Kirin           |               |                   |
-|Mother Globe    |               |                   |
-|Olla Grande     |               |                   |
-|Seiryu          |               |                   |
-|Suzaku          |               |                   |
-|Ullikummi       |               |                   |
-|Zipacna         |               |                   |
+|[**Brigandish Blade**](https://www.bg-wiki.com/ffxi/Brigandish_Blade)|               |                   |
+| | | |
+|[**Byakko**](https://www.bg-wiki.com/ffxi/Byakko)         |               |                   |
+| | | |
+|[**Despot**](https://www.bg-wiki.com/ffxi/Despot)          |               |                   |
+| | | |
+|[**Faust**](https://www.bg-wiki.com/ffxi/Faust)           |               |                   |
+| | | |
+|[**Genbu**](https://www.bg-wiki.com/ffxi/Genbu)           |               |                   |
+| | | |
+|[**Kirin**](https://www.bg-wiki.com/ffxi/Kirin)          |               |                   |
+| | | |
+|[**Mother Globe**](https://www.bg-wiki.com/ffxi/Mother_Globe)    |               |                   |
+| | | |
+|[**Olla Grande**](https://www.bg-wiki.com/ffxi/Olla_Grande)     |               |                   |
+| | | |
+|[**Seiryu**](https://www.bg-wiki.com/ffxi/Seiryu)         |               |                   |
+| | | |
+|[**Suzaku**](https://www.bg-wiki.com/ffxi/Suzaku)         |               |                   |
+| | | |
+|[**Ullikummi**](https://www.bg-wiki.com/ffxi/Ullikummi)       |               |                   |
+| | | |
+|[**Zipacna**](https://www.bg-wiki.com/ffxi/Zipacna)         |               |                   |
 </details>
 <details><summary>TOUA HNM</summary>  
 
