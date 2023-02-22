@@ -155,7 +155,19 @@ Click below to view our changes.
 | | [Shenlong's Baghnakhs](https://www.bg-wiki.com/ffxi/Shlng._Baghnakhs) |10% |
 | | [Wise Strap](https://www.bg-wiki.com/ffxi/Wise_Strap) |5% |
 | | | |
-|[**Escha Seiryu**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#seiryu)  |                 |               |
+|[**Escha Seiryu**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#seiryu)  | [Bodb's Pigaches](https://www.bg-wiki.com/ffxi/Bodb%27s_Pigaches) | |
+| | [Cashmere Wool](https://www.bg-wiki.com/ffxi/Cashmere_Wool)           | |
+| | [Cashmere Wool](https://www.bg-wiki.com/ffxi/Cashmere_Wool) | |
+| | [Crapaud Earring](https://www.bg-wiki.com/ffxi/Crapaud_Earring)         | |
+| | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)           | |
+| | [Ea's Crackows](https://www.bg-wiki.com/ffxi/Ea%27s_Crackows)            | |
+| | [Freyr's Ledelsens](https://www.bg-wiki.com/ffxi/Freyr%27s_Ledelsens)        | |
+| | [Koschei Crackows](https://www.bg-wiki.com/ffxi/Koschei_Crackows)        | |
+| | [Phobos's Sabatons](https://www.bg-wiki.com/ffxi/Phobos%27s_Sabat.)        | |
+| | [Prester](https://www.bg-wiki.com/ffxi/Prester)                 | |
+| | [Tsukikazu Sune-ate](https://www.bg-wiki.com/ffxi/T.kazu_Sune-Ate)      | |
+| | [Zha'Go's Barbut](https://www.bg-wiki.com/ffxi/Zha'Go's_Barbut)          | |
+| | | |
 |[**Escha Suzaku**](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#suzaku)  |                 |               |
 </details>
 <details><summary>Lesser Notorious Monsters</summary>  
