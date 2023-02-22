@@ -119,11 +119,22 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-|Escha Byakko  |                 |               |
-|Escha Genbu   |                 |               |
-|Escha Kirin   |                 |               |
-|Escha Seiryu  |                 |               |
-|Escha Suzaku  |                 |               |
+|[Escha Byakko](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#byakko)  | [Assault Earring](https://www.bg-wiki.com/ffxi/Assault_Earring) |15% |
+| | [Balestarius](https://www.bg-wiki.com/ffxi/Balestarius) | 15%|
+| | [Cerberus Leather](https://www.bg-wiki.com/ffxi/Cerber._Leather) |60% |
+| | [Cuchulain's Mantle](https://www.bg-wiki.com/ffxi/Cuchulain%27s_Mantle) |10% |
+| | [Damascus Ingot](https://www.bg-wiki.com/ffxi/Damascus_Ingot) |60% |
+| | [Deimos's Leggings](https://www.bg-wiki.com/ffxi/Deimos%27s_Leggings) |10% |
+| | [Enlil's Crackows](https://www.bg-wiki.com/ffxi/Enlil%27s_Crackows) |10% |
+| | [Freya's Ledelsens](https://www.bg-wiki.com/ffxi/Freya%27s_Ledelsens) |10% |
+| | [Hikazu Sune-Ate](https://www.bg-wiki.com/ffxi/Hikazu_Sune-Ate) |10% |
+| | [Macha's Pigaches](https://www.bg-wiki.com/ffxi/Macha%27s_Pigaches) |10% |
+| | [Nimue's Tights](https://www.bg-wiki.com/ffxi/Nimue%27s_Tights) |10% |
+| | | |
+|[Escha Genbu](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#genbu)   |                 |               |
+|[Escha Kirin](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#kirin)   |                 |               |
+|[Escha Seiryu](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#seiryu)  |                 |               |
+|[Escha Suzaku](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#suzaku)  |                 |               |
 </details>
 <details><summary>Lesser Notorious Monsters</summary>  
 
