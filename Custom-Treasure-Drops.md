@@ -131,7 +131,18 @@ Click below to view our changes.
 | | [Macha's Pigaches](https://www.bg-wiki.com/ffxi/Macha%27s_Pigaches) |10% |
 | | [Nimue's Tights](https://www.bg-wiki.com/ffxi/Nimue%27s_Tights) |10% |
 | | | |
-|[Escha Genbu](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#genbu)   |                 |               |
+|[Escha Genbu](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#genbu)   | Behemoth Hide | |
+| | Behemoth Hide (group 1) | |
+| | Deimoss Gauntlets | |
+| | Enlils Kolluks | |
+| | Fenian Ring | |
+| | Freya's Gloves | |
+| | Gnadbhods Helm | |
+| | Hikazu Gote | |
+| | Machas Cuffs | |
+| | Ruler | |
+| | Witch Sash | |
+| | | |
 |[Escha Kirin](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#kirin)   |                 |               |
 |[Escha Seiryu](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#seiryu)  |                 |               |
 |[Escha Suzaku](https://github.com/CatsAndBoats/catseyexi/wiki/Sky-2.0-(Escha-Ru%E2%80%99Aun)#suzaku)  |                 |               |
