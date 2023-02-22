@@ -35,19 +35,25 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-|[Angra Mainyu](https://www.bg-wiki.com/ffxi/Angra_Mainyu)         |           |              |
-|[Antaeus](https://www.bg-wiki.com/ffxi/Antaeus)              |           |              |
-|[Apocalyptic Beast](https://www.bg-wiki.com/ffxi/Apocalyptic_Beast)    |           |              |
-|[Cirrate Christelle](https://www.bg-wiki.com/ffxi/Cirrate_Christelle)   |           |              |
-|[Diabolos Club](https://www.bg-wiki.com/ffxi/Diabolos_Club)        |           |              |
-|[Diabolos Diamond ](https://www.bg-wiki.com/ffxi/Diabolos_Diamond)    |           |              |
-|[Diabolos Heart](https://www.bg-wiki.com/ffxi/Diabolos_Heart)       |           |              |
-|[Diabolos Spade](https://www.bg-wiki.com/ffxi/Diabolos_Spade)       |           |              |
-|[Dynamis Lord](https://www.bg-wiki.com/ffxi/Dynamis_Lord)         |           |              |
-|[Goblin Golem](https://www.bg-wiki.com/ffxi/Goblin_Golem)         |           |              |
-|[Gu'Dha Effigy](https://www.bg-wiki.com/ffxi/Gu%27Dha_Effigy)        |           |              |
-|[Overlord's Tombstone](https://www.bg-wiki.com/ffxi/Overlord%27s_Tombstone) |           |              |
-|[Tzee Xicu Idol](https://www.bg-wiki.com/ffxi/Tzee_Xicu_Idol)       |           |              |
+|[**Angra Mainyu**](https://www.bg-wiki.com/ffxi/Angra_Mainyu)         |[Backlash Torque](https://www.bg-wiki.com/ffxi/Backlash_Torque)| 10% |
+| |[Nethercant Chain](https://www.bg-wiki.com/ffxi/Nethercant_Chain) | 20%|
+| |[Strigoi Ring](https://www.bg-wiki.com/ffxi/Strigoi_Ring) |5% |
+| | | |
+|[**Antaeus**](https://www.bg-wiki.com/ffxi/Antaeus)              |  [Alert Ring](https://www.bg-wiki.com/ffxi/Alert_Ring) | |
+| | [Netherpact Chain](https://www.bg-wiki.com/ffxi/Netherpact_Chain) | |
+| | [Succor Ring](https://www.bg-wiki.com/ffxi/Succor_Ring) | |
+| | | |
+|[**Apocalyptic Beast**](https://www.bg-wiki.com/ffxi/Apocalyptic_Beast)    |           |              |
+|[**Cirrate Christelle**](https://www.bg-wiki.com/ffxi/Cirrate_Christelle)   |           |              |
+|[**Diabolos Club**](https://www.bg-wiki.com/ffxi/Diabolos_Club)        |           |              |
+|[**Diabolos Diamond**](https://www.bg-wiki.com/ffxi/Diabolos_Diamond)    |           |              |
+|[**Diabolos Heart**](https://www.bg-wiki.com/ffxi/Diabolos_Heart)       |           |              |
+|[**Diabolos Spade**](https://www.bg-wiki.com/ffxi/Diabolos_Spade)       |           |              |
+|[**Dynamis Lord**](https://www.bg-wiki.com/ffxi/Dynamis_Lord)         |           |              |
+|[**Goblin Golem**](https://www.bg-wiki.com/ffxi/Goblin_Golem)         |           |              |
+|[**Gu'Dha Effigy**](https://www.bg-wiki.com/ffxi/Gu%27Dha_Effigy)        |           |              |
+|[**Overlord's Tombstone**](https://www.bg-wiki.com/ffxi/Overlord%27s_Tombstone) |           |              |
+|[**Tzee Xicu Idol**](https://www.bg-wiki.com/ffxi/Tzee_Xicu_Idol)       |           |              |
 </details>
 <details><summary>Escha - Ru'Aun</summary>  
 
