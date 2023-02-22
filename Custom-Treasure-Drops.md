@@ -105,7 +105,11 @@ Click below to view our changes.
 | | [Halting Stole](https://www.bg-wiki.com/ffxi/Halting_Stole) | 10%|
 | | [Rubber Soles](https://www.bg-wiki.com/ffxi/Rubber_Soles) | 20%|
 | | | |
-|[**Overlord's Tombstone**](https://www.bg-wiki.com/ffxi/Overlord%27s_Tombstone) |           |              |
+|[**Overlord's Tombstone**](https://www.bg-wiki.com/ffxi/Overlord%27s_Tombstone) | [Hirudinea Earring](https://www.bg-wiki.com/ffxi/Hirudinea_Earring) | 10%|
+| | [Karka Ring](https://www.bg-wiki.com/ffxi/Karka_Ring) |5%|
+| | [Nyx Gorget](https://www.bg-wiki.com/ffxi/Nyx_Gorget) |10% |
+| | [Rubber Cap](https://www.bg-wiki.com/ffxi/Rubber_Cap) |20% |
+| | | |
 |[**Tzee Xicu Idol**](https://www.bg-wiki.com/ffxi/Tzee_Xicu_Idol)       |           |              |
 </details>
 <details><summary>Escha - Ru'Aun</summary>  
