@@ -23,7 +23,13 @@ Click below to view our changes.
 | | [Nemain's Robe](https://www.bg-wiki.com/ffxi/Nemain%27s_Robe) |15% |
 | | [Njord's Jerkin](https://www.bg-wiki.com/ffxi/Njord%27s_Jerkin) |15% |
 | | | |
-|[**Vrtra**](https://www.bg-wiki.com/ffxi/Vrtra)            |                |            |
+|[**Vrtra**](https://www.bg-wiki.com/ffxi/Vrtra)            | [Bahamut's Staff](https://www.bg-wiki.com/ffxi/Bahamut%27s_Staff) |5%  |
+| | [Deimos's Cuirass](https://www.bg-wiki.com/ffxi/Deimos%27s_Cuirass) | 15%|
+| | [Enlil's Gambison](https://www.bg-wiki.com/ffxi/Enlil%27s_Gambison) |15% |
+| | [Freya's Jerkin](https://www.bg-wiki.com/ffxi/Freya%27s_Jerkin) |15% |
+| | [Hikazu Hara-Ate](https://www.bg-wiki.com/ffxi/Hikazu_Hara-Ate) |15% |
+| | [Macha's Coat](https://www.bg-wiki.com/ffxi/Macha%27s_Coat) |15% |
+| | [Morgana Cotehardie](https://www.bg-wiki.com/ffxi/Mrgn._Cotehardie) |5% |
 </details>
 <details><summary>Dynamis</summary>  
 
