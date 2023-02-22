@@ -184,32 +184,32 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-| [Ash Dragon](https://www.bg-wiki.com/ffxi/Ash_Dragon)             | [Dragon Staff](https://www.bg-wiki.com/ffxi/Dragon_Staff)|30% |
+| [**Ash Dragon**](https://www.bg-wiki.com/ffxi/Ash_Dragon)             | [Dragon Staff](https://www.bg-wiki.com/ffxi/Dragon_Staff)|30% |
 | | |                                                                                 
-| [Bune](https://www.bg-wiki.com/ffxi/Bune)                   | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)|25%|
+| [**Bune**](https://www.bg-wiki.com/ffxi/Bune)                   | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)|25%|
 | | | |
-| [Charybdis](https://www.bg-wiki.com/ffxi/Charybdis) | [Angel Skin](https://www.bg-wiki.com/ffxi/Angel_Skin) | 7%  |
+| [**Charybdis**](https://www.bg-wiki.com/ffxi/Charybdis) | [Angel Skin](https://www.bg-wiki.com/ffxi/Angel_Skin) | 7%  |
 | | |                                                                                 |
-| [Guivre ](https://www.bg-wiki.com/ffxi/Guivre)                | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)| 25%|
+| [**Guivre** ](https://www.bg-wiki.com/ffxi/Guivre)                | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)| 25%|
 | | |                                                                                 |
-| [Novv the Whitehearted](https://www.bg-wiki.com/ffxi/Novv_the_Whitehearted)  | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |  10%  |
+| [**Novv the Whitehearted**](https://www.bg-wiki.com/ffxi/Novv_the_Whitehearted)  | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |  10%  |
 | | |                                                                                 |
-| [Ocean Sahagin](https://www.bg-wiki.com/ffxi/Ocean_Sahagin)          | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |     33%       |
+| [**Ocean Sahagin**](https://www.bg-wiki.com/ffxi/Ocean_Sahagin)          | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |     33%       |
 | | |                                                                                 |
-| [Roc](https://www.bg-wiki.com/ffxi/Roc)                    | [Shining Cloth](https://www.bg-wiki.com/ffxi/Shining_Cloth) |     25%                 |
+| [**Roc**](https://www.bg-wiki.com/ffxi/Roc)                    | [Shining Cloth](https://www.bg-wiki.com/ffxi/Shining_Cloth) |     25%                 |
 | | |                                                                                 |
-| [Ungur](https://www.bg-wiki.com/ffxi/Ungur)                  | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)|        25%    |
+| [**Ungur**](https://www.bg-wiki.com/ffxi/Ungur)                  | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)|        25%    |
 | | |                                                                                 |
-| [Zuug the Shoreleaper](https://www.bg-wiki.com/ffxi/Zuug_the_Shoreleaper)   | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |   10%  |
+| [**Zuug the Shoreleaper**](https://www.bg-wiki.com/ffxi/Zuug_the_Shoreleaper)   | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |   10%  |
 </details>
 <details><summary>Normal Monsters</summary>  
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-| [Eschan Proxie](https://www.bg-wiki.com/ffxi/Eschan_Porxie) | [Bead Pouch](https://www.bg-wiki.com/ffxi/Bead_Pouch)    | 22%   |
+| [**Eschan Proxie**](https://www.bg-wiki.com/ffxi/Eschan_Porxie) | [Bead Pouch](https://www.bg-wiki.com/ffxi/Bead_Pouch)    | 22%   |
 | | [Porxie Pork](https://www.bg-wiki.com/ffxi/Porxie_Pork) |4% |
 | | | |
-| [Nostokulshedra](https://ffxiclopedia.fandom.com/wiki/Nostokulshedra?so=search) | [Angel Skin](https://www.bg-wiki.com/ffxi/Angel_Skin)   |  4%  |
+| [**Nostokulshedra**](https://ffxiclopedia.fandom.com/wiki/Nostokulshedra?so=search) | [Angel Skin](https://www.bg-wiki.com/ffxi/Angel_Skin)   |  4%  |
 </details>
 <details><summary>Sky</summary>  
 
