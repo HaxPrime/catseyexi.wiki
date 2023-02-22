@@ -220,11 +220,18 @@ Click below to view our changes.
 | | [Phrygian Ore](https://www.bg-wiki.com/ffxi/Phrygian_Ore) | 10%|
 | | [Thokcha Ore](https://www.bg-wiki.com/ffxi/Thokcha_Ore) | 10%|
 | | | |
-|[**Byakko**](https://www.bg-wiki.com/ffxi/Byakko)         |               |                   |
+|[**Byakko**](https://www.bg-wiki.com/ffxi/Byakko)         | [Hadean Abjuration: Feet](https://www.bg-wiki.com/ffxi/H.Abjuration:_Ft.) | 10%|
+| | [Phantasmal Abjuration: Feet](https://www.bg-wiki.com/ffxi/P.Abjuration:_Ft.) | 10%|
 | | | |
-|[**Despot**](https://www.bg-wiki.com/ffxi/Despot)          |               |                   |
+|[**Despot**](https://www.bg-wiki.com/ffxi/Despot)          |  [Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bldwd._Lumber) |10% |
+| | [Palladian Brass Ore](https://www.bg-wiki.com/ffxi/P._Brass_Ore) |10% |
+| | [Phrygian Ore](https://www.bg-wiki.com/ffxi/Phrygian_Ore) | 10%|
+| | [Thokcha Ore](https://www.bg-wiki.com/ffxi/Thokcha_Ore) | 10%|
 | | | |
-|[**Faust**](https://www.bg-wiki.com/ffxi/Faust)           |               |                   |
+|[**Faust**](https://www.bg-wiki.com/ffxi/Faust)           |  [Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bldwd._Lumber) |10% |
+| | [Palladian Brass Ore](https://www.bg-wiki.com/ffxi/P._Brass_Ore) |10% |
+| | [Phrygian Ore](https://www.bg-wiki.com/ffxi/Phrygian_Ore) | 10%|
+| | [Thokcha Ore](https://www.bg-wiki.com/ffxi/Thokcha_Ore) | 10%|
 | | | |
 |[**Genbu**](https://www.bg-wiki.com/ffxi/Genbu)           |               |                   |
 | | | |
@@ -261,3 +268,6 @@ Click below to view our changes.
 |Aspidochelone|                 |             |
 |Nidhogg      |                    |          |
 </details>
+
+
+
