@@ -184,10 +184,21 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-|Ash Dragon            |         |               |
-|Novv the Whitehearted |         |               |
-|Ocean Sahgain         |         |               |
-|Zuug the Shoreleaper  |         |               |
+| | [Ash Dragon](https://www.bg-wiki.com/ffxi/Ash_Dragon)             | |
+| | | |
+| | [Bune](https://www.bg-wiki.com/ffxi/Bune)                   | |
+| | | |
+| | [Guivre ](https://www.bg-wiki.com/ffxi/Guivre)                | |
+| | | |
+| | [Novv the Whitehearted](https://www.bg-wiki.com/ffxi/Novv_the_Whitehearted)  | |
+| | | |
+| | [Ocean Sahagin](https://www.bg-wiki.com/ffxi/Ocean_Sahagin)          | |
+| | | |
+| | [Roc](https://www.bg-wiki.com/ffxi/Roc)                    | |
+| | | |
+| | [Ungur](https://www.bg-wiki.com/ffxi/Ungur)                  | |
+| | | |
+| | [Zuug the Shoreleaper](https://www.bg-wiki.com/ffxi/Zuug_the_Shoreleaper)   | |
 </details>
 <details><summary>Normal Monsters</summary>  
 
