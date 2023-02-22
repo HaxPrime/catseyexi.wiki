@@ -206,7 +206,8 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-| Eschan Proxie |     |    |
+| [Eschan Proxie](https://www.bg-wiki.com/ffxi/Eschan_Porxie) | [Bead Pouch](https://www.bg-wiki.com/ffxi/Bead_Pouch)    | 22%   |
+| | [Porxie Pork](https://www.bg-wiki.com/ffxi/Porxie_Pork) |4% |
 | | | |
 | [Nostokulshedra](https://ffxiclopedia.fandom.com/wiki/Nostokulshedra?so=search) | [Angel Skin](https://www.bg-wiki.com/ffxi/Angel_Skin)   |  4%  |
 </details>
