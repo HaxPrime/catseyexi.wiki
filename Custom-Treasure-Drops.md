@@ -39,9 +39,9 @@ Click below to view our changes.
 | |[Nethercant Chain](https://www.bg-wiki.com/ffxi/Nethercant_Chain) | 20%|
 | |[Strigoi Ring](https://www.bg-wiki.com/ffxi/Strigoi_Ring) |5% |
 | | | |
-|[**Antaeus**](https://www.bg-wiki.com/ffxi/Antaeus)              |  [Alert Ring](https://www.bg-wiki.com/ffxi/Alert_Ring) | |
-| | [Netherpact Chain](https://www.bg-wiki.com/ffxi/Netherpact_Chain) | |
-| | [Succor Ring](https://www.bg-wiki.com/ffxi/Succor_Ring) | |
+|[**Antaeus**](https://www.bg-wiki.com/ffxi/Antaeus)              |  [Alert Ring](https://www.bg-wiki.com/ffxi/Alert_Ring) | 10%|
+| | [Netherpact Chain](https://www.bg-wiki.com/ffxi/Netherpact_Chain) |20% |
+| | [Succor Ring](https://www.bg-wiki.com/ffxi/Succor_Ring) |5% |
 | | | |
 |[**Apocalyptic Beast**](https://www.bg-wiki.com/ffxi/Apocalyptic_Beast)    |           |              |
 |[**Cirrate Christelle**](https://www.bg-wiki.com/ffxi/Cirrate_Christelle)   |           |              |
