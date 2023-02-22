@@ -51,10 +51,42 @@ Click below to view our changes.
 | | [Nethereye Chain](https://www.bg-wiki.com/ffxi/Nethereye_Chain) | 20%|
 | | [Veela Ring](https://www.bg-wiki.com/ffxi/Veela_Ring) |5% |
 | | | |
-|[**Diabolos Club**](https://www.bg-wiki.com/ffxi/Diabolos_Club)        |           |              |
-|[**Diabolos Diamond**](https://www.bg-wiki.com/ffxi/Diabolos_Diamond)    |           |              |
-|[**Diabolos Heart**](https://www.bg-wiki.com/ffxi/Diabolos_Heart)       |           |              |
-|[**Diabolos Spade**](https://www.bg-wiki.com/ffxi/Diabolos_Spade)       |           |              |
+|[**Diabolos Club**](https://www.bg-wiki.com/ffxi/Diabolos_Club)        |  [Acubens Helm](https://www.bg-wiki.com/ffxi/Acubens_Helm) |5%|
+| | [Agrona's Leggings](https://www.bg-wiki.com/ffxi/Agrona%27s_Leggings) |5%|
+| | [Beguiling Collar](https://www.bg-wiki.com/ffxi/Beguiling_Collar) | 10%|
+| | [Bobcat Belt](https://www.bg-wiki.com/ffxi/Bobcat_Belt) |10% |
+| | [Leonine Mask](https://www.bg-wiki.com/ffxi/Leonine_Mask) | 10%|
+| | [Marching Belt](https://www.bg-wiki.com/ffxi/Marching_Belt) |10% |
+| | [Netherfield Chain](https://www.bg-wiki.com/ffxi/Netherfield_Chain) | 20%|
+| | [Verthandi's Gem](https://www.bg-wiki.com/ffxi/Verthandi%27s_Gem) |5% |
+| | | |
+|[**Diabolos Diamond**](https://www.bg-wiki.com/ffxi/Diabolos_Diamond)        |  [Acubens Helm](https://www.bg-wiki.com/ffxi/Acubens_Helm) |5%|
+| | [Agrona's Leggings](https://www.bg-wiki.com/ffxi/Agrona%27s_Leggings) |5%|
+| | [Beguiling Collar](https://www.bg-wiki.com/ffxi/Beguiling_Collar) | 10%|
+| | [Bobcat Belt](https://www.bg-wiki.com/ffxi/Bobcat_Belt) |10% |
+| | [Leonine Mask](https://www.bg-wiki.com/ffxi/Leonine_Mask) | 10%|
+| | [Marching Belt](https://www.bg-wiki.com/ffxi/Marching_Belt) |10% |
+| | [Netherfield Chain](https://www.bg-wiki.com/ffxi/Netherfield_Chain) | 20%|
+| | [Verthandi's Gem](https://www.bg-wiki.com/ffxi/Verthandi%27s_Gem) |5% |
+| | | |
+|[**Diabolos Heart**](https://www.bg-wiki.com/ffxi/Diabolos_Heart)        |  [Acubens Helm](https://www.bg-wiki.com/ffxi/Acubens_Helm) |5%|
+| | [Agrona's Leggings](https://www.bg-wiki.com/ffxi/Agrona%27s_Leggings) |5%|
+| | [Beguiling Collar](https://www.bg-wiki.com/ffxi/Beguiling_Collar) | 10%|
+| | [Bobcat Belt](https://www.bg-wiki.com/ffxi/Bobcat_Belt) |10% |
+| | [Leonine Mask](https://www.bg-wiki.com/ffxi/Leonine_Mask) | 10%|
+| | [Marching Belt](https://www.bg-wiki.com/ffxi/Marching_Belt) |10% |
+| | [Netherfield Chain](https://www.bg-wiki.com/ffxi/Netherfield_Chain) | 20%|
+| | [Verthandi's Gem](https://www.bg-wiki.com/ffxi/Verthandi%27s_Gem) |5% |
+| | | |
+|[**Diabolos Spade**](https://www.bg-wiki.com/ffxi/Diabolos_Spade)        |  [Acubens Helm](https://www.bg-wiki.com/ffxi/Acubens_Helm) |5%|
+| | [Agrona's Leggings](https://www.bg-wiki.com/ffxi/Agrona%27s_Leggings) |5%|
+| | [Beguiling Collar](https://www.bg-wiki.com/ffxi/Beguiling_Collar) | 10%|
+| | [Bobcat Belt](https://www.bg-wiki.com/ffxi/Bobcat_Belt) |10% |
+| | [Leonine Mask](https://www.bg-wiki.com/ffxi/Leonine_Mask) | 10%|
+| | [Marching Belt](https://www.bg-wiki.com/ffxi/Marching_Belt) |10% |
+| | [Netherfield Chain](https://www.bg-wiki.com/ffxi/Netherfield_Chain) | 20%|
+| | [Verthandi's Gem](https://www.bg-wiki.com/ffxi/Verthandi%27s_Gem) |5% |
+| | | |
 |[**Dynamis Lord**](https://www.bg-wiki.com/ffxi/Dynamis_Lord)         |           |              |
 |[**Goblin Golem**](https://www.bg-wiki.com/ffxi/Goblin_Golem)         |           |              |
 |[**Gu'Dha Effigy**](https://www.bg-wiki.com/ffxi/Gu%27Dha_Effigy)        |           |              |
