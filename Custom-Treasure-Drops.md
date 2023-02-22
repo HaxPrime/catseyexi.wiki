@@ -187,6 +187,8 @@ Click below to view our changes.
 | [Ash Dragon](https://www.bg-wiki.com/ffxi/Ash_Dragon)             | [Dragon Staff](https://www.bg-wiki.com/ffxi/Dragon_Staff)|30% |
 | | |                                                                                 
 | [Bune](https://www.bg-wiki.com/ffxi/Bune)                   | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)|25%|
+| | | |
+| [Charybdis](https://www.bg-wiki.com/ffxi/Charybdis) | [Angel Skin](https://www.bg-wiki.com/ffxi/Angel_Skin) | 7%  |
 | | |                                                                                 |
 | [Guivre ](https://www.bg-wiki.com/ffxi/Guivre)                | [Dragon Scales](https://www.bg-wiki.com/ffxi/Dragon_Scales)| 25%|
 | | |                                                                                 |
@@ -204,7 +206,9 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-|Nostokulshedra |    |    |
+| Eschan Proxie |     |    |
+| | | |
+| [Nostokulshedra](https://ffxiclopedia.fandom.com/wiki/Nostokulshedra?so=search) | [Angel Skin](https://www.bg-wiki.com/ffxi/Angel_Skin)   |  4%  |
 </details>
 <details><summary>Sky</summary>  
 
