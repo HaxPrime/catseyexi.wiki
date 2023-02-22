@@ -14,7 +14,15 @@ Click below to view our changes.
 |                 | [Phobos's Cuirass](https://www.bg-wiki.com/ffxi/Phobos%27s_Cuirass)|     15%       |
 |                 | [Tsukikazu Togi](https://www.bg-wiki.com/ffxi/Tsukikazu_Togi)  |      15%      |  
 |                |     |           |         
-|[**Tiamat**](https://www.bg-wiki.com/ffxi/Tiamat)           |                |            |
+|[**Tiamat**](https://www.bg-wiki.com/ffxi/Tiamat)           |  [Anu's Doublet](https://www.bg-wiki.com/ffxi/Anu%27s_Doublet) | 15%|
+| |[Avalon Breastplate](https://www.bg-wiki.com/ffxi/Avalon_Breastplate)|5% |
+| |[Bahamut's Hose](https://www.bg-wiki.com/ffxi/Bahamut%27s_Hose)| 5%|
+| |[Bahamut's Zaghnal](https://www.bg-wiki.com/ffxi/Bahamut_Zaghnal)|5% |
+| | [Enyo's Breastplate](https://www.bg-wiki.com/ffxi/Enyo%27s_Brstplate)|15% |
+| | [Hoshikazu Gi](https://www.bg-wiki.com/ffxi/Hoshikazu_Gi) | 15%|
+| | [Nemain's Robe](https://www.bg-wiki.com/ffxi/Nemain%27s_Robe) |15% |
+| | [Njord's Jerkin](https://www.bg-wiki.com/ffxi/Njord%27s_Jerkin) |15% |
+| | | |
 |[**Vrtra**](https://www.bg-wiki.com/ffxi/Vrtra)            |                |            |
 </details>
 <details><summary>Dynamis</summary>  
