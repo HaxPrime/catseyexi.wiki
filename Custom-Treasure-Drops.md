@@ -233,9 +233,11 @@ Click below to view our changes.
 | | [Phrygian Ore](https://www.bg-wiki.com/ffxi/Phrygian_Ore) | 10%|
 | | [Thokcha Ore](https://www.bg-wiki.com/ffxi/Thokcha_Ore) | 10%|
 | | | |
-|[**Genbu**](https://www.bg-wiki.com/ffxi/Genbu)           |               |                   |
+|[**Genbu**](https://www.bg-wiki.com/ffxi/Genbu)           |[Hadean Abjuration: Head](https://www.bg-wiki.com/ffxi/H.Abjuration:_Hd.) |10%|
+| | [Phantasmal Abjuration: Head](https://www.bg-wiki.com/ffxi/P.Abjuration:_Hd.)| 10%|
 | | | |
-|[**Kirin**](https://www.bg-wiki.com/ffxi/Kirin)          |               |                   |
+|[**Kirin**](https://www.bg-wiki.com/ffxi/Kirin)          | [Hadean Abjuration: Body](https://www.bg-wiki.com/ffxi/H.Abjuration:_Bd.) | 10%|
+| | [Phantasmal Abjuration: Body](https://www.bg-wiki.com/ffxi/P.Abjuration:_Bd.) | 10% |
 | | | |
 |[**Mother Globe**](https://www.bg-wiki.com/ffxi/Mother_Globe)    |               |                   |
 | | | |
@@ -268,6 +270,7 @@ Click below to view our changes.
 |Aspidochelone|                 |             |
 |Nidhogg      |                    |          |
 </details>
+
 
 
 
