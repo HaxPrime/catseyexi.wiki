@@ -249,9 +249,11 @@ Click below to view our changes.
 | | [Phrygian Ore](https://www.bg-wiki.com/ffxi/Phrygian_Ore) | 10%|
 | | [Thokcha Ore](https://www.bg-wiki.com/ffxi/Thokcha_Ore) | 10%|
 | | | |
-|[**Seiryu**](https://www.bg-wiki.com/ffxi/Seiryu)         |               |                   |
+|[**Seiryu**](https://www.bg-wiki.com/ffxi/Seiryu)         | [Hadean Abjuration: Hands](https://www.bg-wiki.com/ffxi/H.Abjuration:_Hn.) |10%|
+| | [Phantasmal Abjuration: Hands](https://www.bg-wiki.com/ffxi/P.Abjuration:_Hn.) |10%|
 | | | |
-|[**Suzaku**](https://www.bg-wiki.com/ffxi/Suzaku)         |               |                   |
+|[**Suzaku**](https://www.bg-wiki.com/ffxi/Suzaku)         |[Hadean Abjuration: Legs](https://www.bg-wiki.com/ffxi/H.Abjuration:_Lg.) |10%|
+| | [Phantasmal Abjuration: Legs](https://www.bg-wiki.com/ffxi/P.Abjuration:_Lg.) |10%|
 | | | |
 |[**Ullikummi**](https://www.bg-wiki.com/ffxi/Ullikummi)       |  [Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bldwd._Lumber) |10% |
 | | [Palladian Brass Ore](https://www.bg-wiki.com/ffxi/P._Brass_Ore) |10% |
