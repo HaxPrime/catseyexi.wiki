@@ -367,11 +367,16 @@ Click below to view our changes.
 | | [Phobos's Gauntlets](https://www.bg-wiki.com/ffxi/Phobos%27s_Gnt.) |15%|
 | | [Tsukikazu Gote](https://www.bg-wiki.com/ffxi/Tsukikazu_Gote) |15%|
 | | | |
-|[**Behemoth**](https://www.bg-wiki.com/ffxi/Behemoth) |                  |             |
+|[**Behemoth**](https://www.bg-wiki.com/ffxi/Behemoth) |  [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
 | | | | 
-| [**King Behemoth**](https://www.bg-wiki.com/ffxi/King_Behemoth) |               |          |
+| [**King Behemoth**](https://www.bg-wiki.com/ffxi/King_Behemoth) | Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
 | | | |
-|[**Nidhogg**](https://www.bg-wiki.com/ffxi/Nidhogg)     |                    |          |
+|[**Nidhogg**](https://www.bg-wiki.com/ffxi/Nidhogg)     |    [Anu's Gages](https://www.bg-wiki.com/ffxi/Anu%27s_Gages) 15%|
+| | [Azoth](https://www.bg-wiki.com/ffxi/Azoth) |5%|
+| | [Enyo's Gauntlets](https://www.bg-wiki.com/ffxi/Enyo%27s_Gauntlets) |15%|
+| | [Hoshikazu Tekko](https://www.bg-wiki.com/ffxi/Hoshikazu_Tekko) |15%|
+| | [Nemain's Cuffs](https://www.bg-wiki.com/ffxi/Nemain%27s_Cuffs) |15%|
+| | [Njord's Gloves](https://www.bg-wiki.com/ffxi/Njord%27s_Gloves) |15%|
 </details>
 
 
