@@ -46,14 +46,18 @@ Click below to view our changes.
 | | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
 | | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
-| [**Battosai**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
+| [**Battosai**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
+| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
 | | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
 | | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
 | | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
-| [**Helga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |               | |
+| [**Helga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
+| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
+| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
-| [**Tortuga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
+| [**Tortuga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
+| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
 | | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
 | | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
 | | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
