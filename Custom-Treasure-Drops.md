@@ -299,7 +299,17 @@ Click below to view our changes.
 | | [Tsukikazu Haidate](https://www.bg-wiki.com/ffxi/Tsukikazu_Haidate) |15%|
 | | [Yoichi's Sash](https://www.bg-wiki.com/ffxi/Yoichi%27s_Sash) |10%|
 | | | |
-|Gurfurlur the Menacing  |         |              |
+|[**Gurfurlur the Menacing**](https://www.bg-wiki.com/ffxi/Gurfurlur_the_Menacing)  | Aslan Cape |10% |
+| | Barbarossa's Zerehs |5%|
+| | Deimos's Cuisses |15%|
+| | Enlil's Brayettes |15%|
+| | Freya's Trousers |15%|
+| | Gleeman's Cape |10%|
+| | Hikazu Hakama |15%|
+| | Macha's Slops |15%|
+| | Ritter Gorget |10%|
+| | Yoichi's Sash |10%|
+| | Zahak's Mail |5%|
 | | | |
 |[**Hundredfaced Hapool Ja**](https://www.bg-wiki.com/ffxi/Hundredfaced_Hapool_Ja)  |    [Shining Cloth](https://www.bg-wiki.com/ffxi/Shining_Cloth)      |10%       |
 | | | |
