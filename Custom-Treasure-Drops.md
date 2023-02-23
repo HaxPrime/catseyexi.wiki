@@ -353,6 +353,10 @@ Click below to view our changes.
 | | | |
 |Aspidochelone|                 |             |
 | | | |
+|Behemoth |                  |             |
+| | | | 
+| King Behemoth |               |          |
+| | | |
 |Nidhogg      |                    |          |
 </details>
 
