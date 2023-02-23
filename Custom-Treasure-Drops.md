@@ -333,7 +333,17 @@ Click below to view our changes.
 | | [Star Sapphire](https://www.bg-wiki.com/ffxi/Star_Sapphire) |10%|
 | | [Valhalla Helm](https://www.bg-wiki.com/ffxi/Valhalla_Helm) |5%|
 | | | |
-|Medusa                  |         |              |
+|[**Medusa**](https://www.bg-wiki.com/ffxi/Medusa)                  | [Anu's Brais](https://www.bg-wiki.com/ffxi/Anu%27s_Brais) |15%|
+| | [Barbarossa's Moufles](https://www.bg-wiki.com/ffxi/Barb._Moufles) |5%|
+| | [Buccaneer's Belt](https://www.bg-wiki.com/ffxi/Buccaneer%27s_Belt) |10%|
+| | [Enyo's Cuisses](https://www.bg-wiki.com/ffxi/Enyo%27s_Cuisses) |15%|
+| | [Fragarach](https://www.bg-wiki.com/ffxi/Fragarach) |5%|
+| | [Hoshikazu Hakama ](https://www.bg-wiki.com/ffxi/Hoshikazu_Hakama)|15%|
+| | [Iota Ring](https://www.bg-wiki.com/ffxi/Iota_Ring) |10%|
+| | [Nemain's Slops](https://www.bg-wiki.com/ffxi/Nemain%27s_Slops) |15%|
+| | [Njord's Trousers](https://www.bg-wiki.com/ffxi/Njord%27s_Trousers) |15%|
+| | [Omega Ring](https://www.bg-wiki.com/ffxi/Omega_Ring) |10%|
+| | [Yoichi's Sash](https://www.bg-wiki.com/ffxi/Yoichi%27s_Sash) |10%|
 </details>
 <details><summary>Three Kings</summary>  
 
