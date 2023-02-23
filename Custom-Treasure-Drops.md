@@ -210,6 +210,14 @@ Click below to view our changes.
 | | |                                                                                 |
 | [**Zuug the Shoreleaper**](https://www.bg-wiki.com/ffxi/Zuug_the_Shoreleaper)   | [Siren's Hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) |   10%  |
 </details>
+<details><summary>Limbus</summary>  
+
+|  **MONSTER**      | **ITEM**   | **DROP RATE**|
+| :-------------:|:-------------:|:-------------:|
+|1 |               |              |
+| | | |
+|2|                 |             |
+</details>
 <details><summary>Normal Monsters</summary>  
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
