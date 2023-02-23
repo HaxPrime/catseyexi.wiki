@@ -321,6 +321,7 @@ Click below to view our changes.
 | | [Delta Earring](https://www.bg-wiki.com/ffxi/Delta_Earring) |10% |
 | | [Ea's Brais](https://www.bg-wiki.com/ffxi/Ea%27s_Brais) |15%|
 | | [Freyr's Trousers](https://www.bg-wiki.com/ffxi/Freyr%27s_Trousers) |15%|
+| | [Ja Ja's chestplate](https://www.bg-wiki.com/ffxi/Ja_Ja%27s_Chestplt.) |35%|
 | | [Kubira Bead Necklace](https://www.bg-wiki.com/ffxi/Kubira_Beads) |10%|
 | | [Matron's Knife](https://www.bg-wiki.com/ffxi/Matron%27s_Knife) |5%|
 | | [Morgana's Choker](https://www.bg-wiki.com/ffxi/Morgana%27s_Choker) |10%|
@@ -334,6 +335,7 @@ Click below to view our changes.
 | | [Enlil's Brayettes](https://www.bg-wiki.com/ffxi/Enlil%27s_Brayettes) |15%|
 | | [Freya's Trousers](https://www.bg-wiki.com/ffxi/Freya%27s_Trousers) |15%|
 | | [Gleeman's Cape](https://www.bg-wiki.com/ffxi/Gleeman%27s_Cape) |10%|
+| | [Gurfurlur's Helmet](https://www.bg-wiki.com/ffxi/Gurfurlur%27s_Helmet) |35%|
 | | [Hikazu Hakama](https://www.bg-wiki.com/ffxi/Hikazu_Hakama) |15%|
 | | [Macha's Slops](https://www.bg-wiki.com/ffxi/Macha%27s_Slops) |15%|
 | | [Ritter Gorget](https://www.bg-wiki.com/ffxi/Ritter_Gorget) |10%|
@@ -369,6 +371,7 @@ Click below to view our changes.
 | | [Fragarach](https://www.bg-wiki.com/ffxi/Fragarach) |5%|
 | | [Hoshikazu Hakama ](https://www.bg-wiki.com/ffxi/Hoshikazu_Hakama)|15%|
 | | [Iota Ring](https://www.bg-wiki.com/ffxi/Iota_Ring) |10%|
+| | [Medusa's Armlet](https://www.bg-wiki.com/ffxi/Medusa%27s_Armlet) | 35%|
 | | [Nemain's Slops](https://www.bg-wiki.com/ffxi/Nemain%27s_Slops) |15%|
 | | [Njord's Trousers](https://www.bg-wiki.com/ffxi/Njord%27s_Trousers) |15%|
 | | [Omega Ring](https://www.bg-wiki.com/ffxi/Omega_Ring) |10%|
