@@ -239,17 +239,28 @@ Click below to view our changes.
 |[**Kirin**](https://www.bg-wiki.com/ffxi/Kirin)          | [Hadean Abjuration: Body](https://www.bg-wiki.com/ffxi/H.Abjuration:_Bd.) | 10%|
 | | [Phantasmal Abjuration: Body](https://www.bg-wiki.com/ffxi/P.Abjuration:_Bd.) | 10% |
 | | | |
-|[**Mother Globe**](https://www.bg-wiki.com/ffxi/Mother_Globe)    |               |                   |
+|[**Mother Globe**](https://www.bg-wiki.com/ffxi/Mother_Globe)    |  [Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bldwd._Lumber) |10% |
+| | [Palladian Brass Ore](https://www.bg-wiki.com/ffxi/P._Brass_Ore) |10% |
+| | [Phrygian Ore](https://www.bg-wiki.com/ffxi/Phrygian_Ore) | 10%|
+| | [Thokcha Ore](https://www.bg-wiki.com/ffxi/Thokcha_Ore) | 10%|
 | | | |
-|[**Olla Grande**](https://www.bg-wiki.com/ffxi/Olla_Grande)     |               |                   |
+|[**Olla Grande**](https://www.bg-wiki.com/ffxi/Olla_Grande)     |  [Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bldwd._Lumber) |10% |
+| | [Palladian Brass Ore](https://www.bg-wiki.com/ffxi/P._Brass_Ore) |10% |
+| | [Phrygian Ore](https://www.bg-wiki.com/ffxi/Phrygian_Ore) | 10%|
+| | [Thokcha Ore](https://www.bg-wiki.com/ffxi/Thokcha_Ore) | 10%|
 | | | |
 |[**Seiryu**](https://www.bg-wiki.com/ffxi/Seiryu)         |               |                   |
 | | | |
 |[**Suzaku**](https://www.bg-wiki.com/ffxi/Suzaku)         |               |                   |
 | | | |
-|[**Ullikummi**](https://www.bg-wiki.com/ffxi/Ullikummi)       |               |                   |
+|[**Ullikummi**](https://www.bg-wiki.com/ffxi/Ullikummi)       |  [Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bldwd._Lumber) |10% |
+| | [Palladian Brass Ore](https://www.bg-wiki.com/ffxi/P._Brass_Ore) |10% |
+| | [Thokcha Ore](https://www.bg-wiki.com/ffxi/Thokcha_Ore) | 10%|
 | | | |
-|[**Zipacna**](https://www.bg-wiki.com/ffxi/Zipacna)         |               |                   |
+|[**Zipacna**](https://www.bg-wiki.com/ffxi/Zipacna)         |  [Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bldwd._Lumber) |10% |
+| | [Palladian Brass Ore](https://www.bg-wiki.com/ffxi/P._Brass_Ore) |10% |
+| | [Phrygian Ore](https://www.bg-wiki.com/ffxi/Phrygian_Ore) | 10%|
+| | [Thokcha Ore](https://www.bg-wiki.com/ffxi/Thokcha_Ore) | 10%|
 </details>
 <details><summary>TOUA HNM</summary>  
 
