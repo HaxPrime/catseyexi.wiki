@@ -35,7 +35,11 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-| [Amphisbaena](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |          | |
+| [Amphisbaena](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | Behemoth Meat | 20%|
+| | Cipher of Mayakovs Alter Ego | 10%|
+| | Cobalt Ore |8%|
+| | Pearlscale |10%|
+| | Wolfram Steel |8%|
 | | | |
 | [Bahamut](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |              | |
 | | | |
