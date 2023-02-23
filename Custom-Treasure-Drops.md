@@ -31,6 +31,14 @@ Click below to view our changes.
 | | [Macha's Coat](https://www.bg-wiki.com/ffxi/Macha%27s_Coat) |15% |
 | | [Morgana Cotehardie](https://www.bg-wiki.com/ffxi/Mrgn._Cotehardie) |5% |
 </details>
+<details><summary>Domain Invasion</summary>  
+
+|  **MONSTER**      | **ITEM**   | **DROP RATE**|
+| :-------------:|:-------------:|:-------------:|
+|1  |               |              |
+|2|                 |             |
+|3      |                    |          |
+</details>
 <details><summary>Dynamis</summary>  
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
