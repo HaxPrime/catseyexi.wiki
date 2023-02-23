@@ -371,7 +371,7 @@ Click below to view our changes.
 | | | | 
 | [**King Behemoth**](https://www.bg-wiki.com/ffxi/King_Behemoth) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
 | | | |
-|[**Nidhogg**](https://www.bg-wiki.com/ffxi/Nidhogg)     |    [Anu's Gages](https://www.bg-wiki.com/ffxi/Anu%27s_Gages) 15%|
+|[**Nidhogg**](https://www.bg-wiki.com/ffxi/Nidhogg)     |    [Anu's Gages](https://www.bg-wiki.com/ffxi/Anu%27s_Gages) |15%|
 | | [Azoth](https://www.bg-wiki.com/ffxi/Azoth) |5%|
 | | [Enyo's Gauntlets](https://www.bg-wiki.com/ffxi/Enyo%27s_Gauntlets) |15%|
 | | [Hoshikazu Tekko](https://www.bg-wiki.com/ffxi/Hoshikazu_Tekko) |15%|
