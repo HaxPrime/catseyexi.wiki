@@ -421,11 +421,32 @@ Click below to view our changes.
 | | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |26%|
 | | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |26%|
 | | | |
-| [**Ethniu**](https://www.bg-wiki.com/ffxi/Ethniu)     |        |  |
+| [**Ethniu**](https://www.bg-wiki.com/ffxi/Ethniu)     | [Bahram Cuisses](https://www.bg-wiki.com/ffxi/Bahram_Cuisses) |20%|
+| | [Chunk of Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |55%|
+| | [Edgeless Knife](https://www.bg-wiki.com/ffxi/Edgeless_Knife) |20%|
+| | [Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) |5%|
+| | [Scintillant Ingot](https://www.bg-wiki.com/ffxi/Scintillant_Ingot) |20%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |52%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |52%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |52%|
 | | | |
-| [**Lugh**](https://www.bg-wiki.com/ffxi/Lugh)       |        |  |
+| [**Lugh**](https://www.bg-wiki.com/ffxi/Lugh)       | [Chipped Scimitar](https://www.bg-wiki.com/ffxi/Chipped_Scimitar) |15.4%|
+| | [Chunk of Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |55%|
+| | [Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) |8.6%|
+| | [Scintillant Ingot](https://www.bg-wiki.com/ffxi/Scintillant_Ingot) |20%|
+| | [Setanta's Ledelsens](https://www.bg-wiki.com/ffxi/Setanta%27s_Led.) |7.7%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |50%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |50%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |50%|
 | | | |
-| [**Tethra**](https://www.bg-wiki.com/ffxi/Tethra)     |        |  |
+| [**Tethra**](https://www.bg-wiki.com/ffxi/Tethra)     | [Bloodbead Gorget](https://www.bg-wiki.com/ffxi/Bloodbead_Gorget) |16.7%|
+| | [Chunk of Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |55%|
+| | [Cracked Staff](https://www.bg-wiki.com/ffxi/Cracked_Staff) |23.3%|
+| | [Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) |10%|
+| | [Scintillant Ingot](https://www.bg-wiki.com/ffxi/Scintillant_Ingot) |16.7%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |55%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |55%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |55%|
 </details>
 
 
