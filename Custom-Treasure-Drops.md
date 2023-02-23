@@ -276,11 +276,37 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-|Cerberus                |         |              |
-|Gulool Ja Ja            |         |              |
+|[**Cerberus**](https://www.bg-wiki.com/ffxi/Category:Cerberus)                | [Animator +1](https://www.bg-wiki.com/ffxi/Animator_%2B1) | 10%|
+| | [Antares Harness](https://www.bg-wiki.com/ffxi/Antares_Harness) | 5%|
+| | [Anu's Tiara](https://www.bg-wiki.com/ffxi/Anu%27s_Tiara) |15% |
+| | [Enyo's Mask](https://www.bg-wiki.com/ffxi/Enyo%27s_Mask) |15% |
+| | [Hofud](https://www.bg-wiki.com/ffxi/Hofud) |5%|
+| | [Hoshikazu Hachimaki](https://www.bg-wiki.com/ffxi/H.kazu_Hachimaki) | 15%| 
+| | [Nemain's Crown](https://www.bg-wiki.com/ffxi/Nemain%27s_Crown) | 15% |
+| | [Njord's Mask](https://www.bg-wiki.com/ffxi/Njord%27s_Mask) | 15% |
+| | [Star Sapphire](https://www.bg-wiki.com/ffxi/Star_Sapphire) | 10% |
+| | [Valkyrie's Fork](https://www.bg-wiki.com/ffxi/Valkyrie%27s_Fork) | 5% |
+| | | |
+|[**Gulool Ja Ja**](https://www.bg-wiki.com/ffxi/Gulool_Ja_Ja)            | [Ancient Torque](https://www.bg-wiki.com/ffxi/Ancient_Torque) |5% |
+| | [Bodb's Slops](https://www.bg-wiki.com/ffxi/Bodb%27s_Slops) |15%|
+| | [Delta Earring](https://www.bg-wiki.com/ffxi/Delta_Earring) |10% |
+| | [Ea's Brais](https://www.bg-wiki.com/ffxi/Ea%27s_Brais) |15%|
+| | [Freyr's Trousers](https://www.bg-wiki.com/ffxi/Freyr%27s_Trousers) |15%|
+| | [Kubira Bead Necklace](https://www.bg-wiki.com/ffxi/Kubira_Beads) |10%|
+| | [Matron's Knife](https://www.bg-wiki.com/ffxi/Matron%27s_Knife) |5%|
+| | [Morgana's Choker](https://www.bg-wiki.com/ffxi/Morgana%27s_Choker) |10%|
+| | [Phobos's Cuisses](https://www.bg-wiki.com/ffxi/Phobos%27s_Cuisses) |15%|
+| | [Tsukikazu Haidate](https://www.bg-wiki.com/ffxi/Tsukikazu_Haidate) |15%|
+| | [Yoichi's Sash](https://www.bg-wiki.com/ffxi/Yoichi%27s_Sash) |10%|
+| | | |
 |Gurfurlur the Menacing  |         |              |
+| | | |
+|[**Hundredfaced Hapool Ja**](https://www.bg-wiki.com/ffxi/Hundredfaced_Hapool_Ja)  |    [Shining Cloth](https://www.bg-wiki.com/ffxi/Shining_Cloth)      |10%       |
+| | | |
 |Hydra                   |         |              |
+| | | |
 |Khimaira                |         |              |
+| | | |
 |Medusa                  |         |              |
 </details>
 <details><summary>Three Kings</summary>  
@@ -288,7 +314,9 @@ Click below to view our changes.
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
 |Adamantoise  |               |              |
+| | | |
 |Aspidochelone|                 |             |
+| | | |
 |Nidhogg      |                    |          |
 </details>
 
