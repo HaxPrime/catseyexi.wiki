@@ -313,17 +313,25 @@ Click below to view our changes.
 | | | |
 |[**Hundredfaced Hapool Ja**](https://www.bg-wiki.com/ffxi/Hundredfaced_Hapool_Ja)  |    [Shining Cloth](https://www.bg-wiki.com/ffxi/Shining_Cloth)      |10%       |
 | | | |
-|[**Hydra**](https://www.bg-wiki.com/ffxi/Category:Hydra)                  | Animator +1 |10%|
-| | Bodb's Crown | 15%|
-| | Ea's Tiara |15% |
-| | Freyr's Mask |15%|
-| | Phobos's Mask |15%|
-| | Star Sapphire |10%|
-| | Tsukikazu Jinpachi |15%|
-| | Valhalla Breastplate |5%|
-| | White Tathlum |5%|
+|[**Hydra**](https://www.bg-wiki.com/ffxi/Category:Hydra)                  | [Animator +1](https://www.bg-wiki.com/ffxi/Animator_%2B1) |10%|
+| | [Bodb's Crown](https://www.bg-wiki.com/ffxi/Bodb%27s_Crown) | 15%|
+| | [Ea's Tiara](https://www.bg-wiki.com/ffxi/Ea%27s_Tiara) |15% |
+| | [Freyr's Mask](https://www.bg-wiki.com/ffxi/Freyr%27s_Mask) |15%|
+| | [Phobos's Mask](https://www.bg-wiki.com/ffxi/Phobos%27s_Mask) |15%|
+| | [Star Sapphire](https://www.bg-wiki.com/ffxi/Star_Sapphire) |10%|
+| | [Tsukikazu Jinpachi](https://www.bg-wiki.com/ffxi/T.kazu_Jinpachi) |15%|
+| | [Valhalla Breastplate](https://www.bg-wiki.com/ffxi/Valhalla_Breastplate) |5%|
+| | [White Tathlum](https://www.bg-wiki.com/ffxi/White_Tathlum) |5%|
 | | | |
-|Khimaira                |         |              |
+|[**Khimaira**](https://www.bg-wiki.com/ffxi/Khimaira)                | [Animator +1](https://www.bg-wiki.com/ffxi/Animator_%2B1) |10%|
+| | [Black Tathlum](https://www.bg-wiki.com/ffxi/Black_Tathlum) |5%|
+| | [Deimos's Mask](https://www.bg-wiki.com/ffxi/Deimos%27s_Mask) |15%|
+| | [Enlil's Tiara](https://www.bg-wiki.com/ffxi/Enlil%27s_Tiara) |15%|
+| | [Freya's Mask](https://www.bg-wiki.com/ffxi/Freya%27s_Mask) |15%|
+| | [Hikazu Kabuto](https://www.bg-wiki.com/ffxi/Hikazu_Kabuto) |15%|
+| | [Macha's Crown](https://www.bg-wiki.com/ffxi/Macha%27s_Crown) |15%|
+| | [Star Sapphire](https://www.bg-wiki.com/ffxi/Star_Sapphire) |10%|
+| | [Valhalla Helm](https://www.bg-wiki.com/ffxi/Valhalla_Helm) |5%|
 | | | |
 |Medusa                  |         |              |
 </details>
