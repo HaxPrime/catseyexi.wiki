@@ -403,16 +403,23 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-| [**Buarainech**](https://www.bg-wiki.com/ffxi/Buarainech) | [Blunt Lance](https://www.bg-wiki.com/ffxi/Blunt_Lance) |12%|
+| [**Buarainech**](https://www.bg-wiki.com/ffxi/Buarainech) | [Blunt Lance](https://www.bg-wiki.com/ffxi/Blunt_Lance) |12.5%|
 | | [Chunk of Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |55%|
 | | [Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) |15%|
 | | [Scintillant Ingot](https://www.bg-wiki.com/ffxi/Scintillant_Ingot) |20%|
-| | [Shrewd Pumps](https://www.bg-wiki.com/ffxi/Shrewd_Pumps) |18%|
+| | [Shrewd Pumps](https://www.bg-wiki.com/ffxi/Shrewd_Pumps) |18.8%|
 | | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |25%|
 | | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |25%|
 | | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |25%|
 | | | |
-| [**Elatha**](https://www.bg-wiki.com/ffxi/Elatha)     |        |  |
+| [**Elatha**](https://www.bg-wiki.com/ffxi/Elatha)     | [Bricta's Cuffs](https://www.bg-wiki.com/ffxi/Bricta%27s_Cuffs) |27.2%|
+| | [Chunk of Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |55%|
+| | [Dull Claymore](https://www.bg-wiki.com/ffxi/Dull_Claymore) |31.6%|
+| | [Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) |8.2%|
+| | [Scintillant Ingot](https://www.bg-wiki.com/ffxi/Scintillant_Ingot) |20%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |26%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |26%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |26%|
 | | | |
 | [**Ethniu**](https://www.bg-wiki.com/ffxi/Ethniu)     |        |  |
 | | | |
