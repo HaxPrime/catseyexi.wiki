@@ -403,10 +403,21 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-| [**Buarainech**](https://www.bg-wiki.com/ffxi/Buarainech) |        |  |
+| [**Buarainech**](https://www.bg-wiki.com/ffxi/Buarainech) | [Blunt Lance](https://www.bg-wiki.com/ffxi/Blunt_Lance) |12%|
+| | [Chunk of Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |55%|
+| | [Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) |15%|
+| | [Scintillant Ingot](https://www.bg-wiki.com/ffxi/Scintillant_Ingot) |20%|
+| | [Shrewd Pumps](https://www.bg-wiki.com/ffxi/Shrewd_Pumps) |18%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |25%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |25%|
+| | [Wolfram Steel Ingot](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |25%|
+| | | |
 | [**Elatha**](https://www.bg-wiki.com/ffxi/Elatha)     |        |  |
+| | | |
 | [**Ethniu**](https://www.bg-wiki.com/ffxi/Ethniu)     |        |  |
+| | | |
 | [**Lugh**](https://www.bg-wiki.com/ffxi/Lugh)       |        |  |
+| | | |
 | [**Tethra**](https://www.bg-wiki.com/ffxi/Tethra)     |        |  |
 </details>
 
