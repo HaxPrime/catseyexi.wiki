@@ -41,13 +41,22 @@ Click below to view our changes.
 | | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
 | | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
-| [**Bahamut**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |              | |
+| [**Bahamut**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | Cipher of Moggles Alter Ego (Matsui-P) | 10%|
+| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
+| | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
+| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
-| [**Battosai**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |             | |
+| [**Battosai**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
+| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
+| | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
+| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
 | [**Helga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |               | |
 | | | |
-| [**Tortuga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |             | |
+| [**Tortuga**](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
+| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
+| | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
+| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 </details>
 <details><summary>Dynamis</summary>  
 
