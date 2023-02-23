@@ -313,7 +313,15 @@ Click below to view our changes.
 | | | |
 |[**Hundredfaced Hapool Ja**](https://www.bg-wiki.com/ffxi/Hundredfaced_Hapool_Ja)  |    [Shining Cloth](https://www.bg-wiki.com/ffxi/Shining_Cloth)      |10%       |
 | | | |
-|Hydra                   |         |              |
+|[**Hydra**](https://www.bg-wiki.com/ffxi/Category:Hydra)                  | Animator +1 |10%|
+| | Bodb's Crown | 15%|
+| | Ea's Tiara |15% |
+| | Freyr's Mask |15%|
+| | Phobos's Mask |15%|
+| | Star Sapphire |10%|
+| | Tsukikazu Jinpachi |15%|
+| | Valhalla Breastplate |5%|
+| | White Tathlum |5%|
 | | | |
 |Khimaira                |         |              |
 | | | |
