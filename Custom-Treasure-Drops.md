@@ -357,16 +357,27 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-|Adamantoise  |               |              |
+|[**Adamantoise**](https://www.bg-wiki.com/ffxi/Adamantoise)  | [Dark Ixion Horn](https://www.bg-wiki.com/ffxi/Dark_Ixion_Horn) |10%|
+| | [Dark Ixion Tail](https://www.bg-wiki.com/ffxi/Dark_Ixion_Tail) |10%|
 | | | |
-|Aspidochelone|                 |             |
+|[**Aspidochelone**](https://www.bg-wiki.com/ffxi/Aspidochelone)| [Bodb's Cuffs](https://www.bg-wiki.com/ffxi/Bodb%27s_Cuffs) |15%|
+| | [Ea's Dastanas](https://www.bg-wiki.com/ffxi/Ea%27s_Dastanas) |15%|
+|  |  [Freyr's Gloves](https://www.bg-wiki.com/ffxi/Freyr%27s_Gloves) |15%|
+| | [Ixion Cape](https://www.bg-wiki.com/ffxi/Ixion_Cape) |5%|
+| | [Phobos's Gauntlets](https://www.bg-wiki.com/ffxi/Phobos%27s_Gnt.) |15%|
+| | [Tsukikazu Gote](https://www.bg-wiki.com/ffxi/Tsukikazu_Gote) |15%|
 | | | |
-|Behemoth |                  |             |
+|[**Behemoth**](https://www.bg-wiki.com/ffxi/Behemoth) |                  |             |
 | | | | 
-| King Behemoth |               |          |
+| [**King Behemoth**](https://www.bg-wiki.com/ffxi/King_Behemoth) |               |          |
 | | | |
-|Nidhogg      |                    |          |
+|[**Nidhogg**](https://www.bg-wiki.com/ffxi/Nidhogg)     |                    |          |
 </details>
+
+
+
+
+
 
 
 
