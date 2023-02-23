@@ -399,6 +399,16 @@ Click below to view our changes.
 | | [Nemain's Cuffs](https://www.bg-wiki.com/ffxi/Nemain%27s_Cuffs) |15%|
 | | [Njord's Gloves](https://www.bg-wiki.com/ffxi/Njord%27s_Gloves) |15%|
 </details>
+<details><summary>WOTG Fomors</summary>  
+
+|  **MONSTER**      | **ITEM**   | **DROP RATE**|
+| :-------------:|:-------------:|:-------------:|
+| [**Buarainech**](https://www.bg-wiki.com/ffxi/Buarainech) |        |  |
+| [**Elatha**](https://www.bg-wiki.com/ffxi/Elatha)     |        |  |
+| [**Ethniu**](https://www.bg-wiki.com/ffxi/Ethniu)     |        |  |
+| [**Lugh**](https://www.bg-wiki.com/ffxi/Lugh)       |        |  |
+| [**Tethra**](https://www.bg-wiki.com/ffxi/Tethra)     |        |  |
+</details>
 
 
 
