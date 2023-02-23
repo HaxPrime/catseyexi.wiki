@@ -211,6 +211,17 @@ Click below to view our changes.
 | | [Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot)    | 60%|
 | | [Roundel Earring](https://www.bg-wiki.com/ffxi/Roundel_Earring)     |15% |
 </details>
+</details>
+<details><summary>GEO and RUN Relic Armor</summary>  
+<details><summary>GEO</summary> 
+
+|  **MONSTER**      | **ZONE** | **ITEM**   | **DROP RATE**|
+| :-------------:|:-------------:|:-------------:|:-------------:|
+|Vanguard Smithy <br />Vanguard Welldigger <br />Vanguard Shaman <br />Vanguard Tinkerer <br />Vanguard Armorer <br />Vanguard Hitman <br />Vanguard Pitfighter <br />Vanguard Alchemist <br />Vanguard Maestro <br />Vanguard Ambusher <br />Vanguard Necromancer <br />Vanguard Ronin <br />Vanguard Smithy <br />Vanguard Pitfighter <br />Vanguard Welldigger <br />Vanguard Alchemist <br />Vanguard Shaman <br />Vanguard Tinkerer <br />Vanguard Maestro <br />Vanguard Ronin <br />Vanguard Armorer <br />Vanguard Necromancer <br />Vanguard Ambusher <br />Vanguard Hitman| [Dynamis - Jeuno](https://www.bg-wiki.com/ffxi/Dynamis_-_Jeuno)| [Bagua Galero](https://www.bg-wiki.com/ffxi/Bagua_Galero)|9%|
+| | | | |
+|Vanguard Mesmerizer <br /> Vanguard Impaler <br /> Vanguard Hawker <br /> Vanguard Mesmerizer <br /> Vanguard Hawker <br /> Vanguard Impaler|[Dynamis - San d'Oria](https://www.bg-wiki.com/ffxi/Dynamis_-_San_d%27Oria)|[Bagua Mitaines](https://www.bg-wiki.com/ffxi/Bagua_Mitaines)|9%|
+</details>
+</details>
 <details><summary>Lesser Notorious Monsters</summary>  
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
