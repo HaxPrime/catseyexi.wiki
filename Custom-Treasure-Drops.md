@@ -35,9 +35,15 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-|1  |               |              |
-|2|                 |             |
-|3      |                    |          |
+| Amphisbaena |          | |
+| | | |
+| Bahamut |              | |
+| | | |
+| Battosai |             | |
+| | | |
+| Helga |               | |
+| | | |
+| Tortuga |             | |
 </details>
 <details><summary>Dynamis</summary>  
 
