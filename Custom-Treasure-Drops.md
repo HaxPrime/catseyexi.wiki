@@ -35,15 +35,15 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-| Amphisbaena |          | |
+| [Amphisbaena](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |          | |
 | | | |
-| Bahamut |              | |
+| [Bahamut](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |              | |
 | | | |
-| Battosai |             | |
+| [Battosai](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |             | |
 | | | |
-| Helga |               | |
+| [Helga](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |               | |
 | | | |
-| Tortuga |             | |
+| [Tortuga](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |             | |
 </details>
 <details><summary>Dynamis</summary>  
 
