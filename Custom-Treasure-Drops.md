@@ -214,9 +214,7 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-|1 |               |              |
-| | | |
-|2|                 |             |
+|[Kaiser Behemoth - NW Apollyon](https://www.bg-wiki.com/ffxi/Kaiser_Behemoth) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 10%|
 </details>
 <details><summary>Normal Monsters</summary>  
 
