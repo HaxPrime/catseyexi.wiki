@@ -35,11 +35,11 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-| [Amphisbaena](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | Behemoth Meat | 20%|
-| | Cipher of Mayakovs Alter Ego | 10%|
-| | Cobalt Ore |8%|
-| | Pearlscale |10%|
-| | Wolfram Steel |8%|
+| [Amphisbaena](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 20%|
+| | [Cipher of Mayakovs Alter Ego](https://www.bg-wiki.com/ffxi/Cipher:_Mayakov) | 10%|
+| | [Cobalt Ore](https://www.bg-wiki.com/ffxi/Cobalt_Ore) |8%|
+| | [Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) |10%|
+| | [Wolfram Steel](https://www.bg-wiki.com/ffxi/Wolfram_Steel) |8%|
 | | | |
 | [Bahamut](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion) |              | |
 | | | |
