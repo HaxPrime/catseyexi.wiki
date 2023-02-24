@@ -1,4 +1,4 @@
-This is the documentation for any and all custom drops on CatsEyeXI.  
+This is the documentation for custom treasure drops on CatsEyeXI.  
 Click below to view our changes.  
 
 <details><summary>Alexandrite</summary>  
