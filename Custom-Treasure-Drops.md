@@ -283,7 +283,15 @@ Click below to view our changes.
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
 | :-------------:|:-------------:|:-------------:|
-|
+| **Floor 20 Boss**|[Askar Gambieras](https://www.bg-wiki.com/ffxi/Askar_Gambieras)<br />[Denali Gamashes](https://www.bg-wiki.com/ffxi/Denali_Gamashes)<br />[Goliard Clogs](https://www.bg-wiki.com/ffxi/Goliard_Clogs) |5%|
+| | | |
+| **Floor 40 Boss**|[Askar Dirs](https://www.bg-wiki.com/ffxi/Askar_Dirs)<br />[Denali Kecks](https://www.bg-wiki.com/ffxi/Denali_Kecks)<br />[Goliard Trews](https://www.bg-wiki.com/ffxi/Goliard_Trews) |7%|
+| | | |
+| **Floor 60 Boss** |[Askar Manopolas](https://www.bg-wiki.com/ffxi/Askar_Manopolas)<br />[Denali Wristbands](https://www.bg-wiki.com/ffxi/Denali_Wristbands)<br />[Goliard Cuffs](https://www.bg-wiki.com/ffxi/Goliard_Cuffs)|8%|
+| | | |
+| **Floor 80 Boss** |[Askar Korazin](https://www.bg-wiki.com/ffxi/Askar_Korazin)<br />[Denali Jacket](https://www.bg-wiki.com/ffxi/Denali_Jacket)<br />[Goliard Saio](https://www.bg-wiki.com/ffxi/Goliard_Saio)|9%|
+| | | |
+| **Floor 100 Boss** |[Askar Zucchetto](https://www.bg-wiki.com/ffxi/Askar_Zucchetto) <br />[Denali Bonnet](https://www.bg-wiki.com/ffxi/Denali_Bonnet) <br />[Goliard Chapeau](https://www.bg-wiki.com/ffxi/Goliard_Chapeau)|10%|
 </details>
 <details><summary>Sky</summary>  
 
