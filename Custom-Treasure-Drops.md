@@ -279,6 +279,12 @@ Click below to view our changes.
 | | | |
 | [**Nostokulshedra**](https://ffxiclopedia.fandom.com/wiki/Nostokulshedra?so=search) |[Arrapago Reef](https://www.bg-wiki.com/ffxi/Arrapago_Reef)| [Angel Skin](https://www.bg-wiki.com/ffxi/Angel_Skin)   |  4%  |
 </details>
+<details><summary>Nyzul Isle</summary>  
+
+|  **MONSTER**      | **ITEM**   | **DROP RATE**|
+| :-------------:|:-------------:|:-------------:|
+|
+</details>
 <details><summary>Sky</summary>  
 
 |  **MONSTER**      | **ITEM**   | **DROP RATE**|
