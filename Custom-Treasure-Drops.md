@@ -266,9 +266,9 @@ Click below to view our changes.
 </details>
 <details><summary>Limbus</summary>  
 
-|  **MONSTER**      | **ITEM**   | **DROP RATE**|
-| :-------------:|:-------------:|:-------------:|
-|[Kaiser Behemoth - NW Apollyon](https://www.bg-wiki.com/ffxi/Kaiser_Behemoth) | [Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 10%|
+|  **MONSTER**      |**ZONE** | **ITEM**   | **DROP RATE**|
+| :-------------:|:-------------:|:-------------:|:-------------:|
+|[Kaiser Behemoth](https://www.bg-wiki.com/ffxi/Kaiser_Behemoth) | [NW Apollyon](https://www.bg-wiki.com/ffxi/North_West_Apollyon) |[Behemoth Meat](https://www.bg-wiki.com/ffxi/Behemoth_Meat) | 10%|
 </details>
 <details><summary>Normal Monsters</summary>  
 
