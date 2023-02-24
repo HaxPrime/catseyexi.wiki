@@ -219,7 +219,18 @@ Click below to view our changes.
 | :-------------:|:-------------:|:-------------:|:-------------:|
 |Vanguard Smithy <br />Vanguard Welldigger <br />Vanguard Shaman <br />Vanguard Tinkerer <br />Vanguard Armorer <br />Vanguard Hitman <br />Vanguard Pitfighter <br />Vanguard Alchemist <br />Vanguard Maestro <br />Vanguard Ambusher <br />Vanguard Necromancer <br />Vanguard Ronin <br />Vanguard Smithy <br />Vanguard Pitfighter <br />Vanguard Welldigger <br />Vanguard Alchemist <br />Vanguard Shaman <br />Vanguard Tinkerer <br />Vanguard Maestro <br />Vanguard Ronin <br />Vanguard Armorer <br />Vanguard Necromancer <br />Vanguard Ambusher <br />Vanguard Hitman| [Dynamis - Jeuno](https://www.bg-wiki.com/ffxi/Dynamis_-_Jeuno)| [Bagua Galero](https://www.bg-wiki.com/ffxi/Bagua_Galero)|9%|
 | | | | |
+|Vanguard Sentinel <br />Vanguard Assassin<br />Vanguard Skirmisher<br />Vanguard Visionary<br />Vanguard Liberator<br />Vanguard Exemplar<br />Vanguard Ogresoother<br />Vanguard Priest<br />Vanguard Inciter<br />Vanguard Chanter<br />Vanguard Prelate<br />Vanguard Partisan<br />Vanguard Salvager<br />Vanguard Oracle<br />Vanguard Persecutor| [Dynamis - Beaucedine](https://www.bg-wiki.com/ffxi/Dynamis_-_Beaucedine)| [Bagua Tunic](https://www.bg-wiki.com/ffxi/Bagua_Tunic)|9%|
+| | | | |
 |Vanguard Mesmerizer <br /> Vanguard Impaler <br /> Vanguard Hawker <br /> Vanguard Mesmerizer <br /> Vanguard Hawker <br /> Vanguard Impaler|[Dynamis - San d'Oria](https://www.bg-wiki.com/ffxi/Dynamis_-_San_d%27Oria)|[Bagua Mitaines](https://www.bg-wiki.com/ffxi/Bagua_Mitaines)|9%|
+| | | | |
+|Vanguard Skirmisher<br />Vanguard Priest<br />Vanguard Prelate<br />Vanguard Chanter<br />Vanguard Sentinel<br />Vanguard Visionary<br />Vanguard Liberator<br />Vanguard Inciter<br />Vanguard Exemplar<br />Vanguard Salvager<br />Vanguard Ogresoother<br />Vanguard Persecutor<br />Vanguard Assassin<br />Vanguard Partisan<br />Vanguard Oracle<br />Vanguard Salvager<br />Vanguard Skirmisher<br />Vanguard Priest<br />Vanguard Prelate<br />Vanguard Visionary<br />Vanguard Sentinel<br />Vanguard Exemplar<br />Vanguard Ogresoother<br />Vanguard Inciter<br />Vanguard Liberator<br />Vanguard Assassin<br />Vanguard Persecutor<br />Vanguard Chanter<br />Vanguard Partisan<br />Vanguard Oracle| [Dynamis - Windurst](https://www.bg-wiki.com/ffxi/Dynamis_-_Windurst)| [Bagua Pants](https://www.bg-wiki.com/ffxi/Bagua_Pants)|9%|
+| | | | |
+|Vanguard Vindicator<br />Vanguard Militant<br />Vanguard Beasttender<br />Vanguard Thaumaturge<br />Vanguard Protector<br />Vanguard Purloiner<br />Vanguard Vigilante<br />Vanguard Defender<br />Vanguard Constable<br />Vanguard Hatamoto<br />Vanguard Kusa<br />Vanguard Drakekeepe<br />rVanguard Minstrel<br />Vanguard Mason<br />Vanguard Undertaker<br />Vanguard Vindicator<br />Vanguard Militant<br />Vanguard Constable<br />Vanguard Thaumaturge<br />Vanguard Protector<br />Vanguard Defender<br />Vanguard Beasttender<br />Vanguard Drakekeeper<br />Vanguard Purloiner<br />Vanguard Vigilante<br />Vanguard Minstrel<br />Vanguard Hatamoto<br />Vanguard Mason<br />Vanguard Kusa<br />Vanguard Undertaker<br />Vanguard Defender| [Dynamis - Bastok](https://www.bg-wiki.com/ffxi/Dynamis_-_Bastok)|[Bagua Sandals](https://www.bg-wiki.com/ffxi/Bagua_Sandals)|9%|
+</details>
+<details><summary>RUN</summary> 
+
+|  **MONSTER**      | **ZONE** | **ITEM**   | **DROP RATE**|
+| :-------------:|:-------------:|:-------------:|:-------------:|
 </details>
 </details>
 <details><summary>Lesser Notorious Monsters</summary>  
