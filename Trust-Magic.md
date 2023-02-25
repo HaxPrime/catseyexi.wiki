@@ -1,27 +1,22 @@
-# Trust Magic spreadsheet
-
-The biggest reason to play on our server: Trusts at 75 cap.
-
-Trust spells call forth Alter Egos of NPCs. Their primary function is to facilitate solo leveling, and fill out parties.
-
-Refer to the [FFXIclopedia article](https://ffxiclopedia.fandom.com/wiki/Category:Trust) for more information.
-
-Please be aware that Trust Magic is still very much a work in progress. Do not expect all of them to work as they do in retail.
+The biggest reason to play on our server: Trusts at 75 cap. Trust spells call forth Alter Egos of NPCs. Their primary function is to facilitate solo leveling, and fill out parties.   
+Several of the trust have been customized on CatsEyeXI, an overview of their changes is below.
+Please be aware that Trust Magic is still very much a work in progress. Do not expect all of them to work as they do in retail.  
+Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) page for more information. 
 
 ## Healer
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
-Apururu (UC)   | WHM/RDM |Unity, earn 5k accolades to unlock | No|    |
-Cherukiki      | WHM/BLM | CoP 6-4  | No|    |
-Kupipi         | WHM | Trust: Windurst  | No|    |
-Mihli Aliapoh  | WHM | Records of Eminence  | No|    |
+|[Apururu (UC)](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Apururu_.28UC.29)   | WHM/RDM |Unity, earn 5000 accolades to unlock | No|    |
+|[Cherukiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Cherukiki)      | WHM/BLM | Complete CoP 6-4 <br />Speak with [Taillegeas](https://www.bg-wiki.com/ffxi/Taillegeas) in [Ru'Lude Gardens](https://www.bg-wiki.com/ffxi/Ru%27Lude_Gardens) (I-7).  | No|    |
+|[Kupipi](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Kupipi)         | WHM | Trust: [Windurst](https://www.bg-wiki.com/ffxi/Trust:_Windurst)  | No|    |
+|[Mihli Aliapoh](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Mihli_Aliapoh)  | WHM |[ROE: Basic Tutorial Objective](https://www.bg-wiki.com/ffxi/Category:Records_of_Eminence#Tutorial) Reward| No|    |
 
 ## Mana DPS
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
-Adelheid       | SCH | Records of Eminence  | No|    |
-Ajido-Marujido | BLM/RDM | Trust: Windurst, Rank 6  | No|    |
-Shantotto      | BLM | See BG-Wiki  | No|    |
+|[Adelheid ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Adelheid)      | SCH | [ROE: Basic Tutorial Objective](https://www.bg-wiki.com/ffxi/Category:Records_of_Eminence#Tutorial) Reward  | No|    |
+|[Ajido-Marujido](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ajido-Marujido) | BLM/RDM | Trust: [Windurst](https://www.bg-wiki.com/ffxi/Trust:_Windurst), Rank 6  | No|    |
+|[Shantotto](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Shantotto)      | BLM | [See BG-Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Shantotto)  | No|    |
 
 ## Melee
 | Trust | Job | How to obtain| Customized| Additional Information |
