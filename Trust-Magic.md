@@ -11,7 +11,7 @@ Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) 
 |[Kupipi](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Kupipi)         | WHM | Trust: [Windurst](https://www.bg-wiki.com/ffxi/Trust:_Windurst)  | No|    |
 |[Mihli Aliapoh](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Mihli_Aliapoh)  | WHM |[ROE: Basic Tutorial Objective](https://www.bg-wiki.com/ffxi/Category:Records_of_Eminence#Tutorial) Reward| No|    |
 
-## Mana DPS
+## Magic DPS
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
 |[Adelheid ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Adelheid)      | SCH | [ROE: Basic Tutorial Objective](https://www.bg-wiki.com/ffxi/Category:Records_of_Eminence#Tutorial) Reward  | No|    |
