@@ -61,8 +61,8 @@ Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) 
 ## Tank
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
-Ark Ev         | PLD | Complete ZM,CoP,ToAU  | :white_check_mark:| Enmity bonus++   |
-Curilla        | PLD | Trust: San d'Oria, Rank 3  | :x:|    |
+|[Ark Ev ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ark_Angel_EV)        | PLD | Complete ZM,CoP,ToAU  | :white_check_mark:| Enmity bonus++   |
+|[Curilla](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Curilla)        | PLD | Trust: San d'Oria, Rank 3  | :x:|    |
 Excenmille     | PLD | Trust: San d'Oria  | :x:|    |
 |Gessho         | NIN/WAR | See BG-Wiki  | :white_check_mark:| Enmity bonus. Uses Yonin    |
 Halver         | PLD/WAR | Rank Mission 2-3  | :white_check_mark:|  Enmity bonus  |
