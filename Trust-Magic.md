@@ -15,27 +15,27 @@ Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) 
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
 |[Adelheid ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Adelheid)      | [SCH](https://www.bg-wiki.com/ffxi/Scholar) | [ROE: Basic Tutorial Objective Reward](https://www.bg-wiki.com/ffxi/Category:Records_of_Eminence#Tutorial)   | :x:|    |
-|[Ajido-Marujido](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ajido-Marujido) | [BLM](https://www.bg-wiki.com/ffxi/Black_Mage) / [RDM](https://www.bg-wiki.com/ffxi/Red_Mage) | [Trust: Windurst](https://www.bg-wiki.com/ffxi/Trust:_Windurst), Rank 6  | :x:|    |
+|[Ajido-Marujido](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ajido-Marujido) | [BLM](https://www.bg-wiki.com/ffxi/Black_Mage) / [RDM](https://www.bg-wiki.com/ffxi/Red_Mage) | [Trust: Windurst](https://www.bg-wiki.com/ffxi/Trust:_Windurst)<br /> Rank 6  | :x:|    |
 |[Shantotto](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Shantotto)      | [BLM](https://www.bg-wiki.com/ffxi/Black_Mage) | [See BG-Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Shantotto)  | :x:|    |
 
 ## Melee
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
-|[Ayame](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ayame)          | [SAM](https://www.bg-wiki.com/ffxi/Samurai) | Trust: [Bastok](https://www.bg-wiki.com/ffxi/Trust:_Bastok), Rank 3  | :x:| Will always try to open a skillchain|
-|[Iron Eater](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Iron_Eater)     | [WAR](https://www.bg-wiki.com/ffxi/Warrior) | See BG-Wiki  | :x:|    |
+|[Ayame](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ayame)          | [SAM](https://www.bg-wiki.com/ffxi/Samurai) | [Trust: Bastok](https://www.bg-wiki.com/ffxi/Trust:_Bastok)<br /> Rank 3  | :x:| Will always try to open a skillchain|
+|[Iron Eater](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Iron_Eater)     | [WAR](https://www.bg-wiki.com/ffxi/Warrior) | [See BG-Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Iron_Eater)  | :x:|    |
 |[Lehko Habhoka](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Lehko_Habhoka)  | [THF](https://www.bg-wiki.com/ffxi/Thief) | [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)  | :x:|    |
-|[Maat](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Maat)           | [MNK](https://www.bg-wiki.com/ffxi/Monk) | See BG-Wiki  | :white_check_mark:|ATT/ACC/DA bonus.    |
-|[Matsui-P ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Matsui-P)      | [NIN](https://www.bg-wiki.com/ffxi/Ninja) / [BLM](https://www.bg-wiki.com/ffxi/Black_Mage) | Domain Invasion  | :white_check_mark:|DA/MP bonus. Uses innin, will MB|
-|[Maximilian](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Maximilian)     | [THF](https://www.bg-wiki.com/ffxi/Thief) / [NIN](https://www.bg-wiki.com/ffxi/Ninja) | Complete ZM  | :white_check_mark:|ACC/DA bonus. Casts utsusemi |
-|[Mayakov](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Mayakov)        | [DNC](https://www.bg-wiki.com/ffxi/Dancer) | Domain Invasion  | :white_check_mark:|ACC/STP/DA bonus. Uses haste samba, waltz and saber dance|
+|[Maat](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Maat)           | [MNK](https://www.bg-wiki.com/ffxi/Monk) | [See BG-Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Maat)  | :white_check_mark:|ATT/ACC/DA bonus.    |
+|[Matsui-P ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Matsui-P)      | [NIN](https://www.bg-wiki.com/ffxi/Ninja) / [BLM](https://www.bg-wiki.com/ffxi/Black_Mage) | [Domain Invasion](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion)  | :white_check_mark:|DA/MP bonus. Uses innin, will MB|
+|[Maximilian](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Maximilian)     | [THF](https://www.bg-wiki.com/ffxi/Thief) / [NIN](https://www.bg-wiki.com/ffxi/Ninja) | [Complete Zilart Mission 16](https://www.bg-wiki.com/ffxi/The_Celestial_Nexus)<br />[Purchase at ABC Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Ancient-Beastcoin-Exchange-Items)| :white_check_mark:|ACC/DA bonus. Casts utsusemi |
+|[Mayakov](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Mayakov)        | [DNC](https://www.bg-wiki.com/ffxi/Dancer) | [Domain Invasion](https://github.com/CatsAndBoats/catseyexi/wiki/Domain-Invasion)  | :white_check_mark:|ACC/STP/DA bonus. Uses haste samba, waltz and saber dance|
 |[Naja Salaheem](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Naja_Salaheem)  | [MNK](https://www.bg-wiki.com/ffxi/Monk) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)  | :white_check_mark:|ACC/STP bonus. Uses MNK JA's    |
-|[Naji](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Naji)           | [WAR](https://www.bg-wiki.com/ffxi/Warrior) | Trust: Bastok  | :x:|    |
-|[Nanaa Mihgo](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Nanaa_Mihgo)    | [THF](https://www.bg-wiki.com/ffxi/Thief) | Trust: Windurst, Rank 3  | :white_check_mark:|ACC/STP bonus. Uses despoil    |
-|[Prishe](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Prishe)         | [MNK](https://www.bg-wiki.com/ffxi/Monk) / [WHM](https://www.bg-wiki.com/ffxi/White_Mage) | CoP 8-4  | :x:|    |
-|[Shikaree Z](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Shikaree_Z)     | [DRG](https://www.bg-wiki.com/ffxi/Dragoon) / [WHM](https://www.bg-wiki.com/ffxi/White_Mage) | See BG-Wiki  | :x:|    |
-|[Tenzen](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Tenzen)         | [SAM](https://www.bg-wiki.com/ffxi/Samurai) | Records of Eminence | :x:|    |
+|[Naji](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Naji)           | [WAR](https://www.bg-wiki.com/ffxi/Warrior) | [Trust: Bastok](https://www.bg-wiki.com/ffxi/Trust:_Bastok)  | :x:|    |
+|[Nanaa Mihgo](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Nanaa_Mihgo)    | [THF](https://www.bg-wiki.com/ffxi/Thief) | [Trust: Windurst](https://www.bg-wiki.com/ffxi/Trust:_Windurst)<br /> Rank 3  | :white_check_mark:|ACC/STP bonus. Uses despoil    |
+|[Prishe](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Prishe)         | [MNK](https://www.bg-wiki.com/ffxi/Monk) / [WHM](https://www.bg-wiki.com/ffxi/White_Mage) | [Complete CoP 8-4](https://www.bg-wiki.com/ffxi/Promathia_Mission_8-4)  | :x:|    |
+|[Shikaree Z](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Shikaree_Z)     | [DRG](https://www.bg-wiki.com/ffxi/Dragoon) / [WHM](https://www.bg-wiki.com/ffxi/White_Mage) | [See BG-Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Shikaree_Z)  | :x:|    |
+|[Tenzen](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Tenzen)         | [SAM](https://www.bg-wiki.com/ffxi/Samurai) | [ROE: Basic Tutorial Objective Reward](https://www.bg-wiki.com/ffxi/Category:Records_of_Eminence#Tutorial) | :x:|    |
 |[Uka Totlihn](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Uka_Totlihn)    | [DNC](https://www.bg-wiki.com/ffxi/Dancer) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)  | :white_check_mark:|ACC/STP bonus. Uses waltz, haste samba,quickstep|
-|[Volker ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Volker)        | [WAR](https://www.bg-wiki.com/ffxi/Warrior) | Trust: Bastok, Rank 6  | :white_check_mark:| ACC/Enmity bonus. Uses WAR JA's   |
+|[Volker ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Volker)        | [WAR](https://www.bg-wiki.com/ffxi/Warrior) | [Trust: Bastok](https://www.bg-wiki.com/ffxi/Trust:_Bastok)<br /> Rank 6   | :white_check_mark:| ACC/Enmity bonus. Uses WAR JA's   |
 |[Zeid II](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Zeid_II)        | [DRK](https://www.bg-wiki.com/ffxi/Dark_Knight) | [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)  | :white_check_mark:| ACC bonus+. Uses stun spell   |
 
 ## Ranged
@@ -61,7 +61,7 @@ Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) 
 ## Tank
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
-|[Ark Ev ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ark_Angel_EV)        | [PLD](https://www.bg-wiki.com/ffxi/Paladin) / [WHM](https://www.bg-wiki.com/ffxi/White_Mage) | Complete ZM,CoP,ToAU  | :white_check_mark:| Enmity bonus++   |
+|[Ark Ev ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ark_Angel_EV)        | [PLD](https://www.bg-wiki.com/ffxi/Paladin) / [WHM](https://www.bg-wiki.com/ffxi/White_Mage) | Complete ZM,CoP,ToAU<br />[Purchase at ABC Exchange](https://github.com/CatsAndBoats/catseyexi/wiki/Ancient-Beastcoin-Exchange-Items)  | :white_check_mark:| Enmity bonus++   |
 |[Curilla](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Curilla)        | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | Trust: San d'Oria, Rank 3  | :x:|    |
 |[Excenmille ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Excenmille)    | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | Trust: San d'Oria  | :x:|    |
 |[Gessho](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Gessho)         | [NIN](https://www.bg-wiki.com/ffxi/Ninja) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | See BG-Wiki  | :white_check_mark:| Enmity bonus. Uses Yonin    |
