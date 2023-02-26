@@ -63,9 +63,9 @@ Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) 
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
 |[Ark Ev ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ark_Angel_EV)        | [PLD](https://www.bg-wiki.com/ffxi/Paladin) / [WHM](https://www.bg-wiki.com/ffxi/White_Mage) | Complete ZM,CoP,ToAU  | :white_check_mark:| Enmity bonus++   |
 |[Curilla](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Curilla)        | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | Trust: San d'Oria, Rank 3  | :x:|    |
-Excenmille     | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | Trust: San d'Oria  | :x:|    |
-|Gessho         | [NIN](https://www.bg-wiki.com/ffxi/Ninja) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | See BG-Wiki  | :white_check_mark:| Enmity bonus. Uses Yonin    |
-Halver         | [PLD](https://www.bg-wiki.com/ffxi/Paladin) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | Rank Mission 2-3  | :white_check_mark:|  Enmity bonus  |
-Trion          | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | Trust: San d'Oria, Rank 6  | :x:|    |
-Valaineral     | [PLD ](https://www.bg-wiki.com/ffxi/Paladin) / [WAR](https://www.bg-wiki.com/ffxi/Warrior)| Records of Eminence    | :x:|    |
+|[Excenmille ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Excenmille)    | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | Trust: San d'Oria  | :x:|    |
+|[Gessho](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Gessho)         | [NIN](https://www.bg-wiki.com/ffxi/Ninja) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | See BG-Wiki  | :white_check_mark:| Enmity bonus. Uses Yonin    |
+|[Halver ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Halver)        | [PLD](https://www.bg-wiki.com/ffxi/Paladin) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | Rank Mission 2-3  | :white_check_mark:|  Enmity bonus  |
+|[Trion](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Trion)          | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | Trust: San d'Oria, Rank 6  | :x:|    |
+|[Valaineral](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Valaineral)     | [PLD ](https://www.bg-wiki.com/ffxi/Paladin) / [WAR](https://www.bg-wiki.com/ffxi/Warrior)| Records of Eminence    | :x:|    |
 
