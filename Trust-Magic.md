@@ -42,7 +42,7 @@ Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) 
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
 |[Elivira](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Elivira)        | [COR](https://www.bg-wiki.com/ffxi/Corsair) | [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)  | :white_check_mark:| Uses evokers roll and warlocks roll   |
-|[Semih Lafihna](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Semih_Lafihna)  | [RNG](https://www.bg-wiki.com/ffxi/Ranger) |[See BG Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Shikaree_Z)<br /> Nantoto | :white_check_mark:|RACC/STP bonus. Uses RNG JA's    |
+|[Semih Lafihna](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Semih_Lafihna)  | [RNG](https://www.bg-wiki.com/ffxi/Ranger) |[See BG Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Shikaree_Z)<br /> [Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto) | :white_check_mark:|RACC/STP bonus. Uses RNG JA's    |
 
 ## Special
 | Trust | Job | How to obtain| Customized| Additional Information |
@@ -65,7 +65,7 @@ Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) 
 |[Curilla](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Curilla)        | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | [Trust: San d'Oria](https://www.bg-wiki.com/ffxi/Trust:_San_d%27Oria)<br /> Rank 3  | :x:|    |
 |[Excenmille ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Excenmille)    | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | [Trust: San d'Oria](https://www.bg-wiki.com/ffxi/Trust:_San_d%27Oria)  | :x:|    |
 |[Gessho](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Gessho)         | [NIN](https://www.bg-wiki.com/ffxi/Ninja) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | [See BG Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Gessho)  | :white_check_mark:| Enmity bonus. Uses Yonin    |
-|[Halver ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Halver)        | [PLD](https://www.bg-wiki.com/ffxi/Paladin) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | [See BG Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Halver)<br />Nantoto | :white_check_mark:|  Enmity bonus  |
+|[Halver ](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Halver)        | [PLD](https://www.bg-wiki.com/ffxi/Paladin) / [WAR](https://www.bg-wiki.com/ffxi/Warrior) | [See BG Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Halver)<br />[Nantoto](https://github.com/CatsAndBoats/catseyexi/wiki/Nantoto) | :white_check_mark:|  Enmity bonus  |
 |[Trion](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Trion)          | [PLD](https://www.bg-wiki.com/ffxi/Paladin) | [Trust: San d'Oria](https://www.bg-wiki.com/ffxi/Trust:_San_d%27Oria)<br /> Rank 6  | :x:|    |
 |[Valaineral](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Valaineral)     | [PLD ](https://www.bg-wiki.com/ffxi/Paladin) / [WAR](https://www.bg-wiki.com/ffxi/Warrior)| [ROE: Basic Tutorial Objective Reward](https://www.bg-wiki.com/ffxi/Category:Records_of_Eminence#Tutorial)    | :x:|    |
 
