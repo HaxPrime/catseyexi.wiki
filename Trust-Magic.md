@@ -4,7 +4,7 @@ Please be aware that Trust Magic is still very much a work in progress. Do not e
 Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) page for more information. 
 
 ## Healer
-| Trust | <br><br>Job<br><br> | How to obtain| Customized| Additional Information |
+| Trust | <br>Job&nbsp;&nbsp;&nbsp; | How to obtain| Customized| Additional Information |
 |:---:  |:-----:|      :---:   |  :---:    |  :---:                 |
 |[Apururu (UC)](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Apururu_.28UC.29)   |[WHM](https://www.bg-wiki.com/ffxi/White_Mage) / [RDM](https://www.bg-wiki.com/ffxi/Red_Mage)|Join Apururu Unity and<br /> earn 5000 accolades to unlock | :x:|  Every conquest tally you must earn<br /> 5000 accolades to keep Apururu (UC).  |
 |[Cherukiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Cherukiki)      | [WHM](https://www.bg-wiki.com/ffxi/White_Mage) / [BLM](https://www.bg-wiki.com/ffxi/Black_Mage) | [Complete CoP 6-4](https://www.bg-wiki.com/ffxi/Promathia_Mission_6-4) <br />Speak with [Taillegeas](https://www.bg-wiki.com/ffxi/Taillegeas) in [Ru'Lude Gardens](https://www.bg-wiki.com/ffxi/Ru%27Lude_Gardens) (I-7).  | :x:|    |
