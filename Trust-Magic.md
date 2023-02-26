@@ -21,7 +21,7 @@ Refer to the [BG Wiki trust magic](https://www.bg-wiki.com/ffxi/Category:Trust) 
 ## Melee
 | Trust | Job | How to obtain| Customized| Additional Information |
 |:---:  |:---:|      :---:   |  :---:    |  :---:                 |
-|[Ayame](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ayame)          | [SAM](https://www.bg-wiki.com/ffxi/Samurai) | [Trust: Bastok](https://www.bg-wiki.com/ffxi/Trust:_Bastok)<br /> Rank 3  | :x:| Will always try to open a skillchain|
+|[Ayame](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Ayame)          | &nbsp; &nbsp; &nbsp; &nbsp;[SAM](https://www.bg-wiki.com/ffxi/Samurai) &nbsp; &nbsp; &nbsp; &nbsp;| [Trust: Bastok](https://www.bg-wiki.com/ffxi/Trust:_Bastok)<br /> Rank 3  | :x:| Will always try to open a skillchain|
 |[Iron Eater](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Iron_Eater)     | [WAR](https://www.bg-wiki.com/ffxi/Warrior) | [See BG Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Iron_Eater)  | :x:|    |
 |[Lehko Habhoka](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Lehko_Habhoka)  | [THF](https://www.bg-wiki.com/ffxi/Thief) | [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle)  | :x:|    |
 |[Maat](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Maat)           | [MNK](https://www.bg-wiki.com/ffxi/Monk) | [See BG Wiki](https://www.bg-wiki.com/ffxi/BGWiki:Trusts#Maat)  | :white_check_mark:|ATT/ACC/DA bonus.    |
