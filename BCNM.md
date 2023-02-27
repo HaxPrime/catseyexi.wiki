@@ -8,7 +8,7 @@ Click below to view the data.
 
 |  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Charming Trio	           | 20|	[Cloudy Orb](https://www.bg-wiki.com/ffxi/Cloudy_Orb)|	3	|	:white_check_mark:                  |
+|[Charming Trio](https://www.bg-wiki.com/ffxi/Charming_Trio)	           | 20|	[Cloudy Orb](https://www.bg-wiki.com/ffxi/Cloudy_Orb)|	3	|	:white_check_mark:                  |
 |Creeping Doom	           | 30|	Sky Orb	|  3	|	:white_check_mark:                       |
 |Harem Scarem	           | 30|	Sky Orb	|6	|	:white_check_mark:                       |
 |Steamed Sprouts	       | 40|	Star Orb|	6	|	:white_check_mark:                   |
