@@ -79,7 +79,20 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Qu'Bia Arena<u/><b/></summary>
 
-
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players/Trust Cap**| **Working?**|
+| :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Die By The Sword	    |30|	Sky Orb	    |3|	:x: |
+|Let Sleeping Dogs Lie	|30|	Sky Orb	    |6|	:white_check_mark:|
+|Undying Promise	    |40|	Star Orb	|3|	:white_check_mark:|
+|Factory Rejects	    |40|	Star Orb	|6|	:white_check_mark:|
+|An Awful Autopsy	    |50|	Comet Orb	|3|	:white_check_mark:|
+|Idol Thougths	        |50|	Comet Orb	|6|	:white_check_mark:|
+|Celery	                |60|	Moon Orb	|3|	:x: |
+|Brothers D'Aurphe	    |60|	Moon Orb	|6|	:white_check_mark:|
+|Demolition Squad	    |60|	Moon Orb	|6|	:white_check_mark:|
+|Infernal Swarm	        |Uncapped|	Atropos Orb	|6|	:x:|
+|Come Into My Parlor	|Uncapped|	Clotho Orb	|6|	:x:|
+|E-vase-ive Action	    |Uncapped|	Lachesis Orb|	6|		:x:|
 </details>
 <details><summary><b><u>Waughroon Shrine<u/><b/></summary>
 
