@@ -25,6 +25,12 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Chamber Of Oracles<u/><b/></summary>
 
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players/Trust Cap**| **Working?**|
+| :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Legion XI Comitatensis	|60	        |Moon Orb	    |6	|:white_check_mark:    |
+|The Scarlet King	    |Uncapped	|Atropos Orb	|6	|	:x: |
+|Cactuar Suave	        |Uncapped	|Clotho Orb	    |6	|	:x: |
+|Eye Of The Storm	    |Uncapped	|Lachesis Orb	|6	|	:white_check_mark: |
 
 </details>
 <details><summary><b><u>ENM<u/><b/></summary>
