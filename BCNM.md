@@ -25,7 +25,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Chamber Of Oracles<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players/Trust Cap**| **Working?**|
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Legion XI Comitatensis	|60	        |Moon Orb	    |6	|:white_check_mark:    |
 |The Scarlet King	    |Uncapped	|Atropos Orb	|6	|	:x: |
@@ -35,7 +35,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>ENM<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **Entry Item**   | **Players/Trust Cap**| **Zone** | **Working?**|
+|  **Battlefield**      | **LVL CAP** | **Entry Item**   | **Players / Trust Cap**| **Zone** | **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Bionic Bug	                    |75|	Shaft Gate Operating Dial|	18	|Mine Shaft #2716	|:x:  |
 |Follow The White Rabbit	    |75|	Zephyr Fan	              |  18	|Bearclaw Pinnacle  |:x:  |
@@ -53,7 +53,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Ghelsba Outpost<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players/Trust Cap**| **Working?**|
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Wings Of Fury	  |  20|	Cloudy Orb	|3	|	:white_check_mark:|
 |Petrifying Pair	|30|	Sky Orb	    |3	|	:white_check_mark:|
@@ -61,7 +61,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Horlais Peak<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players/Trust Cap**| **Working?**|
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Shooting Fish	         |20|	Cloudy Orb	|3	|	:x: |
 |Carapace Combatants	 |30|	Sky Orb	    |3	|	:white_check_mark:|
