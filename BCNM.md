@@ -4,31 +4,46 @@ Please review this list before attempting a battlefield.
 <!--:warning:**WARNING**:warning: Attempting a non functioning bcnm may destroy your entry item and not start the battlefield.-->
 Click below to view the data.
 
-<details><summary>Balga's Dais</summary>
+<details><summary><b><u>Balga's Dais<u/><b/></summary>
+
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
+| :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Charming Trio	           | 20|	[Cloudy Orb](https://www.bg-wiki.com/ffxi/Cloudy_Orb)|	3	|	:white_check_mark:                  |
+|Creeping Doom	           | 30|	Sky Orb	|  3	|	:white_check_mark:                       |
+|Harem Scarem	           | 30|	Sky Orb	|6	|	:white_check_mark:                       |
+|Steamed Sprouts	       | 40|	Star Orb|	6	|	:white_check_mark:                   |
+|Royal Succession	       | 40|	Star Orb|	3	|	:white_check_mark:                   |
+|Treasures and Tribulations|50	|Comet Orb	 | 6	|	:white_check_mark:                  |
+|Rapid Raptors	           | 50|	Comet Orb|	3	|	:white_check_mark:                   |
+|Divine Punishers	       | 60|	Moon Orb|	6	|	:white_check_mark:                   |
+|Wild Wild Whiskers	       | 60|	Moon Orb|	3	|	:white_check_mark:                  |
+|Moa Constrictors	|Uncapped|	Atropos Orb	 | 6	| 	:x:           |
+|Royal Ramble	    |Uncapped|	Lachesis Orb|	6	| 	:x:        |
+|Season's Greetings	|Uncapped|	Clotho Orb	| 6	    |	:x:           |
+|Early Bird Catches The Wyrm	|Uncapped|	Themis Orb|	18	 |	:x:|
+
+</details>
+<details><summary><b><u>Chamber Of Oracles<u/><b/></summary>
 
 
 </details>
-<details><summary>Chamber Of Oracles</summary>
+<details><summary><b><u>ENM<u/><b/></summary>
 
 
 </details>
-<details><summary>ENM</summary>
+<details><summary><b><u>Ghelsba Outpost<u/><b/></summary>
 
 
 </details>
-<details><summary>Ghelsba Outpost</summary>
+<details><summary><b><u>Horlais Peak<u/><b/></summary>
 
 
 </details>
-<details><summary>Horlais Peak</summary>
+<details><summary><b><u>Qu'Bia Arena<u/><b/></summary>
 
 
 </details>
-<details><summary>Qu'Bia Arena</summary>
-
-
-</details>
-<details><summary>Waughroon Shrine</summary>
+<details><summary><b><u>Waughroon Shrine<u/><b/></summary>
 
 
 </details>
