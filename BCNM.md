@@ -53,11 +53,29 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Ghelsba Outpost<u/><b/></summary>
 
-
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players/Trust Cap**| **Working?**|
+| :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Wings Of Fury	  |  20|	Cloudy Orb	|3	|	:white_check_mark:|
+|Petrifying Pair	|30|	Sky Orb	    |3	|	:white_check_mark:|
+|Toadal Recall	  |  30|	Sky Orb	    |6	|	:white_check_mark:|
 </details>
 <details><summary><b><u>Horlais Peak<u/><b/></summary>
 
-
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players/Trust Cap**| **Working?**|
+| :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Shooting Fish	         |20|	Cloudy Orb	|3	|	:x: |
+|Carapace Combatants	 |30|	Sky Orb	    |3	|	:white_check_mark:|
+|Dropping Like Flies	 |30|	Sky Orb	    |6	|	:white_check_mark:|
+|Tails of Woe	         |40|	Star Orb	|6	|	:white_check_mark:|
+|Under Observation	     |40|	Star Orb	|3	|	:white_check_mark:|
+|Hostile Herbivores	     |50|	Comet Orb	|6	|	:white_check_mark:|
+|Eye Of The Tiger	     |50|	Comet Orb	|3	|	:white_check_mark:|
+|Dismemberment Brigade	 |60|	Moon Orb	|6	|	:white_check_mark:|
+|Shots In The Dark	     |60|	Moon Orb	|3	|	:x:|
+|Contaminated Colosseum	 |Uncapped|	Atropos Orb	|6		|:white_check_mark:|
+|Today's Horoscope	     |Uncapped|	Lachesis Orb|	6	|	:x:|
+|Double Dragonian	     |Uncapped|	Clotho Orb|	6	|	:white_check_mark:|
+|Horns Of War	         |Uncapped|	Themis Orb	|18	|	:x:|
 </details>
 <details><summary><b><u>Qu'Bia Arena<u/><b/></summary>
 
