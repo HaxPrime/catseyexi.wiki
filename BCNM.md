@@ -9,8 +9,8 @@ Click below to view the data.
 |  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |[Charming Trio](https://www.bg-wiki.com/ffxi/Charming_Trio)	           | 20|	[Cloudy Orb](https://www.bg-wiki.com/ffxi/Cloudy_Orb)|	3	|	:white_check_mark:                  |
-|Creeping Doom	           | 30|	Sky Orb	|  3	|	:white_check_mark:                       |
-|Harem Scarem	           | 30|	Sky Orb	|6	|	:white_check_mark:                       |
+|Creeping Doom	           | 30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	|  3	|	:white_check_mark:                       |
+|Harem Scarem	           | 30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	|6	|	:white_check_mark:                       |
 |Steamed Sprouts	       | 40|	Star Orb|	6	|	:white_check_mark:                   |
 |Royal Succession	       | 40|	Star Orb|	3	|	:white_check_mark:                   |
 |Treasures and Tribulations|50	|Comet Orb	 | 6	|	:white_check_mark:                  |
@@ -56,16 +56,16 @@ Click below to view the data.
 |  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Wings Of Fury	  |  20|	Cloudy Orb	|3	|	:white_check_mark:|
-|Petrifying Pair	|30|	Sky Orb	    |3	|	:white_check_mark:|
-|Toadal Recall	  |  30|	Sky Orb	    |6	|	:white_check_mark:|
+|Petrifying Pair	|30|	[Sky Orb	](https://www.bg-wiki.com/ffxi/Sky_Orb)    |3	|	:white_check_mark:|
+|Toadal Recall	  |  30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |6	|	:white_check_mark:|
 </details>
 <details><summary><b><u>Horlais Peak<u/><b/></summary>
 
 |  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Shooting Fish	         |20|	Cloudy Orb	|3	|	:x: |
-|Carapace Combatants	 |30|	Sky Orb	    |3	|	:white_check_mark:|
-|Dropping Like Flies	 |30|	Sky Orb	    |6	|	:white_check_mark:|
+|Carapace Combatants	 |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |3	|	:white_check_mark:|
+|Dropping Like Flies	 |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |6	|	:white_check_mark:|
 |Tails of Woe	         |40|	Star Orb	|6	|	:white_check_mark:|
 |Under Observation	     |40|	Star Orb	|3	|	:white_check_mark:|
 |Hostile Herbivores	     |50|	Comet Orb	|6	|	:white_check_mark:|
@@ -81,7 +81,7 @@ Click below to view the data.
 
 |  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Die By The Sword	    |30|	Sky Orb	    |3|	:x: |
+|Die By The Sword	    |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |3|	:x: |
 |Let Sleeping Dogs Lie	|30|	Sky Orb	    |6|	:white_check_mark:|
 |Undying Promise	    |40|	Star Orb	|3|	:white_check_mark:|
 |Factory Rejects	    |40|	Star Orb	|6|	:white_check_mark:|
@@ -99,8 +99,8 @@ Click below to view the data.
 |  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Crustacean Conundrum	    |20|	Cloudy Orb	|3|		:x: |
-|Birds Of A Feather	        |30|	Sky Orb	    |3|		:white_check_mark:|
-|Grove Guardians	        |30|	Sky Orb	    |6|		:white_check_mark:|
+|Birds Of A Feather	        |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |3|		:white_check_mark:|
+|Grove Guardians	        |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |6|		:white_check_mark:|
 |Royal Jelly	            |40|	Star Orb	|3|		:x: |
 |The Worm's Turn	        |40|	Star Orb	|6|		:white_check_mark:|
 |The Final Bout	            |50|	Comet Orb	|3|		:x: |
