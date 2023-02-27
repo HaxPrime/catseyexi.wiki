@@ -79,7 +79,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Qu'Bia Arena<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players/Trust Cap**| **Working?**|
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Die By The Sword	    |30|	Sky Orb	    |3|	:x: |
 |Let Sleeping Dogs Lie	|30|	Sky Orb	    |6|	:white_check_mark:|
@@ -96,5 +96,19 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Waughroon Shrine<u/><b/></summary>
 
-
+|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
+| :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Crustacean Conundrum	    |20|	Cloudy Orb	|3|		:x: |
+|Birds Of A Feather	        |30|	Sky Orb	    |3|		:white_check_mark:|
+|Grove Guardians	        |30|	Sky Orb	    |6|		:white_check_mark:|
+|Royal Jelly	            |40|	Star Orb	|3|		:x: |
+|The Worm's Turn	        |40|	Star Orb	|6|		:white_check_mark:|
+|The Final Bout	            |50|	Comet Orb	|3|		:x: |
+|3,2,1...	                |50|	Comet Orb	|6|		:white_check_mark:|
+|Up In Arms	                |60|	Moon Orb	|3|		:white_check_mark:|
+|Grimshell Shocktroopers	|60|	Moon Orb	|6|		:white_check_mark:|
+|Prehistoric Pigeons	    |Uncapped|	Atropos Orb	 |6	|	:x:   |
+|Operation Desert Swarm	    |Uncapped|	Lachesis Orb |6	|	:x:    |
+|Copycat	                |Uncapped|	Clotho Orb	 |6	|	:x:   |
+|The Hills Are Alive	    |Uncapped|	Themis Orb	 |18|		:x:|
 </details>
