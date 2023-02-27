@@ -6,7 +6,7 @@ Click below to view the data.
 
 <details><summary><b><u>Balga's Dais<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
+|  **Battlefield**      | **Level Cap** | **Orb**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |[Charming Trio](https://www.bg-wiki.com/ffxi/Charming_Trio)	           | 20|	[Cloudy Orb](https://www.bg-wiki.com/ffxi/Cloudy_Orb)|	3	|	:white_check_mark:                  |
 |[Creeping Doom	](https://www.bg-wiki.com/ffxi/Creeping_Doom)           | 30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	|  3	|	:white_check_mark:                       |
