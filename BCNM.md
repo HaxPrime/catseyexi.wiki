@@ -9,18 +9,18 @@ Click below to view the data.
 |  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |[Charming Trio](https://www.bg-wiki.com/ffxi/Charming_Trio)	           | 20|	[Cloudy Orb](https://www.bg-wiki.com/ffxi/Cloudy_Orb)|	3	|	:white_check_mark:                  |
-|Creeping Doom	           | 30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	|  3	|	:white_check_mark:                       |
-|Harem Scarem	           | 30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	|6	|	:white_check_mark:                       |
-|Steamed Sprouts	       | 40|	Star Orb|	6	|	:white_check_mark:                   |
-|Royal Succession	       | 40|	Star Orb|	3	|	:white_check_mark:                   |
-|Treasures and Tribulations|50	|Comet Orb	 | 6	|	:white_check_mark:                  |
-|Rapid Raptors	           | 50|	Comet Orb|	3	|	:white_check_mark:                   |
-|Divine Punishers	       | 60|	Moon Orb|	6	|	:white_check_mark:                   |
-|Wild Wild Whiskers	       | 60|	Moon Orb|	3	|	:white_check_mark:                  |
-|Moa Constrictors	|Uncapped|	Atropos Orb	 | 6	| 	:x:           |
-|Royal Ramble	    |Uncapped|	Lachesis Orb|	6	| 	:x:        |
-|Season's Greetings	|Uncapped|	Clotho Orb	| 6	    |	:x:           |
-|Early Bird Catches The Wyrm	|Uncapped|	Themis Orb|	18	 |	:x:|
+|[Creeping Doom	](https://www.bg-wiki.com/ffxi/Creeping_Doom)           | 30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	|  3	|	:white_check_mark:                       |
+|[Harem Scarem](https://www.bg-wiki.com/ffxi/Harem_Scarem)	           | 30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	|6	|	:white_check_mark:                       |
+|[Steamed Sprouts](https://www.bg-wiki.com/ffxi/Steamed_Sprouts)	       | 40|	[Star Orb](https://www.bg-wiki.com/ffxi/Star_Orb)|	6	|	:white_check_mark:                   |
+|[Royal Succession](https://www.bg-wiki.com/ffxi/Royal_Succession)	       | 40|	[Star Orb](https://www.bg-wiki.com/ffxi/Star_Orb)|	3	|	:white_check_mark:                   |
+|[Treasure and Tribulations](https://www.bg-wiki.com/ffxi/Treasure_and_Tribulations)|50	|[Comet Orb](https://www.bg-wiki.com/ffxi/Comet_Orb)	 | 6	|	:white_check_mark:                  |
+|[Rapid Raptors](https://www.bg-wiki.com/ffxi/Rapid_Raptors)	           | 50|	[Comet Orb](https://www.bg-wiki.com/ffxi/Comet_Orb)|	3	|	:white_check_mark:                   |
+|[Divine Punishers](https://www.bg-wiki.com/ffxi/Divine_Punishers)	       | 60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)|	6	|	:white_check_mark:                   |
+|[Wild Wild Wiskers](https://www.bg-wiki.com/ffxi/Wild_Wild_Wiskers)	       | 60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)|	3	|	:white_check_mark:                  |
+|[Moa Constrictors](https://www.bg-wiki.com/ffxi/Moa_Constrictors)	|Uncapped|	[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	 | 6	| 	:x:           |
+|[Royal Ramble](https://www.bg-wiki.com/ffxi/Royale_Ramble)	    |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)|	6	| 	:x:        |
+|[Seasons Greetings](https://www.bg-wiki.com/ffxi/Seasons_Greetings)	|Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	| 6	    |	:x:           |
+|[Early Bird Catches The Wyrm](https://www.bg-wiki.com/ffxi/Early_Bird_Catches_the_Wyrm)	|Uncapped|	[Themis Orb](https://www.bg-wiki.com/ffxi/Themis_Orb)|	18	 |	:x:|
 
 </details>
 <details><summary><b><u>Chamber Of Oracles<u/><b/></summary>
