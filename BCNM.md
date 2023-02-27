@@ -35,7 +35,21 @@ Click below to view the data.
 </details>
 <details><summary><b><u>ENM<u/><b/></summary>
 
-
+|  **Battlefield**      | **LVL CAP** | **Entry Item**   | **Players/Trust Cap**| **Zone** | **Working?**|
+| :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|Bionic Bug	                    |75|	Shaft Gate Operating Dial|	18	|Mine Shaft #2716	|:x:  |
+|Follow The White Rabbit	    |75|	Zephyr Fan	              |  18	|Bearclaw Pinnacle  |:x:  |
+|Holy Cow	                    |75|	Zephyr Fan	              |  18	|Bearclaw Pinnacle  |:white_check_mark: |
+|Brothers	                    |75|	Zephyr Fan	              |  18	|Bearclaw Pinnacle  |:white_check_mark: |
+|Hell Freezes Over	            |75|	Zephyr Fan	              |  18	|Bearclaw Pinnacle  |:x: |
+|Sheep In Antlion's Clothing	|75|	Miasma Filter	          |  6	|Boneyard Gully	    |:x: |
+|Like The Wind	                |75|	Miasma Filter	          |  3	|Boneyard Gully	    |:x: |
+|Shall We Dance?	            |75|	Miasma Filter	          |  12	|Boneyard Gully	    |:x: |
+|Totentanz	                    |75|	Miasma Filter	          |  18	|Boneyard Gully	    |:x: |
+|Bad Seed	                    |40|	Monarch Beard	          |  6	|Monarch Linn	    |:x:  |
+|Fire In The Sky	            |40|	Monarch Beard	          |  18	|Monarch Linn	    |:x: |
+|Bugard In The Clouds	        |50|	Monarch Beard	          |  3	|Monarch Linn	    |:x:  |
+|Beloved Of The Atlantes	    |50|	Monarch Beard	          |  18	|Monarch Linn	    |:x:  |
 </details>
 <details><summary><b><u>Ghelsba Outpost<u/><b/></summary>
 
