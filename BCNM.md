@@ -37,19 +37,19 @@ Click below to view the data.
 
 |  **Battlefield**      | **LVL CAP** | **Entry Item**   | **Players / Trust Cap**| **Zone** | **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Bionic Bug	                    |75|	Shaft Gate Operating Dial|	18	|Mine Shaft #2716	|:x:  |
-|Follow The White Rabbit	    |75|	Zephyr Fan	              |  18	|Bearclaw Pinnacle  |:x:  |
-|Holy Cow	                    |75|	Zephyr Fan	              |  18	|Bearclaw Pinnacle  |:white_check_mark: |
-|Brothers	                    |75|	Zephyr Fan	              |  18	|Bearclaw Pinnacle  |:white_check_mark: |
-|Hell Freezes Over	            |75|	Zephyr Fan	              |  18	|Bearclaw Pinnacle  |:x: |
-|Sheep In Antlion's Clothing	|75|	Miasma Filter	          |  6	|Boneyard Gully	    |:x: |
-|Like The Wind	                |75|	Miasma Filter	          |  3	|Boneyard Gully	    |:x: |
-|Shall We Dance?	            |75|	Miasma Filter	          |  12	|Boneyard Gully	    |:x: |
-|Totentanz	                    |75|	Miasma Filter	          |  18	|Boneyard Gully	    |:x: |
-|Bad Seed	                    |40|	Monarch Beard	          |  6	|Monarch Linn	    |:x:  |
-|Fire In The Sky	            |40|	Monarch Beard	          |  18	|Monarch Linn	    |:x: |
-|Bugard In The Clouds	        |50|	Monarch Beard	          |  3	|Monarch Linn	    |:x:  |
-|Beloved Of The Atlantes	    |50|	Monarch Beard	          |  18	|Monarch Linn	    |:x:  |
+|[Bionic Bug](https://www.bg-wiki.com/ffxi/Bionic_Bug)	                    |75|	[Shaft Gate Operating Dial](https://www.bg-wiki.com/ffxi/Shaft_2716_operating_lever)|	18	|[Mine Shaft #2716](https://www.bg-wiki.com/ffxi/Mine_Shaft_2716)	|:x:  |
+|[Follow The White Rabbit](https://www.bg-wiki.com/ffxi/Follow_the_White_Rabbit)	    |75|	[Zephyr Fan](https://www.bg-wiki.com/ffxi/Zephyr_fan)	              |  18	|[Bearclaw Pinnacle](https://www.bg-wiki.com/ffxi/Bearclaw_Pinnacle)  |:x:  |
+|[Holy Cow](https://www.bg-wiki.com/ffxi/Holy_Cow)	                    |75|	[Zephyr Fan](https://www.bg-wiki.com/ffxi/Zephyr_fan)	              |  18	|[Bearclaw Pinnacle](https://www.bg-wiki.com/ffxi/Bearclaw_Pinnacle)  |:white_check_mark: |
+|[Brothers](https://www.bg-wiki.com/ffxi/Brothers)	                    |75|	[Zephyr Fan](https://www.bg-wiki.com/ffxi/Zephyr_fan)		              |  18	|[Bearclaw Pinnacle](https://www.bg-wiki.com/ffxi/Bearclaw_Pinnacle)  |:white_check_mark: |
+|[Hell Freezes Over](https://www.bg-wiki.com/ffxi/When_Hell_Freezes_Over)	            |75|	[Zephyr Fan](https://www.bg-wiki.com/ffxi/Zephyr_fan)		              |  18	|[Bearclaw Pinnacle](https://www.bg-wiki.com/ffxi/Bearclaw_Pinnacle)  |:x: |
+|[Sheep In Antlion's Clothing](https://www.bg-wiki.com/ffxi/Sheep_in_Antlion%27s_Clothing)	|75|	[Miasma Filter](https://www.bg-wiki.com/ffxi/Miasma_filter)	          |  6	|[Boneyard Gully](https://www.bg-wiki.com/ffxi/Boneyard_Gully)	    |:x: |
+|[Like The Wind](https://www.bg-wiki.com/ffxi/Like_the_Wind)	                |75|	[Miasma Filter](https://www.bg-wiki.com/ffxi/Miasma_filter)	          |  3	|[Boneyard Gully	](https://www.bg-wiki.com/ffxi/Boneyard_Gully)    |:x: |
+|[Shall We Dance?](https://www.bg-wiki.com/ffxi/Shell_We_Dance%3F)	            |75|	[Miasma Filter](https://www.bg-wiki.com/ffxi/Miasma_filter)	          |  12	|[Boneyard Gully](https://www.bg-wiki.com/ffxi/Boneyard_Gully)	    |:x: |
+|[Totentanz](https://www.bg-wiki.com/ffxi/Totentanz)	                    |75|	[Miasma Filter](https://www.bg-wiki.com/ffxi/Miasma_filter)	          |  18	|[Boneyard Gully](https://www.bg-wiki.com/ffxi/Boneyard_Gully)	    |:x: |
+|[Bad Seed](https://www.bg-wiki.com/ffxi/Bad_Seed)	                    |40|	[Monarch Beard](https://www.bg-wiki.com/ffxi/Monarch_beard)	          |  6	|[Monarch Linn](https://www.bg-wiki.com/ffxi/Monarch_Linn)	    |:x:  |
+|[Fire In The Sky](https://www.bg-wiki.com/ffxi/Fire_in_the_Sky)	            |40|	[Monarch Beard](https://www.bg-wiki.com/ffxi/Monarch_beard)	          |  18	|[Monarch Linn](https://www.bg-wiki.com/ffxi/Monarch_Linn)	    |:x: |
+|[Bugard In The Clouds](https://www.bg-wiki.com/ffxi/Bugard_in_the_Clouds)	        |50|	[Monarch Beard](https://www.bg-wiki.com/ffxi/Monarch_beard)	          |  3	|[Monarch Linn](https://www.bg-wiki.com/ffxi/Monarch_Linn)	    |:x:  |
+|[Beloved Of The Atlantes](https://www.bg-wiki.com/ffxi/Beloved_of_the_Atlantes)	    |50|	[Monarch Beard](https://www.bg-wiki.com/ffxi/Monarch_beard)	          |  18	|[Monarch Linn](https://www.bg-wiki.com/ffxi/Monarch_Linn)	    |:x:  |
 </details>
 <details><summary><b><u>Ghelsba Outpost<u/><b/></summary>
 
