@@ -3,10 +3,22 @@
 Sylvie is a custom CatsEyeXI NPC located in [Ru'Lude Gardens](https://www.bg-wiki.com/ffxi/Ru%27Lude_Gardens) (H-5).  
 After [unlocking GEO](https://github.com/CatsAndBoats/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs) Sylvie will open her Geomancer Magic Shop where you can purchase spells.  
 
-Geocolure spells are obtained by hunting [Geomantic Reservoirs](https://www.bg-wiki.com/ffxi/Geomantic_Reservoir) in the field.
+* Geocolure spells are obtained by hunting [Geomantic Reservoirs](https://www.bg-wiki.com/ffxi/Geomantic_Reservoir) in the field.
 
 ## Geomancer Magic Shop  
-### Indicolure Magic Spells
+### Elemental Magic Spells
+| <b>Scroll<b/> | <b>Price<b/> | 
+|:---:  |:-----:|   
+|[Fira ](https://www.bg-wiki.com/ffxi/Fira)             | 34000|
+|[Thundara](https://www.bg-wiki.com/ffxi/Thundara)          | 54600|
+|[Blizzara](https://www.bg-wiki.com/ffxi/Blizzara)          | 46440|
+|[Aerora](https://www.bg-wiki.com/ffxi/Aera)            | 26600|
+|[Stonera](https://www.bg-wiki.com/ffxi/Stonera)           | 22490|
+|[Stonera_II](https://www.bg-wiki.com/ffxi/Stonera_II)        |156000|
+|[Watera](https://www.bg-wiki.com/ffxi/Watera)            | 21000|
+|[Watera_II](https://www.bg-wiki.com/ffxi/Watera_II)         |155000|  
+### Indicolure Magic Spells  
+
 | <b>Scroll<b/> | <b>Price<b/> | 
 |:---:  |:-----:|   
 |[Indi-Poison ](https://www.bg-wiki.com/ffxi/Indi-Poison)      |  1000|
@@ -33,15 +45,3 @@ Geocolure spells are obtained by hunting [Geomantic Reservoirs](https://www.bg-w
 |[Indi-Languor](https://www.bg-wiki.com/ffxi/Indi-Languor)      |441850|
 |[Indi-Paralysis](https://www.bg-wiki.com/ffxi/Indi-Paralysis)    |403040|
 |[Indi-Vex](https://www.bg-wiki.com/ffxi/Indi-Vex)          |440000|
-
-### Elemental Magic Spells
-| <b>Scroll<b/> | <b>Price<b/> | 
-|:---:  |:-----:|   
-|[Fira ](https://www.bg-wiki.com/ffxi/Fira)             | 34000|
-|[Thundara](https://www.bg-wiki.com/ffxi/Thundara)          | 54600|
-|[Blizzara](https://www.bg-wiki.com/ffxi/Blizzara)          | 46440|
-|[Aerora](https://www.bg-wiki.com/ffxi/Aera)            | 26600|
-|[Stonera](https://www.bg-wiki.com/ffxi/Stonera)           | 22490|
-|[Stonera_II](https://www.bg-wiki.com/ffxi/Stonera_II)        |156000|
-|[Watera](https://www.bg-wiki.com/ffxi/Watera)            | 21000|
-|[Watera_II](https://www.bg-wiki.com/ffxi/Watera_II)         |155000|  
