@@ -1,9 +1,13 @@
-
 ![image](https://user-images.githubusercontent.com/108164867/221748523-94dcf210-5208-4cdc-a148-7be635f101b6.png)  
 Sylvie is a custom CatsEyeXI NPC located in [Ru'Lude Gardens](https://www.bg-wiki.com/ffxi/Ru%27Lude_Gardens) (H-5).  
 After [unlocking GEO](https://github.com/CatsAndBoats/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs) Sylvie will open her Geomancer Magic Shop where you can purchase spells.  
 
-* Geocolure spells are obtained by hunting [Geomantic Reservoirs](https://www.bg-wiki.com/ffxi/Geomantic_Reservoir) in the field.
+* Geocolure spells are obtained by hunting [Geomantic Reservoirs](https://www.bg-wiki.com/ffxi/Geomantic_Reservoir) in the field.  
+* The following spells have been customized for level 75 gameplay and are obtained directly as a reward upon completion of the final [GEO artifact armor quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest).  
+    * [Geo-Frailty](https://www.bg-wiki.com/ffxi/Geo-Frailty)  
+    * [Geo-Haste](https://www.bg-wiki.com/ffxi/Geo-Haste)  
+    * [Indi-Frailty](https://www.bg-wiki.com/ffxi/Indi-Frailty)  
+    * [Indi-Haste](https://www.bg-wiki.com/ffxi/Indi-Haste)   
 
 ## Geomancer Magic Shop  
 ### Elemental Magic Spells
