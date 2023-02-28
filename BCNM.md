@@ -25,12 +25,12 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Chamber Of Oracles<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
+|  **Battlefield**      | **Level Cap** | **Orb**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|Legion XI Comitatensis	|60	        |Moon Orb	    |6	|:white_check_mark:    |
-|The Scarlet King	    |Uncapped	|Atropos Orb	|6	|	:x: |
-|Cactuar Suave	        |Uncapped	|Clotho Orb	    |6	|	:x: |
-|Eye Of The Storm	    |Uncapped	|Lachesis Orb	|6	|	:white_check_mark: |
+|[Legion XI Comitatensis](https://www.bg-wiki.com/ffxi/Legion_XI_Comitatensis)	|60	        |[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	    |6	|:white_check_mark:    |
+|[The Scarlet King](https://www.bg-wiki.com/ffxi/The_Scarlet_King)	    |Uncapped	|[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	|6	|	:x: |
+|[Cactuar Suave](https://www.bg-wiki.com/ffxi/Cactuar_Suave)	        |Uncapped	|[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	    |6	|	:x: |
+|[Eye Of The Storm](https://www.bg-wiki.com/ffxi/Eye_of_the_Storm)	    |Uncapped	|[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)	|6	|	:white_check_mark: |
 
 </details>
 <details><summary><b><u>ENM<u/><b/></summary>
@@ -71,10 +71,10 @@ Click below to view the data.
 |Hostile Herbivores	     |50|	Comet Orb	|6	|	:white_check_mark:|
 |Eye Of The Tiger	     |50|	Comet Orb	|3	|	:white_check_mark:|
 |Dismemberment Brigade	 |60|	Moon Orb	|6	|	:white_check_mark:|
-|Shots In The Dark	     |60|	Moon Orb	|3	|	:x:|
-|Contaminated Colosseum	 |Uncapped|	Atropos Orb	|6		|:white_check_mark:|
-|Today's Horoscope	     |Uncapped|	Lachesis Orb|	6	|	:x:|
-|Double Dragonian	     |Uncapped|	Clotho Orb|	6	|	:white_check_mark:|
+|Shots In The Dark	     |60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|3	|	:x:|
+|Contaminated Colosseum	 |Uncapped|	[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	|6		|:white_check_mark:|
+|Today's Horoscope	     |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)|	6	|	:x:|
+|Double Dragonian	     |Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)|	6	|	:white_check_mark:|
 |Horns Of War	         |Uncapped|	Themis Orb	|18	|	:x:|
 </details>
 <details><summary><b><u>Qu'Bia Arena<u/><b/></summary>
@@ -88,11 +88,11 @@ Click below to view the data.
 |An Awful Autopsy	    |50|	Comet Orb	|3|	:white_check_mark:|
 |Idol Thougths	        |50|	Comet Orb	|6|	:white_check_mark:|
 |Celery	                |60|	Moon Orb	|3|	:x: |
-|Brothers D'Aurphe	    |60|	Moon Orb	|6|	:white_check_mark:|
-|Demolition Squad	    |60|	Moon Orb	|6|	:white_check_mark:|
-|Infernal Swarm	        |Uncapped|	Atropos Orb	|6|	:x:|
-|Come Into My Parlor	|Uncapped|	Clotho Orb	|6|	:x:|
-|E-vase-ive Action	    |Uncapped|	Lachesis Orb|	6|		:x:|
+|Brothers D'Aurphe	    |60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|6|	:white_check_mark:|
+|Demolition Squad	    |60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|6|	:white_check_mark:|
+|Infernal Swarm	        |Uncapped|	[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	|6|	:x:|
+|Come Into My Parlor	|Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	|6|	:x:|
+|E-vase-ive Action	    |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb)|	6|		:x:|
 </details>
 <details><summary><b><u>Waughroon Shrine<u/><b/></summary>
 
@@ -105,10 +105,10 @@ Click below to view the data.
 |The Worm's Turn	        |40|	Star Orb	|6|		:white_check_mark:|
 |The Final Bout	            |50|	Comet Orb	|3|		:x: |
 |3,2,1...	                |50|	Comet Orb	|6|		:white_check_mark:|
-|Up In Arms	                |60|	Moon Orb	|3|		:white_check_mark:|
-|Grimshell Shocktroopers	|60|	Moon Orb	|6|		:white_check_mark:|
-|Prehistoric Pigeons	    |Uncapped|	Atropos Orb	 |6	|	:x:   |
-|Operation Desert Swarm	    |Uncapped|	Lachesis Orb |6	|	:x:    |
-|Copycat	                |Uncapped|	Clotho Orb	 |6	|	:x:   |
+|Up In Arms	                |60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|3|		:white_check_mark:|
+|Grimshell Shocktroopers	|60|	[Moon Orb](https://www.bg-wiki.com/ffxi/Moon_Orb)	|6|		:white_check_mark:|
+|Prehistoric Pigeons	    |Uncapped|	[Atropos Orb](https://www.bg-wiki.com/ffxi/Atropos_Orb)	 |6	|	:x:   |
+|Operation Desert Swarm	    |Uncapped|	[Lachesis Orb](https://www.bg-wiki.com/ffxi/Lachesis_Orb) |6	|	:x:    |
+|Copycat	                |Uncapped|	[Clotho Orb](https://www.bg-wiki.com/ffxi/Clotho_Orb)	 |6	|	:x:   |
 |The Hills Are Alive	    |Uncapped|	Themis Orb	 |18|		:x:|
 </details>
