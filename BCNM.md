@@ -35,7 +35,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>ENM<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **Entry Item**   | **Players / Trust Cap**| **Zone** | **Working?**|
+|  **Battlefield**      | **Level Cap** | **Entry Item**   | **Players / Trust Cap**| **Zone** | **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |[Bionic Bug](https://www.bg-wiki.com/ffxi/Bionic_Bug)	                    |75|	[Shaft Gate Operating Dial](https://www.bg-wiki.com/ffxi/Shaft_2716_operating_lever)|	18	|[Mine Shaft #2716](https://www.bg-wiki.com/ffxi/Mine_Shaft_2716)	|:x:  |
 |[Follow The White Rabbit](https://www.bg-wiki.com/ffxi/Follow_the_White_Rabbit)	    |75|	[Zephyr Fan](https://www.bg-wiki.com/ffxi/Zephyr_fan)	              |  18	|[Bearclaw Pinnacle](https://www.bg-wiki.com/ffxi/Bearclaw_Pinnacle)  |:x:  |
@@ -53,7 +53,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Ghelsba Outpost<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
+|  **Battlefield**      | **Level Cap** | **Orb**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Wings Of Fury	  |  20|	Cloudy Orb	|3	|	:white_check_mark:|
 |Petrifying Pair	|30|	[Sky Orb	](https://www.bg-wiki.com/ffxi/Sky_Orb)    |3	|	:white_check_mark:|
@@ -61,7 +61,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Horlais Peak<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
+|  **Battlefield**      | **Level Cap** | **Orb**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Shooting Fish	         |20|	Cloudy Orb	|3	|	:x: |
 |Carapace Combatants	 |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |3	|	:white_check_mark:|
@@ -79,7 +79,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Qu'Bia Arena<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
+|  **Battlefield**      | **Level Cap** | **Orb**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Die By The Sword	    |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |3|	:x: |
 |Let Sleeping Dogs Lie	|30|	Sky Orb	    |6|	:white_check_mark:|
@@ -96,7 +96,7 @@ Click below to view the data.
 </details>
 <details><summary><b><u>Waughroon Shrine<u/><b/></summary>
 
-|  **Battlefield**      | **LVL CAP** | **ORB**   | **Players / Trust Cap**| **Working?**|
+|  **Battlefield**      | **Level Cap** | **Orb**   | **Players / Trust Cap**| **Working?**|
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |Crustacean Conundrum	    |20|	Cloudy Orb	|3|		:x: |
 |Birds Of A Feather	        |30|	[Sky Orb](https://www.bg-wiki.com/ffxi/Sky_Orb)	    |3|		:white_check_mark:|
