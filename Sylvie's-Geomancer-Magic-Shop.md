@@ -37,11 +37,11 @@ Geocolure spells are obtained by hunting [Geomantic Reservoirs](https://www.bg-w
 ### Elemental Magic Spells
 | <b>Scroll<b/> | <b>Price<b/> | 
 |:---:  |:-----:|   
-|Fira              | 34000|
-|Thundara          | 54600|
-|Blizzara          | 46440|
-|Aerora            | 26600|
-|Stonera           | 22490|
-|Stonera_II        |156000|
-|Watera            | 21000|
-|Watera_II         |155000|  
+|[Fira ](https://www.bg-wiki.com/ffxi/Fira)             | 34000|
+|[Thundara](https://www.bg-wiki.com/ffxi/Thundara)          | 54600|
+|[Blizzara](https://www.bg-wiki.com/ffxi/Blizzara)          | 46440|
+|[Aerora](https://www.bg-wiki.com/ffxi/Aera)            | 26600|
+|[Stonera](https://www.bg-wiki.com/ffxi/Stonera)           | 22490|
+|[Stonera_II](https://www.bg-wiki.com/ffxi/Stonera_II)        |156000|
+|[Watera](https://www.bg-wiki.com/ffxi/Watera)            | 21000|
+|[Watera_II](https://www.bg-wiki.com/ffxi/Watera_II)         |155000|  
