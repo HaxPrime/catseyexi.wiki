@@ -18,3 +18,311 @@ Below is the table displaying the required items for each armor slot. Trade all 
 
 ### Augments  
 ---
+<details><summary><b><u>Bard<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|   
+|[Choral Roundlet +1](https://www.bg-wiki.com/ffxi/Choral_Roundlet_%2B1)|Refresh| + 1|Regen|+ 1 - 2|
+| | | | | |
+|[Choral Justaucorps +1](https://www.bg-wiki.com/ffxi/Choral_Justaucorps_%2B1)| | | | |
+| | | | | |
+|[Choral Cuffs +1](https://www.bg-wiki.com/ffxi/Choral_Cuffs_%2B1)| | | | |
+| | | | | |
+|[Choral Cannions +1](https://www.bg-wiki.com/ffxi/Choral_Cannions_%2B1)| | | | |
+| | | | | |
+|[Choral Slippers +1](https://www.bg-wiki.com/ffxi/Choral_Slippers_%2B1)| | | | |
+</details>
+<details><summary><b><u>Beastmaster<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Black Mage<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Blue Mage<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Corsair<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Dancer<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Dark Knight<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Dragoon<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Geomancer<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Monk<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Ninja<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Paladin<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Puppetmaster<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Ranger<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Red Mage<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Rune Fencer<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Samurai<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Scholar<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Summoner<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Thief<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>Warrior<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
+<details><summary><b><u>White Mage<b/><u/></summary>
+
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+</details>
