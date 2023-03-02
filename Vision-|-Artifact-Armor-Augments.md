@@ -8,7 +8,7 @@ Trade the requested rare items from [Al'Taieu](https://www.bg-wiki.com/ffxi/Al%2
 ---
 Below is the table displaying the required items for each armor slot. Trade all items together at once to Vision.  
 
-|  <b>Artifact Armor + 1 Slot<b/>     | <b>Armor Specific Item<b/> | <b>Armor Specific Item<b/> | <b>Required Item<b/> |  <b>Required Item<b/> |  <b>Required Item<b/> |  <b>Required Item<b/> |  <b>Required Item<b/> | 
+|<b>Artifact Armor + 1 Slot<b/>|<b>Armor Specific Item<b/>|<b>Armor Specific Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|  <b>Required Item<b/>|<b>Required Item<b/>| 
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | Head Armor |[High-Quality Aern Organ](https://www.bg-wiki.com/ffxi/H.Q._Aern_Organ) |[High-Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
 | Body Armor | | | |
@@ -18,6 +18,7 @@ Below is the table displaying the required items for each armor slot. Trade all 
 
 ### Augments  
 ---
+Click below to view the augments and their values.
 <details><summary><b><u>Bard<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
