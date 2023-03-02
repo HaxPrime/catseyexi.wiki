@@ -16,4 +16,5 @@ Below is the table displaying the required items for each armor slot. Trade all 
 | Leg Armor | | | |
 | Feet Armor | | | |  
 
-### Augments
+### Augments  
+---
