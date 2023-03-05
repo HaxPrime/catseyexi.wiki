@@ -37,15 +37,15 @@ Click below to view the augments and their values.
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
+|[Beast Helm +1](https://www.bg-wiki.com/ffxi/Beast_Helm_%2B1) |Pet: Haste |+ 1 - 5 |Haste |+ 1 - 5 |
 | | | | | |
+| [Beast Jackcoat +1](https://www.bg-wiki.com/ffxi/Beast_Jackcoat_%2B1)|Pet: Damage taken  |- 1 - 5% |Haste |+ 1 - 3 |
 | | | | | |
+|[Beast Gloves +1](https://www.bg-wiki.com/ffxi/Beast_Gloves_%2B1) |Dbl.Atk. |+ 1 - 3% | Haste|+ 1 - 5 |
 | | | | | |
+| [Beast Trousers +1](https://www.bg-wiki.com/ffxi/Beast_Trousers_%2B1)|Pet: Dbl.Atk.<br/>Crit.hit rate |+ 1 - 4% |Haste |+ 1 - 5 |
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Beast Gaiters +1](https://www.bg-wiki.com/ffxi/Beast_Gaiters_%2B1) | Pet: Regen|+ 1 - 3 |Haste |+ 1 - 5 |
 </details>
 <details><summary><b><u>Black Mage<b/><u/></summary>
 
