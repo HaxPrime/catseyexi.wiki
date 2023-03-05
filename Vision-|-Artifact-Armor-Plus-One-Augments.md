@@ -29,9 +29,9 @@ Click below to view the augments and their values.
 | | | | | |
 |[Choral Cuffs +1](https://www.bg-wiki.com/ffxi/Choral_Cuffs_%2B1)|CHR |+ 1 - 3 |Mag.Acc.  |+ 1 - 3 |
 | | | | | |
-|[Choral Cannions +1](https://www.bg-wiki.com/ffxi/Choral_Cannions_%2B1)| | | | |
+|[Choral Cannions +1](https://www.bg-wiki.com/ffxi/Choral_Cannions_%2B1)|Song Recast Delay |- 1 - 3 |Earth Affinity Magic Acc. | + 1- 5 |
 | | | | | |
-|[Choral Slippers +1](https://www.bg-wiki.com/ffxi/Choral_Slippers_%2B1)| | | | |
+|[Choral Slippers +1](https://www.bg-wiki.com/ffxi/Choral_Slippers_%2B1)|HP Recov. While Healing |+ 1 - 3 |MP Recov. While Healing |+ 1 - 4 |
 </details>
 <details><summary><b><u>Beastmaster<b/><u/></summary>
 
