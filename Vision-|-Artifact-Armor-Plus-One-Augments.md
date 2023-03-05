@@ -11,10 +11,10 @@ Below is the table displaying the required items for each armor slot. Trade all 
 |<b>Artifact Armor + 1 Slot<b/>|<b>Armor Specific Item<b/>|<b>Armor Specific Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|  <b>Required Item<b/>|<b>Required Item<b/>| 
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | Head Armor |[High-Quality Aern Organ](https://www.bg-wiki.com/ffxi/H.Q._Aern_Organ) |[High-Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
-| Body Armor | | | |
-| Hand Armor | | | |
-| Leg Armor | | | |
-| Feet Armor | | | |  
+| Body Armor |[High-Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.) |[High-Quality Phuabo Organ](https://www.bg-wiki.com/ffxi/H.Q._Phuabo_Org.) |[Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
+| Hand Armor |[High-Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.) |[High-Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
+| Leg Armor |[High-Quality Phuabo Organ](https://www.bg-wiki.com/ffxi/H.Q._Phuabo_Org.)  |[High-Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
+| Feet Armor |[High-Quality Aern Organ](https://www.bg-wiki.com/ffxi/H.Q._Aern_Organ) |[High-Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|  
 
 ### Augments  
 ---
