@@ -58,7 +58,7 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Magus Keffiyeh +1](https://www.bg-wiki.com/ffxi/Magus_Keffiyeh_%2B1) |Crit.hit rate |+ 1 - 3% |Haste |+ 1 - 5 |
+|[Magus Keffiyeh +1](https://www.bg-wiki.com/ffxi/Magus_Keffiyeh_%2B1) |Crit.hit rate |+ 1 - 3% |Haste |+ 1 - 5% |
 |[Magus Jubbah +1](https://www.bg-wiki.com/ffxi/Magus_Jubbah_%2B1) |Accuracy |+ 1 - 10 |Dual Wield |+ 1 - 3 |
 |[Magus Bazubands +1](https://www.bg-wiki.com/ffxi/Magus_Bazubands_%2B1) | Dbl.Atk.|+ 1 - 3% | Haste|+ 1 - 3% |
 |[Magus Shalwar +1](https://www.bg-wiki.com/ffxi/Magus_Shalwar_%2B1) |Refresh |+ 1 |Regen |+ 1 -2 |
