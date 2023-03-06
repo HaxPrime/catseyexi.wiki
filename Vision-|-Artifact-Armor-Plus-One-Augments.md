@@ -10,6 +10,7 @@ Below is the table displaying the required items for each armor slot. Trade all 
 
 |<b>Artifact Armor + 1 Slot<b/>|<b>Armor Specific Item<b/>|<b>Armor Specific Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|  <b>Required Item<b/>|<b>Required Item<b/>| 
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| | | | | | | | |
 | Head Armor |[High-Quality Aern Organ](https://www.bg-wiki.com/ffxi/H.Q._Aern_Organ) |[High-Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
 | Body Armor |[High-Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.) |[High-Quality Phuabo Organ](https://www.bg-wiki.com/ffxi/H.Q._Phuabo_Org.) |[Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
 | Hand Armor |[High-Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.) |[High-Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
@@ -23,42 +24,33 @@ Click below to view the augments and their values.
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|   
+| | | | | |
 |[Choral Roundlet +1](https://www.bg-wiki.com/ffxi/Choral_Roundlet_%2B1)|Refresh| + 1|Regen|+ 1 - 2|
-| | | | | |
 |[Choral Justaucorps +1](https://www.bg-wiki.com/ffxi/Choral_Justaucorps_%2B1)|Singing Skill |+ 1 - 5 |Wind Instrument Skill |+ 1 - 6 |
-| | | | | |
 |[Choral Cuffs +1](https://www.bg-wiki.com/ffxi/Choral_Cuffs_%2B1)|CHR |+ 1 - 3 |Mag.Acc.  |+ 1 - 3 |
-| | | | | |
 |[Choral Cannions +1](https://www.bg-wiki.com/ffxi/Choral_Cannions_%2B1)|Song Recast Delay |- 1 - 3 |Earth Affinity Magic Acc. | + 1- 5 |
-| | | | | |
 |[Choral Slippers +1](https://www.bg-wiki.com/ffxi/Choral_Slippers_%2B1)|HP Recov. While Healing |+ 1 - 3 |MP Recov. While Healing |+ 1 - 4 |
 </details>
 <details><summary><b><u>Beastmaster<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
 |[Beast Helm +1](https://www.bg-wiki.com/ffxi/Beast_Helm_%2B1) |Pet: Haste |+ 1 - 5% |Haste |+ 1 - 5% |
-| | | | | |
 | [Beast Jackcoat +1](https://www.bg-wiki.com/ffxi/Beast_Jackcoat_%2B1)|Pet: Damage taken  |- 1 - 5% |Haste |+ 1 - 3% |
-| | | | | |
 |[Beast Gloves +1](https://www.bg-wiki.com/ffxi/Beast_Gloves_%2B1) |Dbl.Atk. |+ 1 - 3% | Haste|+ 1 - 5% |
-| | | | | |
 | [Beast Trousers +1](https://www.bg-wiki.com/ffxi/Beast_Trousers_%2B1)|Pet: Dbl.Atk.<br/>Crit.hit rate |+ 1 - 4% |Haste |+ 1 - 5% |
-| | | | | |
 |[Beast Gaiters +1](https://www.bg-wiki.com/ffxi/Beast_Gaiters_%2B1) | Pet: Regen|+ 1 - 3 |Haste |+ 1 - 5% |
 </details>
 <details><summary><b><u>Black Mage<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
+| | | | | |
 |[Wizard's Petasos +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Petasos_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 - 3 |
-| | | | | |
 |[Wizard's Coat +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Coat_%2B1) |MP |+ 3 - 18 |Mag.Acc. |+ 1 - 5 |
-| | | | | |
 |[Wizard's Gloves +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Gloves_%2B1) |Mag.Atk.Bns. |+ 1 - 5 |Conserve MP |+ 1 - 5 |
-| | | | | |
-| [Wizard's Tonban +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Tonban_%2B1)|Mag.Acc. |+ 1 - 5 |"Drain" and "Aspir" Potency  | + 1 - 5% |
-| | | | | |
+| [Wizard's Tonban +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Tonban_%2B1)|Mag.Acc. |+ 1 - 5 |"Drain" and "Aspir" Potency  | + 1 - 5 |
 |[Wizard's Sabots +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Sabots_%2B1) |MP |+ 3 - 39 | MP recov. while healing|+ 1 - 3 |
 </details>
 <details><summary><b><u>Blue Mage<b/><u/></summary>
