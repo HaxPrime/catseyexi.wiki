@@ -69,28 +69,22 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Corsair's Tricorne +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Tricorne_%2B1)|Rng.Atk. |+ 1 - 6 | Regen|+ 1 - 2 |
+|[Corsair's Frac +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Frac_%2B1) |Marksmanship skill|+ 1 - 3 | AGI| + 1 - 11|
+|[Corsair's Gants +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Gants_%2B1) |Dbl.Atk. |+ 1 - 3% |Haste |+ 1 - 3% |
+|[Corsair's Culottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Culottes_%2B1) |Accuracy |+ 1 - 11 | Dual Wield|+ 1 - 3 |
+|[Corsair's Bottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Bottes_%2B1) | Rapid Shot|+ 1 - 5 |Snapshot |+ 1 - 3  |
 </details>
 <details><summary><b><u>Dancer<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Dancer's Tiara +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tiara_%2B1) |Crit.hit rate |+ 1 - 3% |Haste |+ 1 - 5% |
+|[Dancer's Casaque +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Casaque_%2B1) | Waltz ability delay |- 1 - 5 |Waltz potency |+ 1 - 5% |
+|[Dancer's Bangles +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Bangles_%2B1) |Dual Wield |+ 1 - 3 |Haste |+ 1 - 3 |
+|[Dancer's Tights +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tights_%2B1) |STR | + 1 - 11 |DEX |+ 1 - 11 |
+|[Dancer's Toe Shoes +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Toe_Shoes_%2B1) |Dbl.Atk. |+ 1 - 3% |Haste |+ 1 - 3% |
 </details>
 <details><summary><b><u>Dark Knight<b/><u/></summary>
 
