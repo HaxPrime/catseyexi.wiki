@@ -51,15 +51,15 @@ Click below to view the augments and their values.
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
+|[Wizard's Petasos +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Petasos_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 - 3 |
 | | | | | |
+|[Wizard's Coat +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Coat_%2B1) |MP |+ 3 - 18 |Mag.Acc. |+ 1 - 5 |
 | | | | | |
+|[Wizard's Gloves +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Gloves_%2B1) |Mag.Atk.Bns. |+ 1 - 5 |Conserve MP |+ 1 - 5 |
 | | | | | |
+| [Wizard's Tonban +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Tonban_%2B1)|Mag.Acc. |+ 1 - 5 |"Drain" and "Aspir" Potency  | + 1 - 5 |
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Wizard's Sabots +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Sabots_%2B1) |MP |+ 3 - 39 | MP recov. while healing|+ 1 - 3 |
 </details>
 <details><summary><b><u>Blue Mage<b/><u/></summary>
 
