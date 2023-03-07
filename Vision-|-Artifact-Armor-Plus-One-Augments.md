@@ -79,7 +79,7 @@ Click below to view the augments and their values.
 <details><summary><b><u>Dancer<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
-|:---:|:---:|1:---:|:---:|:---:|  
+|:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Dancer's Tiara +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tiara_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 1 ~ 5% |
 |[Dancer's Casaque +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Casaque_%2B1) | Waltz ability delay |- 1 ~ 5 |Waltz potency |+ 1 ~ 5% |
@@ -111,7 +111,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Geomancer<b/><u/></summary>
 
-|<b>Artifact Ar1mor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Geomancy Galero](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-galero) |Refresh |+ 1|Conserve MP |+ 1 ~ 5 |
