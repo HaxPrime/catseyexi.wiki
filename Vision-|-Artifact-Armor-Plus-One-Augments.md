@@ -81,10 +81,10 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Dancer's Tiara +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tiara_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 1 ~ 5% |
-|[Dancer's Casaque +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Casaque_%2B1) | Waltz ability delay |- 1 ~ 5 |Waltz potency |+ 1 ~ 5% |
+|[Dancer's Tiara +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tiara_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
+|[Dancer's Casaque +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Casaque_%2B1) | Waltz ability delay |- 3 ~ 5 |Waltz potency |+ 3 ~ 5% |
 |[Dancer's Bangles +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Bangles_%2B1) |Dual Wield |+ 1 ~ 3 |Haste |+ 1 ~ 3% |
-|[Dancer's Tights +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tights_%2B1) |STR | + 1 ~ 11 |DEX |+ 1 ~ 11 |
+|[Dancer's Tights +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tights_%2B1) |STR | + 9 ~ 11 |DEX |+ 9 ~ 11 |
 |[Dancer's Toe Shoes +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Toe_Shoes_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Haste |+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Dark Knight<b/><u/></summary>
@@ -92,10 +92,10 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Chaos Burgeonet +1](https://www.bg-wiki.com/ffxi/Chaos_Burgeonet_%2B1) |Crit.hit rate |+ 1 ~ 3% | Haste|+ 1 ~ 5% |
-|[Chaos Cuirass +1](https://www.bg-wiki.com/ffxi/Chaos_Cuirass_%2B1) |Refresh |+ 1  |Regen |+ 1 ~ 2 |
-|[Chaos Gauntlets +1](https://www.bg-wiki.com/ffxi/Chaos_Gauntlets_%2B1) |Store TP |+ 1 ~ 5 |Haste |+ 1 ~ 5% |
-| [Chaos Flanc1hard +1](https://www.bg-wiki.com/ffxi/Chaos_Flanchard_%2B1)|INT |+ 1 ~ 11 |"Drain" and "Aspir"<br/> Potency |+ 1 ~ 5 |
+|[Chaos Burgeonet +1](https://www.bg-wiki.com/ffxi/Chaos_Burgeonet_%2B1) |Crit.hit rate |+ 1 ~ 3% | Haste|+ 3 ~ 5% |
+|[Chaos Cuirass +1](https://www.bg-wiki.com/ffxi/Chaos_Cuirass_%2B1) |Refresh |+ 1  |Regen |+ 1 ~ 3 |
+|[Chaos Gauntlets +1](https://www.bg-wiki.com/ffxi/Chaos_Gauntlets_%2B1) |Store TP |+ 3 ~ 5 |Haste |+ 3 ~ 5% |
+| [Chaos Flanc1hard +1](https://www.bg-wiki.com/ffxi/Chaos_Flanchard_%2B1)|INT |+ 3 ~ 5 |"Drain" and "Aspir"<br/> Potency |+ 3 ~ 5 |
 |[Chaos Sollerets +1](https://www.bg-wiki.com/ffxi/Chaos_Sollerets_%2B1) |Dbl.Atk. |+ 1 ~ 3% | Haste|+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Dragoon<b/><u/></summary>
