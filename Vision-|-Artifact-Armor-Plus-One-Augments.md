@@ -149,7 +149,7 @@ Click below to view the augments and their values.
 | | | | | |
 | [Gallant Coronet +1](https://www.bg-wiki.com/ffxi/Gallant_Coronet_%2B1)|Damage Taken  |- 1 ~ 3% |Potency of Cure received |+ 1 ~ 5% |
 |[Gallant Surcoat +1](https://www.bg-wiki.com/ffxi/Gallant_Surcoat_%2B1) |Refresh |+ 1 | Chance of successful block|+ 1 ~ 3 |
-| [Gallant Gauntlets +1](https://www.bg-wiki.com/ffxi/Gallant_Gauntlets_%2B1)|Magic dmg. taken |- 1 ~ 5% |Enemy crit. hit rate |- 1 ~ 3% |
+| [Gallant Gauntlets +1](https://www.bg-wiki.com/ffxi/Gallant_Gauntlets_%2B1)|Magic dmg. taken |- 1 ~ 5% |Enemy crit. hit rate |- 1 ~ 3 |
 |[Gallant Breeches +1](https://www.bg-wiki.com/ffxi/Gallant_Breeches_%2B1)|Shield Mastery |+ 1 ~ 2 | Shield skill|+ 1 ~ 5 |
 |[Gallant Leggings +1](https://www.bg-wiki.com/ffxi/Gallant_Leggings_%2B1) |Breath dmg. taken  |- 1 ~ 5% |Mag.Def.Bns. |+ 1 ~ 3 |
 </details>
