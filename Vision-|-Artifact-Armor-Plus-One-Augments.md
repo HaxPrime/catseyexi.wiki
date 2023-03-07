@@ -189,7 +189,7 @@ Click below to view the augments and their values.
 <details><summary><b><u>Rune Fencer<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
-|:---:|:---:|1:---:|:---:|:---:|  
+|:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 | | | | | |
 | | | | | |
