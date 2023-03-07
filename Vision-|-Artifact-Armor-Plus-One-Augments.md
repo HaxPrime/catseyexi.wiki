@@ -26,88 +26,88 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|   
 | | | | | |
-|[Choral Roundlet +1](https://www.bg-wiki.com/ffxi/Choral_Roundlet_%2B1)|Refresh| + 1|Regen|+ 1 - 2|
-|[Choral Justaucorps +1](https://www.bg-wiki.com/ffxi/Choral_Justaucorps_%2B1)|Singing Skill |+ 1 - 5 |Wind Instrument Skill |+ 1 - 6 |
-|[Choral Cuffs +1](https://www.bg-wiki.com/ffxi/Choral_Cuffs_%2B1)|CHR |+ 1 - 3 |Mag.Acc.  |+ 1 - 3 |
-|[Choral Cannions +1](https://www.bg-wiki.com/ffxi/Choral_Cannions_%2B1)|Song Recast Delay |- 1 - 3 |Earth Affinity Magic Acc. | + 1- 5 |
-|[Choral Slippers +1](https://www.bg-wiki.com/ffxi/Choral_Slippers_%2B1)|HP Recov. While Healing |+ 1 - 3 |MP Recov. While Healing |+ 1 - 4 |
+|[Choral Roundlet +1](https://www.bg-wiki.com/ffxi/Choral_Roundlet_%2B1)|Refresh| + 1|Regen|+ 1 ~ 2|
+|[Choral Justaucorps +1](https://www.bg-wiki.com/ffxi/Choral_Justaucorps_%2B1)|Singing Skill |+ 1 ~ 5 |Wind Instrument Skill |+ 1 ~ 6 |
+|[Choral Cuffs +1](https://www.bg-wiki.com/ffxi/Choral_Cuffs_%2B1)|CHR |+ 1 ~ 3 |Mag.Acc.  |+ 1 ~ 3 |
+|[Choral Cannions +1](https://www.bg-wiki.com/ffxi/Choral_Cannions_%2B1)|Song Recast Delay |- 1 ~ 3 |Earth Affinity Magic Acc. | + 1 ~ 5 |
+|[Choral Slippers +1](https://www.bg-wiki.com/ffxi/Choral_Slippers_%2B1)|HP Recov. While Healing |+ 1 ~ 3 |MP Recov. While Healing |+ 1 ~ 4 |
 </details>
 <details><summary><b><u>Beastmaster<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Beast Helm +1](https://www.bg-wiki.com/ffxi/Beast_Helm_%2B1) |Pet: Haste |+ 1 - 5% |Haste |+ 1 - 5% |
-| [Beast Jackcoat +1](https://www.bg-wiki.com/ffxi/Beast_Jackcoat_%2B1)|Pet: Damage taken  |- 1 - 5% |Haste |+ 1 - 3% |
-|[Beast Gloves +1](https://www.bg-wiki.com/ffxi/Beast_Gloves_%2B1) |Dbl.Atk. |+ 1 - 3% | Haste|+ 1 - 5% |
-| [Beast Trousers +1](https://www.bg-wiki.com/ffxi/Beast_Trousers_%2B1)|Pet: Dbl.Atk.<br/>Crit.hit rate |+ 1 - 4% |Haste |+ 1 - 5% |
-|[Beast Gaiters +1](https://www.bg-wiki.com/ffxi/Beast_Gaiters_%2B1) | Pet: Regen|+ 1 - 3 |Haste |+ 1 - 5% |
+|[Beast Helm +1](https://www.bg-wiki.com/ffxi/Beast_Helm_%2B1) |Pet: Haste |+ 1 ~ 5% |Haste |+ 1 ~ 5% |
+| [Beast Jackcoat +1](https://www.bg-wiki.com/ffxi/Beast_Jackcoat_%2B1)|Pet: Damage taken  |- 1 ~ 5% |Haste |+ 1 ~ 3% |
+|[Beast Gloves +1](https://www.bg-wiki.com/ffxi/Beast_Gloves_%2B1) |Dbl.Atk. |+ 1 ~ 3% | Haste|+ 1 ~ 5% |
+| [Beast Trousers +1](https://www.bg-wiki.com/ffxi/Beast_Trousers_%2B1)|Pet: Dbl.Atk.<br/>Crit.hit rate |+ 1 ~ 4% |Haste |+ 1 ~ 5% |
+|[Beast Gaiters +1](https://www.bg-wiki.com/ffxi/Beast_Gaiters_%2B1) | Pet: Regen|+ 1 ~ 3 |Haste |+ 1 ~ 5% |
 </details>
 <details><summary><b><u>Black Mage<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Wizard's Petasos +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Petasos_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 - 3 |
-|[Wizard's Coat +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Coat_%2B1) |MP |+ 3 - 18 |Mag.Acc. |+ 1 - 5 |
-|[Wizard's Gloves +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Gloves_%2B1) |Mag.Atk.Bns. |+ 1 - 5 |Conserve MP |+ 1 - 5 |
-| [Wizard's Tonban +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Tonban_%2B1)|Mag.Acc. |+ 1 - 5 |"Drain" and "Aspir" Potency  | + 1 - 5 |
-|[Wizard's Sabots +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Sabots_%2B1) |MP |+ 3 - 39 | MP recov. while healing|+ 1 - 3 |
+|[Wizard's Petasos +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Petasos_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 ~ 3 |
+|[Wizard's Coat +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Coat_%2B1) |MP |+ 3 ~ 18 |Mag.Acc. |+ 1 ~ 5 |
+|[Wizard's Gloves +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Gloves_%2B1) |Mag.Atk.Bns. |+ 1 ~ 5 |Conserve MP |+ 1 ~ 5 |
+| [Wizard's Tonban +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Tonban_%2B1)|Mag.Acc. |+ 1 ~ 5 |"Drain" and "Aspir" Potency  | + 1 ~ 5 |
+|[Wizard's Sabots +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Sabots_%2B1) |MP |+ 3 ~ 39 | MP recov. while healing|+ 1 ~ 3 |
 </details>
 <details><summary><b><u>Blue Mage<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Magus Keffiyeh +1](https://www.bg-wiki.com/ffxi/Magus_Keffiyeh_%2B1) |Crit.hit rate |+ 1 - 3% |Haste |+ 1 - 5% |
-|[Magus Jubbah +1](https://www.bg-wiki.com/ffxi/Magus_Jubbah_%2B1) |Accuracy |+ 1 - 10 |Dual Wield |+ 1 - 3 |
-|[Magus Bazubands +1](https://www.bg-wiki.com/ffxi/Magus_Bazubands_%2B1) | Dbl.Atk.|+ 1 - 3% | Haste|+ 1 - 3% |
-|[Magus Shalwar +1](https://www.bg-wiki.com/ffxi/Magus_Shalwar_%2B1) |Refresh |+ 1 |Regen |+ 1 -2 |
-|[Magus Charuqs +1](https://www.bg-wiki.com/ffxi/Magus_Charuqs_%2B1) |Mag.Atk.Bns. |+1 - 10 |Blue Magic skill |+1 - 5 |
+|[Magus Keffiyeh +1](https://www.bg-wiki.com/ffxi/Magus_Keffiyeh_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 1 ~ 5% |
+|[Magus Jubbah +1](https://www.bg-wiki.com/ffxi/Magus_Jubbah_%2B1) |Accuracy |+ 1 ~ 10 |Dual Wield |+ 1 ~ 3 |
+|[Magus Bazubands +1](https://www.bg-wiki.com/ffxi/Magus_Bazubands_%2B1) | Dbl.Atk.|+ 1 ~ 3% | Haste|+ 1 ~ 3% |
+|[Magus Shalwar +1](https://www.bg-wiki.com/ffxi/Magus_Shalwar_%2B1) |Refresh |+ 1 |Regen |+ 1 ~ 2 |
+|[Magus Charuqs +1](https://www.bg-wiki.com/ffxi/Magus_Charuqs_%2B1) |Mag.Atk.Bns. |+1 ~ 10 |Blue Magic skill |+ 1 ~ 5 |
 </details>
 <details><summary><b><u>Corsair<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Corsair's Tricorne +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Tricorne_%2B1)|Rng.Atk. |+ 1 - 6 | Regen|+ 1 - 2 |
-|[Corsair's Frac +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Frac_%2B1) |Marksmanship skill|+ 1 - 3 | AGI| + 1 - 11|
-|[Corsair's Gants +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Gants_%2B1) |Dbl.Atk. |+ 1 - 3% |Haste |+ 1 - 3% |
-|[Corsair's Culottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Culottes_%2B1) |Accuracy |+ 1 - 11 | Dual Wield|+ 1 - 3 |
-|[Corsair's Bottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Bottes_%2B1) | Rapid Shot|+ 1 - 5 |Snapshot |+ 1 - 3  |
+|[Corsair's Tricorne +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Tricorne_%2B1)|Rng.Atk. |+ 1 ~ 6 | Regen|+ 1 ~ 2 |
+|[Corsair's Frac +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Frac_%2B1) |Marksmanship skill|+ 1 ~ 3 | AGI| + 1 ~ 11|
+|[Corsair's Gants +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Gants_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Haste |+ 1 ~ 3% |
+|[Corsair's Culottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Culottes_%2B1) |Accuracy |+ 1 ~ 11 | Dual Wield|+ 1 ~ 3 |
+|[Corsair's Bottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Bottes_%2B1) | Rapid Shot|+ 1 ~ 5 |Snapshot |+ 1 ~ 3  |
 </details>
 <details><summary><b><u>Dancer<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Dancer's Tiara +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tiara_%2B1) |Crit.hit rate |+ 1 - 3% |Haste |+ 1 - 5% |
-|[Dancer's Casaque +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Casaque_%2B1) | Waltz ability delay |- 1 - 5 |Waltz potency |+ 1 - 5% |
-|[Dancer's Bangles +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Bangles_%2B1) |Dual Wield |+ 1 - 3 |Haste |+ 1 - 3% |
-|[Dancer's Tights +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tights_%2B1) |STR | + 1 - 11 |DEX |+ 1 - 11 |
-|[Dancer's Toe Shoes +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Toe_Shoes_%2B1) |Dbl.Atk. |+ 1 - 3% |Haste |+ 1 - 3% |
+|[Dancer's Tiara +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tiara_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 1 ~ 5% |
+|[Dancer's Casaque +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Casaque_%2B1) | Waltz ability delay |- 1 ~ 5 |Waltz potency |+ 1 ~ 5% |
+|[Dancer's Bangles +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Bangles_%2B1) |Dual Wield |+ 1 ~ 3 |Haste |+ 1 ~ 3% |
+|[Dancer's Tights +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tights_%2B1) |STR | + 1 ~ 11 |DEX |+ 1 ~ 11 |
+|[Dancer's Toe Shoes +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Toe_Shoes_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Haste |+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Dark Knight<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Chaos Burgeonet +1](https://www.bg-wiki.com/ffxi/Chaos_Burgeonet_%2B1) |Crit.hit rate |+ 1 - 3% | Haste|+ 1 - 5% |
-|[Chaos Cuirass +1](https://www.bg-wiki.com/ffxi/Chaos_Cuirass_%2B1) |Refresh |+ 1  |Regen |+ 1 - 2 |
-|[Chaos Gauntlets +1](https://www.bg-wiki.com/ffxi/Chaos_Gauntlets_%2B1) |Store TP |+ 1 - 5 |Haste |+ 1 - 5% |
-| [Chaos Flanchard +1](https://www.bg-wiki.com/ffxi/Chaos_Flanchard_%2B1)|INT |+ 1 - 11 |"Drain" and "Aspir" Potency |+ 1 - 5 |
-|[Chaos Sollerets +1](https://www.bg-wiki.com/ffxi/Chaos_Sollerets_%2B1) |Dbl.Atk. |+ 1 - 3% | Haste|+ 1 - 3% |
+|[Chaos Burgeonet +1](https://www.bg-wiki.com/ffxi/Chaos_Burgeonet_%2B1) |Crit.hit rate |+ 1 ~ 3% | Haste|+ 1 ~ 5% |
+|[Chaos Cuirass +1](https://www.bg-wiki.com/ffxi/Chaos_Cuirass_%2B1) |Refresh |+ 1  |Regen |+ 1 ~ 2 |
+|[Chaos Gauntlets +1](https://www.bg-wiki.com/ffxi/Chaos_Gauntlets_%2B1) |Store TP |+ 1 ~ 5 |Haste |+ 1 ~ 5% |
+| [Chaos Flanchard +1](https://www.bg-wiki.com/ffxi/Chaos_Flanchard_%2B1)|INT |+ 1 ~ 11 |"Drain" and "Aspir" Potency |+ 1 ~ 5 |
+|[Chaos Sollerets +1](https://www.bg-wiki.com/ffxi/Chaos_Sollerets_%2B1) |Dbl.Atk. |+ 1 ~ 3% | Haste|+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Dragoon<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Drachen Armet +1](https://www.bg-wiki.com/ffxi/Drachen_Armet_%2B1) | Crit.hit rate|+ 1 - 3% | Haste|+ 1 - 5% |
-|[Drachen Mail +1](https://www.bg-wiki.com/ffxi/Drachen_Mail_%2B1) | Accuracy|+ 1 - 10 |Store TP |+ 1 - 8 |
-|[Drachen Finger Gauntlets +1](https://www.bg-wiki.com/ffxi/Drachen_Finger_Gauntlets_%2B1) |Dbl.Atk. |+ 1 - 3% |Haste |+ 1 - 3% |
-|[Drachen Brais +1](https://www.bg-wiki.com/ffxi/Drachen_Brais_%2B1) |Pet: Acc. / Rng.Acc |+ 1 - 15 |Haste |+ 1 - 3% |
-|[Drachen Greaves +1](https://www.bg-wiki.com/ffxi/Drachen_Greaves_%2B1) |Pet: Regen |+ 1 - 3 |Haste |+ 1 - 3% |
+|[Drachen Armet +1](https://www.bg-wiki.com/ffxi/Drachen_Armet_%2B1) | Crit.hit rate|+ 1 ~ 3% | Haste|+ 1 ~ 5% |
+|[Drachen Mail +1](https://www.bg-wiki.com/ffxi/Drachen_Mail_%2B1) | Accuracy|+ 1 ~ 10 |Store TP |+ 1 ~ 8 |
+|[Drachen Finger Gauntlets +1](https://www.bg-wiki.com/ffxi/Drachen_Finger_Gauntlets_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Haste |+ 1 ~ 3% |
+|[Drachen Brais +1](https://www.bg-wiki.com/ffxi/Drachen_Brais_%2B1) |Pet: Acc. / Rng.Acc |+ 1 ~ 15 |Haste |+ 1 ~ 3% |
+|[Drachen Greaves +1](https://www.bg-wiki.com/ffxi/Drachen_Greaves_%2B1) |Pet: Regen |+ 1 ~ 3 |Haste |+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Geomancer<b/><u/></summary>
 
