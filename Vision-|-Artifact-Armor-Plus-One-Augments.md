@@ -191,11 +191,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Runeist Bandeau](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bandeau) | | | | |
-|[Runeist Coat](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-coat) | | | | |
-|[Runeist Mitons](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-mitons) | | | | |
-|[Runeist Trousers](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-trousers) | | | | |
-|[Runeist Bottes](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bottes) | | | | |
+|[Runeist Bandeau](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bandeau) |Enmity  |+ 1 ~ 5 |Regen |+ 1 ~ 2 |
+|[Runeist Coat](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-coat) |Magic Damage Taken |- 1 ~ 3 | Parrying Rate|+ 1 ~ 5 |
+|[Runeist Mitons](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-mitons) |Great Sword Skill |+ 1 ~ 5 |Enmity |+ 1 ~ 3 |
+|[Runeist Trousers](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-trousers) |VIT |+ 1 ~ 11 |MND |+ 1 ~ 11 |
+|[Runeist Bottes](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bottes) |Breath Damage Taken |- 1 ~ 3 |Enmity |+ 1 ~ 3 |
 </details>
 <details><summary><b><u>Samurai<b/><u/></summary>
 
