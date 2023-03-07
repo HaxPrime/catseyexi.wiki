@@ -169,14 +169,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Hunter's Beret +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Beret_%2B1) |Rapid Shot |+ 1 ~ 3 |Rng.Acc. |+ 1 ~ 5 |
+|[Hunter's Jerkin +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Jerkin_%2B1) |Accuracy |+ 1 ~ 10 |Store TP |+ 1 ~ 8 |
+| [Hunter's Bracers +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Bracers_%2B1)|Rng.Acc. |+ 1 ~ 6 |Barrage |+ 1 ~ 2 |
+|[Hunter's Braccae +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Braccae_%2B1) |DEX |+ 1 ~ 11 |AGI |+ 1 ~ 11 |
+|[Hunter's Socks +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Socks_%2B1) |Dbl.Atk. |+ 1 ~ 3% | Haste|+ 1 ~ 5% |
 </details>
 <details><summary><b><u>Red Mage<b/><u/></summary>
 
