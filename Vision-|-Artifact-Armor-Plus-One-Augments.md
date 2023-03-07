@@ -1,5 +1,5 @@
 ---
-![image](https://user-images.githubusercontent.com/108164867/222325581-49277365-e15e-40ce-b8cf-c6eb57939e07.png)  1
+![image](https://user-images.githubusercontent.com/108164867/222325581-49277365-e15e-40ce-b8cf-c6eb57939e07.png)  
 Vision is a custom CatsEyeXI NPC located in [Port Jeuno](https://www.bg-wiki.com/ffxi/Port_Jeuno)
  (I-8).   
 This NPC will give powerful augments to your [Artifact + 1 Armor](https://www.bg-wiki.com/ffxi/Category:Artifact_Armor_%2B1).  
@@ -12,7 +12,7 @@ Below is the table displaying the required items for each armor slot. Trade all 
 |<b>Artifact Armor + 1 Slot<b/>|<b>Armor Specific Item<b/>|<b>Armor Specific Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|  <b>Required Item<b/>|<b>Required Item<b/>| 
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | | | | | | | | |
-| Head Armor |[High-Quality Aern Organ](https://www.bg-wiki.com/ffxi/H.Q._Aern_Organ) |[High-Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/1Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
+| Head Armor |[High-Quality Aern Organ](https://www.bg-wiki.com/ffxi/H.Q._Aern_Organ) |[High-Quality Xzomit Organ](https://www.bg-w1iki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/1Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
 | Body Armor |[High-Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.) |[High-Quality Phuabo Organ](https://www.bg-wiki.com/ffxi/H.Q._Phuabo_Org.) |[Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
 | Hand Armor |[High-Quality Hpemde Organ](https://www.bg-wiki.com/ffxi/H.Q._Hpemde_Org.) |[High-Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
 | Leg Armor |[High-Quality Phuabo Organ](https://www.bg-wiki.com/ffxi/H.Q._Phuabo_Org.)  |[High-Quality Xzomit Organ](https://www.bg-wiki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
@@ -31,7 +31,7 @@ Click below to view the augments and their values.
 |[Choral Cuffs +1](https://www.bg-wiki.com/ffxi/Choral_Cuffs_%2B1)|CHR |+ 1 ~ 3 |Mag.Acc.  |+ 1 ~ 3 |
 |[Choral Cannions +1](https://www.bg-wiki.com/ffxi/Choral_Cannions_%2B1)|Song Recast Delay |- 1 ~ 3 |Earth Affinity Magic Acc. | + 1 ~ 5 |
 |[Choral Slippers +1](https://www.bg-wiki.com/ffxi/Choral_Slippers_%2B1)|HP Recov. While Healing |+ 1 ~ 3 |MP Recov. While Healing |+ 1 ~ 4 |
-</details>1
+</details>
 <details><summary><b><u>Beastmaster<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
@@ -141,7 +141,7 @@ Click below to view the augments and their values.
 |[Ninja Tekko +1](https://www.bg-wiki.com/ffxi/Ninja_Tekko_%2B1) | Dbl.Atk.|+ 1 ~ 3% |Haste |+ 1 ~ 3% |
 | [Ninja Hakama +1](https://www.bg-wiki.com/ffxi/Ninja_Hakama_%2B1)|Evasion |+ 1 ~ 5 |Ninja tool expertise |+ 1 ~ 3 |
 |[Ninja Kyahan +1](https://www.bg-wiki.com/ffxi/Ninja_Kyahan_%2B1) |Mag.Atk.Bns. |+ 1 ~ 10 |Ninjutsu Skill |+ 1 ~ 5 |
-</details>1
+</details>
 <details><summary><b><u>Paladin<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
@@ -221,7 +221,7 @@ Click below to view the augments and their values.
 |[Scholar's Bracers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Bracers_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 ~ 3 |
 |[Scholar's Pants +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Pants_%2B1) |Conserve MP |+ 1 ~ 5 |Cure potency |+ 1 ~ 6% |
 |[Scholar's Loafers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Loafers_%2B1) | Mag.Acc.|+ 1 ~ 5 |"Drain" and "Aspir" Potency  | + 1 ~ 5 |
-</details>1
+</details>
 <details><summary><b><u>Summoner<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
