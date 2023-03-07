@@ -95,7 +95,7 @@ Click below to view the augments and their values.
 |[Chaos Burgeonet +1](https://www.bg-wiki.com/ffxi/Chaos_Burgeonet_%2B1) |Crit.hit rate |+ 1 ~ 3% | Haste|+ 1 ~ 5% |
 |[Chaos Cuirass +1](https://www.bg-wiki.com/ffxi/Chaos_Cuirass_%2B1) |Refresh |+ 1  |Regen |+ 1 ~ 2 |
 |[Chaos Gauntlets +1](https://www.bg-wiki.com/ffxi/Chaos_Gauntlets_%2B1) |Store TP |+ 1 ~ 5 |Haste |+ 1 ~ 5% |
-| [Chaos Flanc1hard +1](https://www.bg-wiki.com/ffxi/Chaos_Flanchard_%2B1)|INT |+ 1 ~ 11 |"Drain" and "Aspir" Potency |+ 1 ~ 5 |
+| [Chaos Flanc1hard +1](https://www.bg-wiki.com/ffxi/Chaos_Flanchard_%2B1)|INT |+ 1 ~ 11 |"Drain" and "Aspir"<br/> Potency |+ 1 ~ 5 |
 |[Chaos Sollerets +1](https://www.bg-wiki.com/ffxi/Chaos_Sollerets_%2B1) |Dbl.Atk. |+ 1 ~ 3% | Haste|+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Dragoon<b/><u/></summary>
@@ -188,7 +188,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Rune Fencer<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Runeist Bandeau](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bandeau) |Enmity  |+ 1 ~ 5 |Regen |+ 1 ~ 2 |
