@@ -249,11 +249,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Fighter's Mask +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mask_%2B1) | | | | |
-|[Fighter's Lorica +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Lorica_%2B1) | | | | |
-|[Fighter's Mufflers +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mufflers_%2B1) | | | | |
-|[Fighter's Cuisses +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Cuisses_%2B1) | | | | |
-|[Fighter's Calligae +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Calligae_%2B1) | | | | |
+|[Fighter's Mask +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mask_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 1 ~ 5% |
+|[Fighter's Lorica +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Lorica_%2B1) |Enmity |+ 1 ~ 6 |Phys. dmg. taken  |- 1 ~ 3% |
+|[Fighter's Mufflers +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mufflers_%2B1) |Enmity |+ 1 ~ 6 | Physical damage taken |- 1 ~ 3% |
+|[Fighter's Cuisses +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Cuisses_%2B1) |Emnity |+ 1 ~ 6 |Phys. dmg. taken  |- 1 ~ 3% |
+|[Fighter's Calligae +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Calligae_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Store TP+1 | + 1 ~ 6|
 </details>
 <details><summary><b><u>White Mage<b/><u/></summary>
 
