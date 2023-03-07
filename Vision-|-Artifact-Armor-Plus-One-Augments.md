@@ -26,11 +26,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|   
 | | | | | |
-|[Choral Roundlet +1](https://www.bg-wiki.com/ffxi/Choral_Roundlet_%2B1)|Refresh| + 1|Regen|+ 1 ~ 2|
-|[Choral Justaucorps +1](https://www.bg-wiki.com/ffxi/Choral_Justaucorps_%2B1)|Singing Skill |+ 1 ~ 5 |Wind Instrument Skill |+ 1 ~ 6 |
+|[Choral Roundlet +1](https://www.bg-wiki.com/ffxi/Choral_Roundlet_%2B1)|Refresh| + 1|Regen|+ 1 ~ 3|
+|[Choral Justaucorps +1](https://www.bg-wiki.com/ffxi/Choral_Justaucorps_%2B1)|Singing Skill |+ 3 ~ 5 |Wind Instrument Skill |+ 4 ~ 6 |
 |[Choral Cuffs +1](https://www.bg-wiki.com/ffxi/Choral_Cuffs_%2B1)|CHR |+ 1 ~ 3 |Mag.Acc.  |+ 1 ~ 3 |
-|[Choral Cannions +1](https://www.bg-wiki.com/ffxi/Choral_Cannions_%2B1)|Song Recast Delay |- 1 ~ 3 |Earth Affinity Magic Acc. | + 1 ~ 5 |
-|[Choral Slippers +1](https://www.bg-wiki.com/ffxi/Choral_Slippers_%2B1)|HP Recov. While Healing |+ 1 ~ 3 |MP Recov. While Healing |+ 1 ~ 4 |
+|[Choral Cannions +1](https://www.bg-wiki.com/ffxi/Choral_Cannions_%2B1)|Song Recast Delay |- 1 ~ 3 |Earth Affinity Magic Acc. | + 5 |
+|[Choral Slippers +1](https://www.bg-wiki.com/ffxi/Choral_Slippers_%2B1)|HP Recov. While Healing |+ 1 ~ 3 |MP Recov. While Healing |+ 3 ~ 5 |
 </details>
 <details><summary><b><u>Beastmaster<b/><u/></summary>
 
