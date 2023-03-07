@@ -180,14 +180,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Warlock's Chapeau +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Chapeau_%2B1) |Mag.Atk.Bns.+1 | |Conserve MP+1 | |
+|[Warlock's Tabard +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Tabard_%2B1) | MP+3| | Mag.Acc.+1| |
+|[Warlock's Gloves +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Gloves_%2B1) |Dbl.Atk.+1% | |Haste+1 | |
+|[Warlock's Tights +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Tights_%2B1) |MP+3 | |Cure potency+1% | |
+|[Warlock's Boots +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Boots_%2B1) | MP+3| | MP recov. while healing+1| |
 </details>
 <details><summary><b><u>Rune Fencer<b/><u/></summary>
 
