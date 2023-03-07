@@ -205,82 +205,64 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Myochin Kabuto +1](https://www.bg-wiki.com/ffxi/Myochin_Kabuto_%2B1) | | | | |
+|[Myochin Domaru +1](https://www.bg-wiki.com/ffxi/Myochin_Domaru_%2B1) | | | | |
+|[Myochin Kote +1](https://www.bg-wiki.com/ffxi/Myochin_Kote_%2B1) | | | | |
+|[Myochin Haidate +1](https://www.bg-wiki.com/ffxi/Myochin_Haidate_%2B1) | | | | |
+|[Myochin Sune-Ate +1](https://www.bg-wiki.com/ffxi/Myochin_Sune-Ate_%2B1) | | | | |
 </details>
 <details><summary><b><u>Scholar<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Scholar's Mortarboard +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Mortarboard_%2B1) | | | | |
+|[Scholar's Gown +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Gown_%2B1) | | | | |
+|[Scholar's Bracers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Bracers_%2B1) | | | | |
+|[Scholar's Pants +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Pants_%2B1) | | | | |
+|[Scholar's Loafers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Loafers_%2B1) | | | | |
 </details>
 <details><summary><b><u>Summoner<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Evoker's Horn +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Horn_%2B1) | | | | |
+|[Evoker's Doublet +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Doublet_%2B1) | | | | |
+|[Evoker's Bracers +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Bracers_%2B1) | | | | |
+|[Evoker's Spats +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Spats_%2B1) | | | | |
+|[Evoker's Pigaches +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Pigaches_%2B1) | | | | |
 </details>
 <details><summary><b><u>Thief<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Rogue's Bonnet +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Bonnet_%2B1) | | | | |
+|[Rogue's Vest +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Vest_%2B1) | | | | |
+|[Rogue's Armlets +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Armlets_%2B1) | | | | |
+|[Rogue's Culottes +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Culottes_%2B1) | | | | |
+|[Rogue's Poulaines +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Poulaines_%2B1) | | | | |
 </details>
 <details><summary><b><u>Warrior<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Fighter's Mask +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mask_%2B1) | | | | |
+|[Fighter's Lorica +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Lorica_%2B1) | | | | |
+|[Fighter's Mufflers +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mufflers_%2B1) | | | | |
+|[Fighter's Cuisses +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Cuisses_%2B1) | | | | |
+|[Fighter's Calligae +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Calligae_%2B1) | | | | |
 </details>
 <details><summary><b><u>White Mage<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Healer's Cap +1](https://www.bg-wiki.com/ffxi/Healer%27s_Cap_%2B1) | | | | |
+|[Healer's Briault +1](https://www.bg-wiki.com/ffxi/Healer%27s_Briault_%2B1) | | | | |
+|[Healer's Mitts +1](https://www.bg-wiki.com/ffxi/Healer%27s_Mitts_%2B1) | | | | |
+|[Healer's Pantaloons +1](https://www.bg-wiki.com/ffxi/Healer%27s_Pantaloons_%2B1) | | | | |
+|[Healer's Duckbills +1](https://www.bg-wiki.com/ffxi/Healer%27s_Duckbills_%2B1) | | | | |
 </details>
