@@ -37,11 +37,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Beast Helm +1](https://www.bg-wiki.com/ffxi/Beast_Helm_%2B1) |Pet: Haste |+ 1 ~ 5% |Haste |+ 1 ~ 5% |
-| [Beast Jackcoat +1](https://www.bg-wiki.com/ffxi/Beast_Jackcoat_%2B1)|Pet: Damage taken  |- 1 ~ 5% |Haste |+ 1 ~ 3% |
-|[Beast Gloves +1](https://www.bg-wiki.com/ffxi/Beast_Gloves_%2B1) |Dbl.Atk. |+ 1 ~ 3% | Haste|+ 1 ~ 5% |
-| [Beast Trousers +1](https://www.bg-wiki.com/ffxi/Beast_Trousers_%2B1)|Pet: Dbl.Atk.<br/>Crit.hit rate |+ 1 ~ 4% |Haste |+ 1 ~ 5% |
-|[Beast Gaiters +1](https://www.bg-wiki.com/ffxi/Beast_Gaiters_%2B1) | Pet: Regen|+ 1 ~ 3 |Haste |+ 1 ~ 5% |
+|[Beast Helm +1](https://www.bg-wiki.com/ffxi/Beast_Helm_%2B1) |Pet: Haste |+ 3 ~ 5% |Haste |+ 3 ~ 5% |
+| [Beast Jackcoat +1](https://www.bg-wiki.com/ffxi/Beast_Jackcoat_%2B1)|Pet: Damage taken  |- 3 ~ 5% |Haste |+ 1 ~ 3% |
+|[Beast Gloves +1](https://www.bg-wiki.com/ffxi/Beast_Gloves_%2B1) |Dbl.Atk. |+ 1 ~ 3% | Haste|+ 3 ~ 5% |
+| [Beast Trousers +1](https://www.bg-wiki.com/ffxi/Beast_Trousers_%2B1)|Pet: Dbl.Atk.<br/>Crit.hit rate |+ 2 ~ 4% |Haste |+ 3 ~ 5% |
+|[Beast Gaiters +1](https://www.bg-wiki.com/ffxi/Beast_Gaiters_%2B1) | Pet: Regen|+ 1 ~ 3 |Haste |+ 3 ~ 5% |
 </details>
 <details><summary><b><u>Black Mage<b/><u/></summary>
 
@@ -49,10 +49,10 @@ Click below to view the augments and their values.
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |1
 |[Wizard's Petasos +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Petasos_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 ~ 3 |
-|[Wizard's Coat +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Coat_%2B1) |MP |+ 3 ~ 18 |Mag.Acc. |+ 1 ~ 5 |
-|[Wizard's Gloves +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Gloves_%2B1) |Mag.Atk.Bns. |+ 1 ~ 5 |Conserve MP |+ 1 ~ 5 |
-| [Wizard's Tonban +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Tonban_%2B1)|Mag.Acc. |+ 1 ~ 5 |"Drain" and "Aspir" Potency  | + 1 ~ 5 |
-|[Wizard's Sabots +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Sabots_%2B1) |MP |+ 3 ~ 39 | MP recov. while healing|+ 1 ~ 3 |
+|[Wizard's Coat +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Coat_%2B1) |MP |+ 12 ~ 18 |Mag.Acc. |+ 3 ~ 5 |
+|[Wizard's Gloves +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Gloves_%2B1) |Mag.Atk.Bns. |+ 3 ~ 5 |Conserve MP |+ 3 ~ 5 |
+| [Wizard's Tonban +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Tonban_%2B1)|Mag.Acc. |+ 3 ~ 5 |"Drain" and "Aspir" Potency  | + 3 ~ 5 |
+|[Wizard's Sabots +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Sabots_%2B1) |MP |+ 33 ~ 39 | MP recov. while healing|+ 1 ~ 3 |
 </details>
 <details><summary><b><u>Blue Mage<b/><u/></summary>
 
