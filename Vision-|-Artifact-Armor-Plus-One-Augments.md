@@ -118,7 +118,7 @@ Click below to view the augments and their values.
 |[Geomancy Tunic](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-tunic) | Damage Taken|- 1 ~ 5% |Magic Accuracy |+ 1 ~ 5 |
 |[Geomancy Mitaines](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-mitaines)| Pet: Damage Taken|- 1 ~ 5% |Conserve MP |+ 1 ~ 3 |
 |[Geomancy Pants](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-pants) |INT |+ 1 ~ 11 |MND |+ 1 ~ 11 |
-|[Geomancy Sandals](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-sandals) |MP |+ 1 ~ 39 | MP Recovered while Heal|+ 1 ~ 5 |
+|[Geomancy Sandals](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-sandals) |MP |+ 3 ~ 39 | MP Recovered while Heal|+ 1 ~ 5 |
 </details>
 <details><summary><b><u>Monk<b/><u/></summary>
 
