@@ -103,10 +103,10 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Drachen Armet +1](https://www.bg-wiki.com/ffxi/Drachen_Armet_%2B1) | Crit.hit rate|+ 1 ~ 3% | Haste|+ 1 ~ 5% |
-|[Drachen Mail +1](https://www.bg-wiki.com/ffxi/Drachen_Mail_%2B1) | Accuracy|+ 1 ~ 10 |Store TP |+ 1 ~ 8 |
+|[Drachen Armet +1](https://www.bg-wiki.com/ffxi/Drachen_Armet_%2B1) | Crit.hit rate|+ 1 ~ 3% | Haste|+ 3 ~ 5% |
+|[Drachen Mail +1](https://www.bg-wiki.com/ffxi/Drachen_Mail_%2B1) | Accuracy|+ 8 ~ 10 |Store TP |+ 6 ~ 8 |
 |[Drachen Finger Gauntlets +1](https://www.bg-wiki.com/ffxi/Drachen_Finger_Gauntlets_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Haste |+ 1 ~ 3% |
-|[Drachen Brais +1](https://www.bg-wiki.com/ffxi/Drachen_Brais_%2B1) |Pet: Acc. / Rng.Acc |+ 1 ~ 15 |Haste |+ 1 ~ 3% |
+|[Drachen Brais +1](https://www.bg-wiki.com/ffxi/Drachen_Brais_%2B1) |Pet: Acc. / Rng.Acc |+ 13 ~ 15 |Haste |+ 1 ~ 3% |
 |[Drachen Greaves +1](https://www.bg-wiki.com/ffxi/Drachen_Greaves_%2B1) |Pet: Regen |+ 1 ~ 3 |Haste |+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Geomancer<b/><u/></summary>
@@ -114,11 +114,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Geomancy Galero](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-galero) |Refresh |+ 1|Conserve MP |+ 1 ~ 5 |
-|[Geomancy Tunic](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-tunic) | Damage Taken|- 1 ~ 5% |Magic Accuracy |+ 1 ~ 5 |
-|[Geomancy Mitaines](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-mitaines)| Pet: Damage Taken|- 1 ~ 5% |Conserve MP |+ 1 ~ 3 |
-|[Geomancy Pants](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-pants) |INT |+ 1 ~ 11 |MND |+ 1 ~ 11 |
-|[Geomancy Sandals](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-sandals) |MP |+ 3 ~ 39 | MP Recovered while Heal|+ 1 ~ 5 |
+|[Geomancy Galero](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-galero) |Refresh |+ 1|Conserve MP |+ 3 ~ 5 |
+|[Geomancy Tunic](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-tunic) | Damage Taken|- 3 ~ 5% |Magic Accuracy |+ 3 ~ 5 |
+|[Geomancy Mitaines](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-mitaines)| Pet: Damage Taken|- 3 ~ 5% |Conserve MP |+ 1 ~ 3 |
+|[Geomancy Pants](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-pants) |INT |+ 9 ~ 11 |MND |+ 9 ~ 11 |
+|[Geomancy Sandals](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-sandals) |MP |+ 33 ~ 39 | MP Recovered while Heal|+ 3 ~ 5 |
 </details>
 <details><summary><b><u>Monk<b/><u/></summary>
 
