@@ -3,7 +3,7 @@
 Vision is a custom CatsEyeXI NPC located in [Port Jeuno](https://www.bg-wiki.com/ffxi/Port_Jeuno)
  (I-8).   
 This NPC will give powerful augments to your [Artifact + 1 Armor](https://www.bg-wiki.com/ffxi/Category:Artifact_Armor_%2B1).  
-You can also augment normal quality geomancer and rune fencer artifact armors with Vision.  
+You can also augment normal quality Geomancer and Rune Fencer artifact armors with Vision.  
 Trade the requested rare items from [Al'Taieu](https://www.bg-wiki.com/ffxi/Al%27Taieu) along with your armor for augmentation.  
 ### Augment Materials  
 ---
