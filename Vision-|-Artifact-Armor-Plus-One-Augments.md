@@ -227,11 +227,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Evoker's Horn +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Horn_%2B1) | | | | |
-|[Evoker's Doublet +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Doublet_%2B1) | | | | |
-|[Evoker's Bracers +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Bracers_%2B1) | | | | |
-|[Evoker's Spats +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Spats_%2B1) | | | | |
-|[Evoker's Pigaches +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Pigaches_%2B1) | | | | |
+|[Evoker's Horn +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Horn_%2B1) | Refresh|+ 1 |MP recov. while healing |+ 1 ~ 4 |
+|[Evoker's Doublet +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Doublet_%2B1) |Pet: Acc. / Rng.Acc |+ 1 ~ 8 |MP recov. while healing |+ 1 ~ 2 |
+|[Evoker's Bracers +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Bracers_%2B1) |Pet: Damage taken |- 1 ~ 5% |Pet: Haste |+ 1 ~ 5% |
+|[Evoker's Spats +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Spats_%2B1) |Pet: Attack / Rng.Atk. |+ 1 ~ 3 |Pet: Dbl.Att. |+ 1 ~ 3% |
+|[Evoker's Pigaches +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Pigaches_%2B1) |Pet: Regen |+ 1 ~ 3 |Elemental Siphon |+ 5 |
 </details>
 <details><summary><b><u>Thief<b/><u/></summary>
 
