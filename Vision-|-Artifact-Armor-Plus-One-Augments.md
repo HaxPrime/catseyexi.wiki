@@ -59,22 +59,22 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Magus Keffiyeh +1](https://www.bg-wiki.com/ffxi/Magus_Keffiyeh_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 1 ~ 5% |
-|[Magus Jubbah +1](https://www.bg-wiki.com/ffxi/Magus_Jubbah_%2B1) |Accuracy |+ 1 ~ 10 |Dual Wield |+ 1 ~ 3 |
+|[Magus Keffiyeh +1](https://www.bg-wiki.com/ffxi/Magus_Keffiyeh_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
+|[Magus Jubbah +1](https://www.bg-wiki.com/ffxi/Magus_Jubbah_%2B1) |Accuracy |+ 8 ~ 10 |Dual Wield |+ 1 ~ 3 |
 |[Magus Bazubands +1](https://www.bg-wiki.com/ffxi/Magus_Bazubands_%2B1) | Dbl.Atk.|+ 1 ~ 3% | Haste|+ 1 ~ 3% |
-|[Magus Shalwar +1](https://www.bg-wiki.com/ffxi/Magus_Shalwar_%2B1) |Refresh |+ 1 |Regen |+ 1 ~ 2 |
-|[Magus Char1uqs +1](https://www.bg-wiki.com/ffxi/Magus_Charuqs_%2B1) |Mag.Atk.Bns. |+1 ~ 10 |Blue Magic skill |+ 1 ~ 5 |
+|[Magus Shalwar +1](https://www.bg-wiki.com/ffxi/Magus_Shalwar_%2B1) |Refresh |+ 1 |Regen |+ 1 ~ 3 |
+|[Magus Char1uqs +1](https://www.bg-wiki.com/ffxi/Magus_Charuqs_%2B1) |Mag.Atk.Bns. |+ 8 ~ 10 |Blue Magic skill |+ 3 ~ 5 |
 </details>
 <details><summary><b><u>Corsair<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Corsair's Tricorne +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Tricorne_%2B1)|Rng.Atk. |+ 1 ~ 6 | Regen|+ 1 ~ 2 |
-|[Corsair's Frac +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Frac_%2B1) |Marksmanship skill|+ 1 ~ 3 | AGI| + 1 ~ 11|
+|[Corsair's Tricorne +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Tricorne_%2B1)|Rng.Atk. |+ 4 ~ 6 | Regen|+ 1 ~ 2 |
+|[Corsair's Frac +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Frac_%2B1) |Marksmanship skill|+ 1 ~ 3 | AGI| + 9 ~ 11|
 |[Corsair's Gants +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Gants_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Haste |+ 1 ~ 3% |
-|[Corsair's Culottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Culottes_%2B1) |Accuracy |+ 1 ~ 11 | Dual Wield|+ 1 ~ 3 |
-|[Corsair's Bottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Bottes_%2B1) | Rapid Shot|+ 1 ~ 5 |Snapshot |+ 1 ~ 3  |
+|[Corsair's Culottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Culottes_%2B1) |Accuracy |+ 4 ~ 6 | Dual Wield|+ 1 ~ 3 |
+|[Corsair's Bottes +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Bottes_%2B1) | Rapid Shot|+ 3 ~ 5 |Snapshot |+ 1 ~ 3  |
 </details>
 <details><summary><b><u>Dancer<b/><u/></summary>
 
