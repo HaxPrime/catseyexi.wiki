@@ -136,14 +136,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Ninja Hatsuburi +1](https://www.bg-wiki.com/ffxi/Ninja_Hatsuburi_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste|+ 1 ~ 5% |
+| [Ninja Chainmail +1](https://www.bg-wiki.com/ffxi/Ninja_Chainmail_%2B1)|Dual Wield |+ 1 ~ 3 |Accuracy |+ 1 ~ 8 |
+|[Ninja Tekko +1](https://www.bg-wiki.com/ffxi/Ninja_Tekko_%2B1) | Dbl.Atk.|+ 1 ~ 3% |Haste |+ 1 ~ 3% |
+| [Ninja Hakama +1](https://www.bg-wiki.com/ffxi/Ninja_Hakama_%2B1)|Evasion |+ 1 ~ 5 |Ninja tool expertise |+ 1 ~ 3 |
+|[Ninja Kyahan +1](https://www.bg-wiki.com/ffxi/Ninja_Kyahan_%2B1) |Mag.Atk.Bns. |+ 1 ~ 10 |Ninjutsu Skill |+ 1 ~ 5 |
 </details>
 <details><summary><b><u>Paladin<b/><u/></summary>
 
