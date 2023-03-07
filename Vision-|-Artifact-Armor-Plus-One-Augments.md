@@ -3,13 +3,13 @@
 Vision is a custom CatsEyeXI NPC located in [Port Jeuno](https://www.bg-wiki.com/ffxi/Port_Jeuno)
  (I-8).   
 This NPC will give powerful augments to your [Artifact + 1 Armor](https://www.bg-wiki.com/ffxi/Category:Artifact_Armor_%2B1).  
-You can also augment normal quality Geomancer and Rune Fencer artifact armors with Vision.  
+You can also augment normal quality [Geomancer](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set) and [Rune Fencer](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set) artifact armors with Vision.  
 Trade the requested rare items from [Al'Taieu](https://www.bg-wiki.com/ffxi/Al%27Taieu) along with your armor for augmentation.  
 ### Augment Materials  
 ---
 Below is the table displaying the required items for each armor slot. Trade all items together at once to Vision.  
 
-|<b>Artifact Armor + 1 Slot<b/>|<b>Armor Specific Item<b/>|<b>Armor Specific Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|  <b>Required Item<b/>|<b>Required Item<b/>| 
+|<b>Armor Slot<b/>|<b>Armor Specific Item<b/>|<b>Armor Specific Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|<b>Required Item<b/>|  <b>Required Item<b/>|<b>Required Item<b/>| 
 | :-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | | | | | | | | |
 | Head Armor |[High-Quality Aern Organ](https://www.bg-wiki.com/ffxi/H.Q._Aern_Organ) |[High-Quality Xzomit Organ](https://www.bg-w1iki.com/ffxi/H.Q._Xzomit_Organ) | [Aern Organ](https://www.bg-wiki.com/ffxi/Aern_Organ)|[Hpemde Organ](https://www.bg-wiki.com/ffxi/Hpemde_Organ)|[Luminian Tissue](https://www.bg-wiki.com/ffxi/Luminian_Tissue)<br/>X2|[Phuabo Organ](https://www.bg-wiki.com/ffxi/1Phuabo_Organ)|[Xzomit Organ](https://www.bg-wiki.com/ffxi/Xzomit_Organ)|
