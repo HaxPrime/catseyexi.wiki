@@ -191,14 +191,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Runeist Bandeau](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bandeau) | | | | |
+|[Runeist Coat](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-coat) | | | | |
+|[Runeist Mitons](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-mitons) | | | | |
+|[Runeist Trousers](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-trousers) | | | | |
+|[Runeist Bottes](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bottes) | | | | |
 </details>
 <details><summary><b><u>Samurai<b/><u/></summary>
 
