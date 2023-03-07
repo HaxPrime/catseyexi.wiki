@@ -1,8 +1,9 @@
-1---
+---
 ![image](https://user-images.githubusercontent.com/108164867/222325581-49277365-e15e-40ce-b8cf-c6eb57939e07.png)  
 Vision is a custom CatsEyeXI NPC located in [Port Jeuno](https://www.bg-wiki.com/ffxi/Port_Jeuno)
  (I-8).   
 This NPC will give powerful augments to your [Artifact + 1 Armor](https://www.bg-wiki.com/ffxi/Category:Artifact_Armor_%2B1).  
+You can also augment normal quality geomancer and rune fencer artifact armors with Vision.  
 Trade the requested rare items from [Al'Taieu](https://www.bg-wiki.com/ffxi/Al%27Taieu) along with your armor for augmentation.  
 ### Augment Materials  
 ---
@@ -113,14 +114,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Geomancy Galero](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-galero) | | | | |
+|[Geomancy Tunic](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-tunic) | | | | |
+|[Geomancy Mitaines](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-mitaines)| | | | |
+|[Geomancy Pants](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-pants) | | | | |
+|[Geomancy Sandals](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-sandals) | | | | |
 </details>
 <details><summary><b><u>Monk<b/><u/></summary>
 
