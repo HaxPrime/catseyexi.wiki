@@ -158,14 +158,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Puppetry Taj +1](https://www.bg-wiki.com/ffxi/Puppetry_Taj_%2B1) |Pet: Haste+1 | | Haste+1| |
+|[Puppetry Tobe +1](https://www.bg-wiki.com/ffxi/Puppetry_Tobe_%2B1) | Martial Arts+1| |Store TP+1 | |
+|[Puppetry Dastanas +1](https://www.bg-wiki.com/ffxi/Puppetry_Dastanas_%2B1) | Dbl.Atk.+1%| |Haste+1 | |
+|[Puppetry Churidars +1](https://www.bg-wiki.com/ffxi/Puppetry_Churidars_%2B1) | Pet: Dbl.Atk.+1%Crit.hit rate+1%| |Haste+1 | |
+|[Puppetry Babouches +1](https://www.bg-wiki.com/ffxi/Puppetry_Babouches_%2B1) |Pet: Regen+1 | |Repair Potency+1% | |
 </details>
 <details><summary><b><u>Ranger<b/><u/></summary>
 
