@@ -216,11 +216,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Scholar's Mortarboard +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Mortarboard_%2B1) | | | | |
-|[Scholar's Gown +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Gown_%2B1) | | | | |
-|[Scholar's Bracers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Bracers_%2B1) | | | | |
-|[Scholar's Pants +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Pants_%2B1) | | | | |
-|[Scholar's Loafers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Loafers_%2B1) | | | | |
+|[Scholar's Mortarboard +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Mortarboard_%2B1) |Magic burst dmg. |+ 1 ~ 3% |Mag.Atk.Bns. |+ 1 ~ 5 |
+|[Scholar's Gown +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Gown_%2B1) |Mag.Acc. |+ 1 ~ 5 |Mag.Atk.Bns. |+ 1 ~ 5 |
+|[Scholar's Bracers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Bracers_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 ~ 3 |
+|[Scholar's Pants +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Pants_%2B1) |Conserve MP |+ 1 ~ 5 |Cure potency |+ 1 ~ 6% |
+|[Scholar's Loafers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Loafers_%2B1) | Mag.Acc.|+ 1 ~ 5 |"Drain" and "Aspir" Potency  | + 1 ~ 5 |
 </details>
 <details><summary><b><u>Summoner<b/><u/></summary>
 
