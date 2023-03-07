@@ -125,14 +125,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|[Temple Crown +1](https://www.bg-wiki.com/ffxi/Temple_Crown_%2B1)|Crit.hit rate |+ 1 ~ 3% |Haste |+ 1 ~ 5% |
+|[Temple Cyclas +1](https://www.bg-wiki.com/ffxi/Temple_Cyclas_%2B1) | Martial Arts|+ 1 ~ 2 |Store TP |+ 1 ~ 5 |
+| [Temple Gloves +1](https://www.bg-wiki.com/ffxi/Temple_Gloves_%2B1)| Dbl.Atk.|+ 1 ~ 3% |Haste |+ 1 ~ 3% |
+|[Temple Hose +1](https://www.bg-wiki.com/ffxi/Temple_Hose_%2B1) |VIT |+ 1 ~ 11 |STR |+ 1 ~ 11 |
+|[Temple Gaiters +1](https://www.bg-wiki.com/ffxi/Temple_Gaiters_%2B1) |Kick Attack Rate |+ 1 ~ 5 |Haste |+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Ninja<b/><u/></summary>
 
