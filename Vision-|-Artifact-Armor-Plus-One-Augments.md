@@ -213,20 +213,20 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Scholar's Mortarboard +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Mortarboard_%2B1) |Magic burst dmg. |+ 1 ~ 3% |Mag.Atk.Bns. |+ 1 ~ 5 |
-|[Scholar's Gown +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Gown_%2B1) |Mag.Acc. |+ 1 ~ 5 |Mag.Atk.Bns. |+ 1 ~ 5 |
+|[Scholar's Mortarboard +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Mortarboard_%2B1) |Magic burst dmg. |+ 1 ~ 3% |Mag.Atk.Bns. |+ 3 ~ 5 |
+|[Scholar's Gown +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Gown_%2B1) |Mag.Acc. |+ 3 ~ 5 |Mag.Atk.Bns. |+ 3 ~ 5 |
 |[Scholar's Bracers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Bracers_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 ~ 3 |
-|[Scholar's Pants +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Pants_%2B1) |Conserve MP |+ 1 ~ 5 |Cure potency |+ 1 ~ 6% |
-|[Scholar's Loafers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Loafers_%2B1) | Mag.Acc.|+ 1 ~ 5 |"Drain" and "Aspir" Potency  | + 1 ~ 5 |
+|[Scholar's Pants +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Pants_%2B1) |Conserve MP |+ 3 ~ 5 |Cure potency |+ 4 ~ 6% |
+|[Scholar's Loafers +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Loafers_%2B1) | Mag.Acc.|+ 3 ~ 5 |"Drain" and "Aspir" Potency  | + 3 ~ 5 |
 </details>
 <details><summary><b><u>Summoner<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Evoker's Horn +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Horn_%2B1) | Refresh|+ 1 |MP recov. while healing |+ 1 ~ 4 |
-|[Evoker's Doublet +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Doublet_%2B1) |Pet: Acc. / Rng.Acc |+ 1 ~ 8 |MP recov. while healing |+ 1 ~ 2 |
-|[Evoker's Bracers +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Bracers_%2B1) |Pet: Damage taken |- 1 ~ 5% |Pet: Haste |+ 1 ~ 5% |
+|[Evoker's Horn +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Horn_%2B1) | Refresh|+ 1 |MP recov. while healing |+ 2 ~ 4 |
+|[Evoker's Doublet +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Doublet_%2B1) |Pet: Acc. / Rng.Acc |+ 6 ~ 8 |MP recov. while healing |+ 1 ~ 3 |
+|[Evoker's Bracers +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Bracers_%2B1) |Pet: Damage taken |- 3 ~ 5% |Pet: Haste |+ 3 ~ 5% |
 |[Evoker's Spats +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Spats_%2B1) |Pet: Attack / Rng.Atk. |+ 1 ~ 3 |Pet: Dbl.Att. |+ 1 ~ 3% |
 |[Evoker's Pigaches +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Pigaches_%2B1) |Pet: Regen |+ 1 ~ 3 |Elemental Siphon |+ 5 |
 </details>
