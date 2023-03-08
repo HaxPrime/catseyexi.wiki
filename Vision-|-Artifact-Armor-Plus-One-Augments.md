@@ -191,10 +191,10 @@ Click below to view the augments and their values.
 |<b>Artifact Armor<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Runeist Bandeau](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bandeau) |Enmity  |+ 1 ~ 5 |Regen |+ 1 ~ 2 |
-|[Runeist Coat](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-coat) |Magic Damage Taken |- 1 ~ 3 | Parrying Rate|+ 1 ~ 5 |
-|[Runeist Mitons](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-mitons) |Great Sword Skill |+ 1 ~ 5 |Enmity |+ 1 ~ 3 |
-|[Runeist Trousers](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-trousers) |VIT |+ 1 ~ 11 |MND |+ 1 ~ 11 |
+|[Runeist Bandeau](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bandeau) |Enmity  |+ 3 ~ 5 |Regen |+ 1 ~ 2 |
+|[Runeist Coat](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-coat) |Magic Damage Taken |- 1 ~ 3 | Parrying Rate|+ 3 ~ 5 |
+|[Runeist Mitons](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-mitons) |Great Sword Skill |+ 3 ~ 5 |Enmity |+ 1 ~ 3 |
+|[Runeist Trousers](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-trousers) |VIT |+ 9 ~ 11 |MND |+ 9 ~ 11 |
 |[Runeist Bottes](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bottes) |Breath Damage Taken |- 1 ~ 3 |Enmity |+ 1 ~ 3 |
 </details>
 <details><summary><b><u>Samurai<b/><u/></summary>
@@ -202,10 +202,10 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Myochin Kabu1to +1](https://www.bg-wiki.com/ffxi/Myochin_Kabuto_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste|+ 1 ~ 5% |
-|[Myochin Domaru +1](https://www.bg-wiki.com/ffxi/Myochin_Domaru_%2B1) |Meditate Effect Duration  |+ 1 |Regen |+ 1 ~ 2 |
+|[Myochin Kabu1to +1](https://www.bg-wiki.com/ffxi/Myochin_Kabuto_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste|+ 3 ~ 5% |
+|[Myochin Domaru +1](https://www.bg-wiki.com/ffxi/Myochin_Domaru_%2B1) |Meditate Effect Duration  |+ 1 |Regen |+ 1 ~ 3 |
 |[Myochin Kote +1](https://www.bg-wiki.com/ffxi/Myochin_Kote_%2B1) |Zanshin |+ 1 ~ 3 |Haste |+ 1 ~ 3% |
-|[Myochin Haidate +1](https://www.bg-wiki.com/ffxi/Myochin_Haidate_%2B1) | Store TP|+ 1 ~ 5 |Haste |+ 1 ~ 5% |
+|[Myochin Haidate +1](https://www.bg-wiki.com/ffxi/Myochin_Haidate_%2B1) | Store TP|+ 1 ~ 5 |Haste |+ 3 ~ 5% |
 |[Myochin Sune-Ate +1](https://www.bg-wiki.com/ffxi/Myochin_Sune-Ate_%2B1) | Dbl.Atk.|+ 1 ~ 3% |Haste |+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Scholar<b/><u/></summary>
