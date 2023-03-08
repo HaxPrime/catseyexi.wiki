@@ -34,7 +34,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Beastmaster<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Beast Helm +1](https://www.bg-wiki.com/ffxi/Beast_Helm_%2B1) |Pet: Haste |+ 3 ~ 5% |Haste |+ 3 ~ 5% |
@@ -45,7 +45,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Black Mage<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Wizard's Petasos +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Petasos_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 ~ 3 |
@@ -56,7 +56,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Blue Mage<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Magus Keffiyeh +1](https://www.bg-wiki.com/ffxi/Magus_Keffiyeh_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
@@ -67,7 +67,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Corsair<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Corsair's Tricorne +1](https://www.bg-wiki.com/ffxi/Corsair%27s_Tricorne_%2B1)|Rng.Atk. |+ 4 ~ 6 | Regen|+ 1 ~ 2 |
@@ -78,7 +78,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Dancer<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Dancer's Tiara +1](https://www.bg-wiki.com/ffxi/Dancer%27s_Tiara_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
@@ -89,7 +89,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Dark Knight<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Chaos Burgeonet +1](https://www.bg-wiki.com/ffxi/Chaos_Burgeonet_%2B1) |Crit.hit rate |+ 1 ~ 3% | Haste|+ 3 ~ 5% |
@@ -100,7 +100,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Dragoon<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Drachen Armet +1](https://www.bg-wiki.com/ffxi/Drachen_Armet_%2B1) | Crit.hit rate|+ 1 ~ 3% | Haste|+ 3 ~ 5% |
@@ -111,7 +111,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Geomancer<b/><u/></summary>
 
-|<b>Artifact Armor<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Geomancy Galero](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Attire-Set#geomancy-galero) |Refresh |+ 1|Conserve MP |+ 3 ~ 5 |
@@ -122,7 +122,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Monk<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Temple Crown +1](https://www.bg-wiki.com/ffxi/Temple_Crown_%2B1)|Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
@@ -133,7 +133,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Ninja<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Ninja Hatsuburi +1](https://www.bg-wiki.com/ffxi/Ninja_Hatsuburi_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste|+ 3 ~ 5% |
@@ -144,7 +144,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Paladin<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 | [Gallant Coronet +1](https://www.bg-wiki.com/ffxi/Gallant_Coronet_%2B1)|Damage Taken  |- 1 ~ 3% |Potency of Cure received |+ 3 ~ 5% |
@@ -155,7 +155,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Puppetmaster<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |1
 |[Puppetry Taj +1](https://www.bg-wiki.com/ffxi/Puppetry_Taj_%2B1) |Pet: Haste| + 3 ~ 5%| Haste|+ 3 ~ 5% |
@@ -166,7 +166,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Ranger<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Hunter's Beret +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Beret_%2B1) |Rapid Shot |+ 1 ~ 3 |Rng.Acc. |+ 3 ~ 5 |
@@ -177,7 +177,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Red Mage<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Warlock's Chapeau +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Chapeau_%2B1) |Mag.Atk.Bns. |+ 4 ~ 6 |Conserve MP |+ 3 ~ 5 |
@@ -188,7 +188,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Rune Fencer<b/><u/></summary>
 
-|<b>Artifact Armor<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Runeist Bandeau](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set#runeist-bandeau) |Enmity  |+ 3 ~ 5 |Regen |+ 1 ~ 2 |
@@ -199,7 +199,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Samurai<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Myochin Kabu1to +1](https://www.bg-wiki.com/ffxi/Myochin_Kabuto_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste|+ 3 ~ 5% |
@@ -210,7 +210,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Scholar<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Scholar's Mortarboard +1](https://www.bg-wiki.com/ffxi/Scholar%27s_Mortarboard_%2B1) |Magic burst dmg. |+ 1 ~ 3% |Mag.Atk.Bns. |+ 3 ~ 5 |
@@ -221,7 +221,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Summoner<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Evoker's Horn +1](https://www.bg-wiki.com/ffxi/Evoker%27s_Horn_%2B1) | Refresh|+ 1 |MP recov. while healing |+ 2 ~ 4 |
@@ -232,7 +232,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Thief<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Rogue's Bonnet +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Bonnet_%2B1) |Crit.hit rate |+ 1 ~ 3% | Haste|+ 3 ~ 5% |
@@ -243,7 +243,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>Warrior<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Fighter's Mask +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mask_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
@@ -254,7 +254,7 @@ Click below to view the augments and their values.
 </details>
 <details><summary><b><u>White Mage<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Healer's Cap +1](https://www.bg-wiki.com/ffxi/Healer%27s_Cap_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 ~ 3 |
