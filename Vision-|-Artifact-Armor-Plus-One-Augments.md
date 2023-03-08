@@ -234,11 +234,11 @@ Click below to view the augments and their values.
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
-| | | | | |2
-|[Rogue's Bonnet +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Bonnet_%2B1) |Crit.hit rate |+ 1 ~ 3% | Haste|+ 1 ~ 5% |
-|[Rogue's Vest +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Vest_%2B1) |Regen |+ 1 ~ 2 |Dual Wield|+ 1 ~3 |
-|[Rogue's Armlets +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Armlets_%2B1) |Treasure Hunter |+ 1 |Haste |+ 1 ~3% |
-|[Rogue's Culottes +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Culottes_%2B1) |Rng.Acc. |+ 1 ~ 8 | Rng.Atk.|+ 1 ~ 8 |
+| | | | | |
+|[Rogue's Bonnet +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Bonnet_%2B1) |Crit.hit rate |+ 1 ~ 3% | Haste|+ 3 ~ 5% |
+|[Rogue's Vest +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Vest_%2B1) |Regen |+ 1 ~ 2 |Dual Wield|+ 1 ~ 3 |
+|[Rogue's Armlets +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Armlets_%2B1) |Treasure Hunter |+ 1 |Haste |+ 1 ~ 3% |
+|[Rogue's Culottes +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Culottes_%2B1) |Rng.Acc. |+ 6 ~ 8 | Rng.Atk.|+ 6 ~ 8 |
 |[Rogue's Poulaines +1](https://www.bg-wiki.com/ffxi/Rogue%27s_Poulaines_%2B1) | Dbl.Atk.|+ 1 ~ 3% |Haste |+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Warrior<b/><u/></summary>
@@ -246,11 +246,11 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Fighter's Mask +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mask_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 1 ~ 5% |
-|[Fighter's Lorica +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Lorica_%2B1) |Enmity |+ 1 ~ 6 |Phys. dmg. taken  |- 1 ~ 3% |
-|[Fighter's Mufflers +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mufflers_%2B1) |Enmity |+ 1 ~ 6 | Phys. dmg. taken |- 1 ~ 3% |
-|[Fighter's Cuisses +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Cuisses_%2B1) |Enmity |+ 1 ~ 6 |Phys. dmg. taken  |- 1 ~ 3% |
-|[Fighter's Calligae +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Calligae_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Store TP+1 | + 1 ~ 6|
+|[Fighter's Mask +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mask_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
+|[Fighter's Lorica +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Lorica_%2B1) |Enmity |+ 4 ~ 6 |Phys. dmg. taken  |- 1 ~ 3% |
+|[Fighter's Mufflers +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Mufflers_%2B1) |Enmity |+ 4 ~ 6 | Phys. dmg. taken |- 1 ~ 3% |
+|[Fighter's Cuisses +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Cuisses_%2B1) |Enmity |+ 4 ~ 6 |Phys. dmg. taken  |- 1 ~ 3% |
+|[Fighter's Calligae +1](https://www.bg-wiki.com/ffxi/Fighter%27s_Calligae_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Store TP+1 | + 4 ~ 6|
 </details>
 <details><summary><b><u>White Mage<b/><u/></summary>
 
