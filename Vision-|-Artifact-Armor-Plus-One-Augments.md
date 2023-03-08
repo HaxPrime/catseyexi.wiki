@@ -169,22 +169,22 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Hunter's Beret +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Beret_%2B1) |Rapid Shot |+ 1 ~ 3 |Rng.Acc. |+ 1 ~ 5 |
-|[Hunter's Jerkin +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Jerkin_%2B1) |Accuracy |+ 1 ~ 10 |Store TP |+ 1 ~ 8 |
-| [Hunter's Bracers +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Bracers_%2B1)|Rng.Acc. |+ 1 ~ 6 |Barrage |+ 1 ~ 2 |
-|[Hunter's Braccae +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Braccae_%2B1) |DEX |+ 1 ~ 11 |AGI |+ 1 ~ 11 |
-|[Hunter's S1ocks +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Socks_%2B1) |Dbl.Atk. |+ 1 ~ 3% | Haste|+ 1 ~ 5% |
+|[Hunter's Beret +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Beret_%2B1) |Rapid Shot |+ 1 ~ 3 |Rng.Acc. |+ 3 ~ 5 |
+|[Hunter's Jerkin +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Jerkin_%2B1) |Accuracy |+ 8 ~ 10 |Store TP |+ 6 ~ 8 |
+| [Hunter's Bracers +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Bracers_%2B1)|Rng.Acc. |+ 4 ~ 6 |Barrage |+ 1 ~ 2 |
+|[Hunter's Braccae +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Braccae_%2B1) |DEX |+ 9 ~ 11 |AGI |+ 9 ~ 11 |
+|[Hunter's S1ocks +1](https://www.bg-wiki.com/ffxi/Hunter%27s_Socks_%2B1) |Dbl.Atk. |+ 1 ~ 3% | Haste|+ 3 ~ 5% |
 </details>
 <details><summary><b><u>Red Mage<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Warlock's Chapeau +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Chapeau_%2B1) |Mag.Atk.Bns. |+ 1 ~ 6 |Conserve MP |+ 1 ~ 5 |
-|[Warlock's Tabard +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Tabard_%2B1) | MP|+ 3 ~ 21 | Mag.Acc.|+ 1 ~ 5 |
+|[Warlock's Chapeau +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Chapeau_%2B1) |Mag.Atk.Bns. |+ 4 ~ 6 |Conserve MP |+ 3 ~ 5 |
+|[Warlock's Tabard +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Tabard_%2B1) | MP|+ 15 ~ 21 | Mag.Acc.|+ 3 ~ 5 |
 |[Warlock's Gloves +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Gloves_%2B1) |Dbl.Atk. |+ 1 ~ 3% |Haste |+ 1 ~ 3% |
-|[Warlock's Tights +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Tights_%2B1) |MP |+ 3 ~ 36 |Cure potency |+ 1 ~ 6% |
-|[Warlock's Boots +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Boots_%2B1) | MP|+ 3 ~ 39 | MP recov. while healing|+ 1 ~ 5 |
+|[Warlock's Tights +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Tights_%2B1) |MP |+ 30 ~ 36 |Cure potency |+ 4 ~ 6% |
+|[Warlock's Boots +1](https://www.bg-wiki.com/ffxi/Warlock%27s_Boots_%2B1) | MP|+ 33 ~ 39 | MP recov. while healing|+ 3 ~ 5 |
 </details>
 <details><summary><b><u>Rune Fencer<b/><u/></summary>
 
