@@ -147,21 +147,21 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-| [Gallant Coronet +1](https://www.bg-wiki.com/ffxi/Gallant_Coronet_%2B1)|Damage Taken  |- 1 ~ 3% |Potency of Cure received |+ 1 ~ 5% |
+| [Gallant Coronet +1](https://www.bg-wiki.com/ffxi/Gallant_Coronet_%2B1)|Damage Taken  |- 1 ~ 3% |Potency of Cure received |+ 3 ~ 5% |
 |[Gallant Surcoat +1](https://www.bg-wiki.com/ffxi/Gallant_Surcoat_%2B1) |Refresh |+ 1 | Chance of successful block|+ 1 ~ 3 |
-| [Gallant Gauntlets +1](https://www.bg-wiki.com/ffxi/Gallant_Gauntlets_%2B1)|Magic dmg. taken |- 1 ~ 5% |Enemy crit. hit rate |- 1 ~ 3 |
-|[Gallant Breeches +1](https://www.bg-wiki.com/ffxi/Gallant_Breeches_%2B1)|Shield Mastery |+ 1 ~ 2 | Shield skill|+ 1 ~ 5 |
-|[Gallant Leggings +1](https://www.bg-wiki.com/ffxi/Gallant_Leggings_%2B1) |Breath dmg. taken  |- 1 ~ 5% |Mag.Def.Bns. |+ 1 ~ 3 |
+| [Gallant Gauntlets +1](https://www.bg-wiki.com/ffxi/Gallant_Gauntlets_%2B1)|Magic dmg. taken |- 3 ~ 5% |Enemy crit. hit rate |- 1 ~ 3 |
+|[Gallant Breeches +1](https://www.bg-wiki.com/ffxi/Gallant_Breeches_%2B1)|Shield Mastery |+ 1 ~ 2 | Shield skill|+ 3 ~ 5 |
+|[Gallant Leggings +1](https://www.bg-wiki.com/ffxi/Gallant_Leggings_%2B1) |Breath dmg. taken  |- 3 ~ 5% |Mag.Def.Bns. |+ 1 ~ 3 |
 </details>
 <details><summary><b><u>Puppetmaster<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |1
-|[Puppetry Taj +1](https://www.bg-wiki.com/ffxi/Puppetry_Taj_%2B1) |Pet: Haste| + 1 ~ 5%| Haste|+ 1 ~ 5% |
-|[Puppetry Tobe +1](https://www.bg-wiki.com/ffxi/Puppetry_Tobe_%2B1) | Martial Arts|+ 1 ~ 2 |Store TP |+ 1 ~ 5 |
+|[Puppetry Taj +1](https://www.bg-wiki.com/ffxi/Puppetry_Taj_%2B1) |Pet: Haste| + 3 ~ 5%| Haste|+ 3 ~ 5% |
+|[Puppetry Tobe +1](https://www.bg-wiki.com/ffxi/Puppetry_Tobe_%2B1) | Martial Arts|+ 1 ~ 2 |Store TP |+ 3 ~ 5 |
 |[Puppetry Dastanas +1](https://www.bg-wiki.com/ffxi/Puppetry_Dastanas_%2B1) | Dbl.Atk.|+ 1 ~ 3% |Haste |+ 1 ~ 3% |
-|[Puppetry Churidars +1](https://www.bg-wiki.com/ffxi/Puppetry_Churidars_%2B1) | Pet: Dbl.Atk. / Crit.hit rate|+ 1 ~ 4% |Haste |+ 1 ~ 3% |
+|[Puppetry Churidars +1](https://www.bg-wiki.com/ffxi/Puppetry_Churidars_%2B1) | Pet: Dbl.Atk. / Crit.hit rate|+ 2 ~ 4% |Haste |+ 1 ~ 3% |
 |[Puppetry Babouches +1](https://www.bg-wiki.com/ffxi/Puppetry_Babouches_%2B1) |Pet: Regen |+ 1 ~ 3 |Repair Potency |+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Ranger<b/><u/></summary>
