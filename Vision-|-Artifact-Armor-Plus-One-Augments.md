@@ -23,7 +23,7 @@ Below is the table displaying the required items for each armor slot. Trade all 
 Click below to view the augments and their values.
 <details><summary><b><u>Bard<b/><u/></summary>
 
-|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
+|<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Power<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Power<b/>|
 |:---:|:---:|:---:|:---:|:---:|   
 | | | | | |
 |[Choral Roundlet +1](https://www.bg-wiki.com/ffxi/Choral_Roundlet_%2B1)|Refresh| + 1|Regen|+ 1 ~ 3|
