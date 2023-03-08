@@ -125,22 +125,22 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Temple Crown +11](https://www.bg-wiki.com/ffxi/Temple_Crown_%2B1)|Crit.hit rate |+ 1 ~ 3% |Haste |+ 1 ~ 5% |
-|[Temple Cyclas +1](https://www.bg-wiki.com/ffxi/Temple_Cyclas_%2B1) | Martial Arts|+ 1 ~ 2 |Store TP |+ 1 ~ 5 |
+|[Temple Crown +11](https://www.bg-wiki.com/ffxi/Temple_Crown_%2B1)|Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
+|[Temple Cyclas +1](https://www.bg-wiki.com/ffxi/Temple_Cyclas_%2B1) | Martial Arts|+ 1 ~ 2 |Store TP |+ 3 ~ 5 |
 | [Temple Gloves +1](https://www.bg-wiki.com/ffxi/Temple_Gloves_%2B1)| Dbl.Atk.|+ 1 ~ 3% |Haste |+ 1 ~ 3% |
-|[Temple Hose +1](https://www.bg-wiki.com/ffxi/Temple_Hose_%2B1) |VIT |+ 1 ~ 11 |STR |+ 1 ~ 11 |
-|[Temple Gaiters +1](https://www.bg-wiki.com/ffxi/Temple_Gaiters_%2B1) |Kick Attack Rate |+ 1 ~ 5 |Haste |+ 1 ~ 3% |
+|[Temple Hose +1](https://www.bg-wiki.com/ffxi/Temple_Hose_%2B1) |VIT |+ 9 ~ 11 |STR |+ 9 ~ 11 |
+|[Temple Gaiters +1](https://www.bg-wiki.com/ffxi/Temple_Gaiters_%2B1) |Kick Attack Rate |+ 3 ~ 5 |Haste |+ 1 ~ 3% |
 </details>
 <details><summary><b><u>Ninja<b/><u/></summary>
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Ninja Hatsuburi +1](https://www.bg-wiki.com/ffxi/Ninja_Hatsuburi_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste|+ 1 ~ 5% |
-| [Ninja Chainmail +1](https://www.bg-wiki.com/ffxi/Ninja_Chainmail_%2B1)|Dual Wield |+ 1 ~ 3 |Accuracy |+ 1 ~ 8 |
+|[Ninja Hatsuburi +1](https://www.bg-wiki.com/ffxi/Ninja_Hatsuburi_%2B1) |Crit.hit rate |+ 1 ~ 3% |Haste|+ 3 ~ 5% |
+| [Ninja Chainmail +1](https://www.bg-wiki.com/ffxi/Ninja_Chainmail_%2B1)|Dual Wield |+ 1 ~ 3 |Accuracy |+ 6 ~ 8 |
 |[Ninja Tekko +1](https://www.bg-wiki.com/ffxi/Ninja_Tekko_%2B1) | Dbl.Atk.|+ 1 ~ 3% |Haste |+ 1 ~ 3% |
-| [Ninja Hakama +1](https://www.bg-wiki.com/ffxi/Ninja_Hakama_%2B1)|Evasion |+ 1 ~ 5 |Ninja tool expertise |+ 1 ~ 3 |
-|[Ninja Kyahan +1](https://www.bg-wiki.com/ffxi/Ninja_Kyahan_%2B1) |Mag.Atk.Bns. |+ 1 ~ 10 |Ninjutsu Skill |+ 1 ~ 5 |
+| [Ninja Hakama +1](https://www.bg-wiki.com/ffxi/Ninja_Hakama_%2B1)|Evasion |+ 3 ~ 5 |Ninja tool expertise |+ 1 ~ 3 |
+|[Ninja Kyahan +1](https://www.bg-wiki.com/ffxi/Ninja_Kyahan_%2B1) |Mag.Atk.Bns. |+ 8 ~ 10 |Ninjutsu Skill |+ 3 ~ 5 |
 </details>
 <details><summary><b><u>Paladin<b/><u/></summary>
 
