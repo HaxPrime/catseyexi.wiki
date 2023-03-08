@@ -47,7 +47,7 @@ Click below to view the augments and their values.
 
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
-| | | | | |1
+| | | | | |
 |[Wizard's Petasos +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Petasos_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 ~ 3 |
 |[Wizard's Coat +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Coat_%2B1) |MP |+ 12 ~ 18 |Mag.Acc. |+ 3 ~ 5 |
 |[Wizard's Gloves +1](https://www.bg-wiki.com/ffxi/Wizard%27s_Gloves_%2B1) |Mag.Atk.Bns. |+ 3 ~ 5 |Conserve MP |+ 3 ~ 5 |
@@ -125,7 +125,7 @@ Click below to view the augments and their values.
 |<b>Artifact Armor + 1<b/>|<b>Augment Slot 1<b/>|<b>Augment Slot 1 Range<b/>|<b>Augment Slot 2<b/>|<b>Augment Slot 2 Range<b/>|
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
-|[Temple Crown +11](https://www.bg-wiki.com/ffxi/Temple_Crown_%2B1)|Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
+|[Temple Crown +1](https://www.bg-wiki.com/ffxi/Temple_Crown_%2B1)|Crit.hit rate |+ 1 ~ 3% |Haste |+ 3 ~ 5% |
 |[Temple Cyclas +1](https://www.bg-wiki.com/ffxi/Temple_Cyclas_%2B1) | Martial Arts|+ 1 ~ 2 |Store TP |+ 3 ~ 5 |
 | [Temple Gloves +1](https://www.bg-wiki.com/ffxi/Temple_Gloves_%2B1)| Dbl.Atk.|+ 1 ~ 3% |Haste |+ 1 ~ 3% |
 |[Temple Hose +1](https://www.bg-wiki.com/ffxi/Temple_Hose_%2B1) |VIT |+ 9 ~ 11 |STR |+ 9 ~ 11 |
