@@ -258,8 +258,8 @@ Click below to view the augments and their values.
 |:---:|:---:|:---:|:---:|:---:|  
 | | | | | |
 |[Healer's Cap +1](https://www.bg-wiki.com/ffxi/Healer%27s_Cap_%2B1) |Refresh |+ 1 |MP recov. while healing |+ 1 ~ 3 |
-|[Healer's Briault +1](https://www.bg-wiki.com/ffxi/Healer%27s_Briault_%2B1) |MP |+ 3 ~ 18 |Damage Taken |- 1 ~ 5% |
-|[Healer's Mitts +1](https://www.bg-wiki.com/ffxi/Healer%27s_Mitts_%2B1) |Cure potency |+ 1 ~ 3% |Conserve MP |+ 1 ~ 5 |
-|[Healer's Pantaloons +1](https://www.bg-wiki.com/ffxi/Healer%27s_Pantaloons_%2B1) |Mag.Acc. |+ 1 ~ 5 | Cure spellcasting time|- 1 ~ 3% |
-|[Healer's Duckbills +1](https://www.bg-wiki.com/ffxi/Healer%27s_Duckbills_%2B1) | MP|+ 3 ~ 39 |MP recov. while healing |+ 1 ~ 3 |
+|[Healer's Briault +1](https://www.bg-wiki.com/ffxi/Healer%27s_Briault_%2B1) |MP |+ 12 ~ 18 |Damage Taken |- 3 ~ 5% |
+|[Healer's Mitts +1](https://www.bg-wiki.com/ffxi/Healer%27s_Mitts_%2B1) |Cure potency |+ 1 ~ 3% |Conserve MP |+ 3 ~ 5 |
+|[Healer's Pantaloons +1](https://www.bg-wiki.com/ffxi/Healer%27s_Pantaloons_%2B1) |Mag.Acc. |+ 3 ~ 5 | Cure spellcasting time|- 1 ~ 3% |
+|[Healer's Duckbills +1](https://www.bg-wiki.com/ffxi/Healer%27s_Duckbills_%2B1) | MP|+ 33 ~ 39 |MP recov. while healing |+ 1 ~ 3 |
 </details>
