@@ -3,6 +3,8 @@
 
 ### Synergy Engineer
 ---
+![image](https://user-images.githubusercontent.com/108164867/223930908-211e756b-f294-4e75-941b-7eb887df5391.png)
+
 pos  
 pic  
 what can be traded and the returns
