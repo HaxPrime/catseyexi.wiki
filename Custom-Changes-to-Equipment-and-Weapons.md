@@ -1,3 +1,6 @@
+---  
+![Logo_1](https://user-images.githubusercontent.com/108164867/224353968-c948a80f-3ecd-4bfe-9ede-2b58bda7b7df.png)  
+
 On CatsEyeXI we've added new jobs to existing equipment and weapons to give additional functionality to these jobs.  
 Click below to view the changes.
 
