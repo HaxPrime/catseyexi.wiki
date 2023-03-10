@@ -11,10 +11,20 @@ Click below to view the changes.
 <details><summary><b>Ares' Armor Set<b/></summary>
 Rune Fencer has been added to the Ares' Armor Set.  
 
+![image](https://user-images.githubusercontent.com/108164867/224448075-a27be6d9-869f-4d29-a3aa-aa841e1a365e.png)  
+![image](https://user-images.githubusercontent.com/108164867/224448147-63453e6a-d053-4187-9d74-2f016688cca9.png)  
+![image](https://user-images.githubusercontent.com/108164867/224448312-1e95f599-b133-4f76-bce7-1e32adfa9579.png)  
+![image](https://user-images.githubusercontent.com/108164867/224448343-bae32332-42cb-4943-91e9-03e1a1042f1e.png)  
+![image](https://user-images.githubusercontent.com/108164867/224448377-c2ba53d5-a7b6-4232-a957-237f0bfc31ae.png)
 </details>
 <details><summary><b>Homam Armor Set<b/></summary>
 Rune Fencer has been added to the Homam Armor Set.  
 
+![image](https://user-images.githubusercontent.com/108164867/224448616-6c5ddd4a-69cf-4571-9d7a-bf8497e0c679.png)  
+![image](https://user-images.githubusercontent.com/108164867/224448700-e307b3c8-7f92-4ea3-a0ac-0ba3b029c376.png)  
+![image](https://user-images.githubusercontent.com/108164867/224448932-0b18c9b3-2571-4e11-af23-08e0e7d61b47.png)  
+![image](https://user-images.githubusercontent.com/108164867/224448962-0d7b4fef-c5f4-4b26-836d-01c58fdac0c5.png)  
+![image](https://user-images.githubusercontent.com/108164867/224448983-44b7a4e9-5e8e-4915-abf3-d405884e1019.png)
 </details>
 <details><summary><b>Marduk's Attire Set<b/></summary>
 Scholar has been added to the Marduk's Attire Set.  
