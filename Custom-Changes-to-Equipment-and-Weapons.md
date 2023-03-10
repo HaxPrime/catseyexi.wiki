@@ -29,6 +29,11 @@ Rune Fencer has been added to the Homam Armor Set.
 <details><summary><b>Marduk's Attire Set<b/></summary>
 Scholar has been added to the Marduk's Attire Set.  
 
+![image](https://user-images.githubusercontent.com/108164867/224449307-cdaff3c6-9a24-4c10-b15b-9cd48cc5cd04.png)  
+![image](https://user-images.githubusercontent.com/108164867/224449434-4e888b1a-e47f-480e-9875-55106ff278b5.png)  
+![image](https://user-images.githubusercontent.com/108164867/224449547-069ed754-28ac-4693-89d0-c5db3b0c17ea.png)  
+![image](https://user-images.githubusercontent.com/108164867/224449629-5b21e0d8-d485-41f3-ab6f-a44ab3164036.png)  
+![image](https://user-images.githubusercontent.com/108164867/224449723-ab14380d-b7c1-4f36-a51c-ac17090ad38b.png)  
 </details>
 <details><summary><b>Morrigan's Attire Set<b/></summary>
 Geomancer has been added to the Morrigan's Attire Set.  
