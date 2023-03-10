@@ -38,6 +38,14 @@ Scholar has been added to the Marduk's Attire Set.
 <details><summary><b>Morrigan's Attire Set<b/></summary>
 Geomancer has been added to the Morrigan's Attire Set.  
 
+![image](https://user-images.githubusercontent.com/108164867/224450628-80d11670-9d97-4cee-9b25-6c434f6351bf.png)  
+![image](https://user-images.githubusercontent.com/108164867/224450667-381d331a-471e-46b4-97fd-187422325edf.png)  
+![image](https://user-images.githubusercontent.com/108164867/224450689-b14215af-87e0-415c-a6f2-0305ecc7edb0.png)  
+![image](https://user-images.githubusercontent.com/108164867/224450732-bc2ab702-c9a5-4e7e-b4f6-6d793ec7de92.png)  
+![image](https://user-images.githubusercontent.com/108164867/224450756-6d12862f-86f1-4304-9116-71d53f55a638.png)
+
+
+
 </details>
 <details><summary><b>Nashira Armor Set<b/></summary>
 Geomancer has been added to the Nashira Armor Set.  
