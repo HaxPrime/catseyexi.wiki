@@ -8,38 +8,38 @@ Click below to view the changes.
 
 ### Equipment
 ---  
-<details><summary><b><u>Ares' Armor Set<u/><b/></summary>
+<details><summary><b>Ares' Armor Set<b/></summary>
 Rune Fencer has been added to the Ares' Armor Set.  
 
 </details>
-<details><summary><b><u>Homam Armor Set<u/><b/></summary>
+<details><summary><b>Homam Armor Set<b/></summary>
 Rune Fencer has been added to the Homam Armor Set.  
 
 </details>
-<details><summary><b><u>Marduk's Attire Set<u/><b/></summary>
+<details><summary><b>Marduk's Attire Set<b/></summary>
 Scholar has been added to the Marduk's Attire Set.  
 
 </details>
-<details><summary><b><u>Morrigan's Attire Set<u/><b/></summary>
+<details><summary><b>Morrigan's Attire Set<b/></summary>
 Geomancer has been added to the Morrigan's Attire Set.  
 
 </details>
-<details><summary><b><u>Nashira Armor Set<u/><b/></summary>
+<details><summary><b>Nashira Armor Set<b/></summary>
 Geomancer has been added to the Nashira Armor Set.  
 
 </details>
-<details><summary><b><u>Skadi's Attire Set<u/><b/></summary>
+<details><summary><b>Skadi's Attire Set<b/></summary>
 Dancer has been added to the Skadi's Attire Set.  
 
 </details>
 
 ### Weapons 
 ---  
-<details><summary><b><u>Mercurial Kris<u/><b/></summary>
+<details><summary><b>Mercurial Kris<b/></summary>
 Dancer has been added to the Mercurial Kris.  
 
 </details>
-<details><summary><b><u>Ragnarok<u/><b/></summary>
+<details><summary><b>Ragnarok<b/></summary>
 Rune Fencer has been added to the Ragnarok.  
 
 </details>
