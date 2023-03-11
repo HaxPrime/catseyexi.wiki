@@ -1,4 +1,6 @@
 
+![Logo_1](https://user-images.githubusercontent.com/108164867/224462674-8836fac4-f99c-41f5-b34e-b61ac186f746.png)
+
 ### Welcome Center
 * [Approved Addons and Plugins](https://github.com/CatsAndBoats/catseyexi/wiki/Approved-Addons-and-Plugins)
 * [CatsEyeXI Crafting Guide](https://github.com/CatsAndBoats/catseyexi/wiki/CatsEyeXI-Crafting-Guide)
