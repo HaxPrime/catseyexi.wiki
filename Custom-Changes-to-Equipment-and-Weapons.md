@@ -50,6 +50,11 @@ Geomancer has been added to the Morrigan's Attire Set.
 <details><summary><b>Nashira Armor Set<b/></summary>
 Geomancer has been added to the Nashira Armor Set.  
 
+![image](https://user-images.githubusercontent.com/108164867/224450938-5925a545-2748-4def-bc37-ec23bf5f3b41.png)  
+![image](https://user-images.githubusercontent.com/108164867/224450969-12fa54a5-8df6-42d0-87f9-a77514a62edf.png)  
+![image](https://user-images.githubusercontent.com/108164867/224450993-734b0001-034b-46e5-8818-b766db5694fb.png)  
+![image](https://user-images.githubusercontent.com/108164867/224451026-7b29661d-651a-486a-9d1a-83adfb62f409.png)  
+![image](https://user-images.githubusercontent.com/108164867/224451050-89b4e015-5997-4c6d-87f4-82e140a5b18d.png)
 </details>
 <details><summary><b>Skadi's Attire Set<b/></summary>
 Dancer has been added to the Skadi's Attire Set.  
