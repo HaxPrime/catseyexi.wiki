@@ -59,6 +59,11 @@ Geomancer has been added to the Nashira Armor Set.
 <details><summary><b>Skadi's Attire Set<b/></summary>
 Dancer has been added to the Skadi's Attire Set.  
 
+![image](https://user-images.githubusercontent.com/108164867/224451237-f778ba3a-9349-4e0f-90e4-9a6e4c0346b2.png)  
+![image](https://user-images.githubusercontent.com/108164867/224451253-77e17c93-96b2-4f1e-b8d3-85c4045a643b.png)  
+![image](https://user-images.githubusercontent.com/108164867/224451281-dc271287-3ba1-42a3-804d-9e0afd0e504b.png)  
+![image](https://user-images.githubusercontent.com/108164867/224451306-7e30b937-fead-4a67-b20e-d913730cc89f.png)  
+![image](https://user-images.githubusercontent.com/108164867/224451323-7a92d05f-2ad7-4508-af21-eef25d6119c2.png)
 </details>
 
 ### Weapons 
@@ -66,8 +71,14 @@ Dancer has been added to the Skadi's Attire Set.
 <details><summary><b>Mercurial Kris<b/></summary>
 Dancer has been added to the Mercurial Kris.  
 
+![image](https://user-images.githubusercontent.com/108164867/224451465-5f1debae-a80c-4ba8-8370-93151719df6e.png)
+
+
 </details>
 <details><summary><b>Ragnarok<b/></summary>
 Rune Fencer has been added to the Ragnarok.  
+
+![image](https://user-images.githubusercontent.com/108164867/224451515-b05ab3ad-d526-4b69-8653-ab65b4432c94.png)
+
 
 </details>
