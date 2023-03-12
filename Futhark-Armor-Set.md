@@ -1,7 +1,7 @@
 
 ![image](https://user-images.githubusercontent.com/108164867/224545905-d4736b59-be34-48cd-8809-3ec37bce23fa.png)
 
-Our Rune Fencer artifact armor is customized for level 75 gameplay.  
+Our Rune Fencer relic armor is customized for level 75 gameplay.  
 
 ---
 ### [Futhark Bandeau](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops)
