@@ -64,6 +64,29 @@ Dancer has been added to the Skadi's Attire Set.
 ![image](https://user-images.githubusercontent.com/108164867/224451281-dc271287-3ba1-42a3-804d-9e0afd0e504b.png)  
 ![image](https://user-images.githubusercontent.com/108164867/224451306-7e30b937-fead-4a67-b20e-d913730cc89f.png)  
 ![image](https://user-images.githubusercontent.com/108164867/224451323-7a92d05f-2ad7-4508-af21-eef25d6119c2.png)
+</details>  
+
+### Spells  
+
+---
+<details><summary><b>Crusade<b/></summary>  
+
+[Crusade](https://www.bg-wiki.com/ffxi/Crusade) can be used by Rune Fencer at lvl 75. Purchase the scroll from [Brave Ox](https://www.bg-wiki.com/ffxi/Brave_Ox) in [Rabao](https://www.bg-wiki.com/ffxi/Rabao) at (F-7).  
+
+![image](https://user-images.githubusercontent.com/108164867/224523919-3085dd17-16fd-4171-a604-77aef2463145.png)
+
+</details>
+<details><summary><b>Geo-Frailty<b/></summary>
+
+</details>
+<details><summary><b>Geo-Haste<b/></summary>
+
+</details>
+<details><summary><b>Indi-Frailty<b/></summary>
+
+</details>
+<details><summary><b>Indi-Haste<b/></summary>
+
 </details>
 
 ### Weapons 
