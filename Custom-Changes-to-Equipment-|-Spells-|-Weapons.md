@@ -72,25 +72,41 @@ Dancer has been added to the Skadi's Attire Set.
 ---
 <details><summary><b>Crusade<b/></summary>  
 
-[Crusade](https://www.bg-wiki.com/ffxi/Crusade) can be used by Rune Fencer at level 75. Purchase the scroll from [Brave Ox](https://www.bg-wiki.com/ffxi/Brave_Ox) in [Rabao](https://www.bg-wiki.com/ffxi/Rabao) at (F-7).  
+[Crusade](https://www.bg-wiki.com/ffxi/Crusade) can be used by Rune Fencer at level 74. Purchase the scroll from [Brave Ox](https://www.bg-wiki.com/ffxi/Brave_Ox) in [Rabao](https://www.bg-wiki.com/ffxi/Rabao) at (F-7).  
 
 ![image](https://user-images.githubusercontent.com/108164867/224523919-3085dd17-16fd-4171-a604-77aef2463145.png)
 
 </details>
 <details><summary><b>Geo-Frailty<b/></summary>  
 
-This spell is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5). The spell is usable at level 74.
+This spell is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
+The spell is usable at level 74.
 
 ![image](https://user-images.githubusercontent.com/108164867/224524349-0044b353-aa47-4ebe-b082-e1413cda7653.png)
 
 </details>
 <details><summary><b>Geo-Haste<b/></summary>
 
+This spell is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
+The spell is usable at level 74.
+
+![image](https://user-images.githubusercontent.com/108164867/224524479-a3cea914-b080-404e-bf1d-2ca3ecd71a2c.png)
+
 </details>
 <details><summary><b>Indi-Frailty<b/></summary>
 
+This spell is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
+The spell is usable at level 74.
+
+![image](https://user-images.githubusercontent.com/108164867/224524495-9232978a-ef3c-4e7e-93ce-ea2d211ed33d.png)
+
 </details>
 <details><summary><b>Indi-Haste<b/></summary>
+
+This spell is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
+The spell is usable at level 74.
+
+![image](https://user-images.githubusercontent.com/108164867/224524506-e3558703-2292-4bee-b5f6-28c30cefe730.png)
 
 </details>
 
