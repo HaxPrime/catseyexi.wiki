@@ -62,7 +62,7 @@
 * [Puppetmaster Attachments and Artifact Armor](https://github.com/CatsEyeXI/catseyexi/wiki/Puppetmaster-Attachments-&-Artifact-Armor)
 * [Rune Fencer Artifact Armor Quest](https://github.com/CatsEyeXI/catseyexi/wiki/Rune-Fencer-Artifact-Armor-Quest)
 * [Runeist Armor Set](https://github.com/CatsAndBoats/catseyexi/wiki/Runeist-Armor-Set)
-* [Unlocking GEO and RUN](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
+* [Unlocking ****GEO**** and ****RUN****](https://github.com/CatsEyeXI/catseyexi/wiki/Unlocking-GEO-and-RUN-jobs)
 
 #### Systems
 * [Auction House Bot and How it Works](https://github.com/CatsEyeXI/catseyexi/wiki/Auction-House-Bot-(being-phased-out))
