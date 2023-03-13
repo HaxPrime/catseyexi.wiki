@@ -11,22 +11,22 @@ Mnejing is a custom CatsEyeXI NPC located in [Aht Urhgan Whitegate](https://www.
 | <b>Attachment<b/> | <b>Price<b/> | 
 |:---:  |:-----:|   
 | | |
-|[Magniplug](https://www.bg-wiki.com/ffxi/Magniplug)           |82992    |                                                      
-|[Arcanoclutch](https://www.bg-wiki.com/ffxi/Arcanoclutch)        |82992    |                              
-|[Resister II](https://www.bg-wiki.com/ffxi/Resister_II)         |88920    |                              
-|[Auto-Repair Kit III](https://www.bg-wiki.com/ffxi/Auto-Rep._Kit_III) |88920    |                              
-|[Arcanic Cell II](https://www.bg-wiki.com/ffxi/Arcanic_Cell_II)     |88920    |                              
-|[Mana Tank III](https://www.bg-wiki.com/ffxi/Mana_Tank_III)       |88920    |                              
-|[Steam Jacket](https://www.bg-wiki.com/ffxi/Steam_Jacket)        |185250   |                               
-|[Coiler](https://www.bg-wiki.com/ffxi/Coiler)              |185250   |                               
-|[Reactive Shield](https://www.bg-wiki.com/ffxi/Reactive_Shield)     |222300   |                               
-|[Tranquilizer](https://www.bg-wiki.com/ffxi/Tranquilizer)        |222300   |                               
-|[Turbo Charger](https://www.bg-wiki.com/ffxi/Turbo_Charger)       |222300   |                               
-|[Schurzen](https://www.bg-wiki.com/ffxi/Schurzen)            |222300   |                               
-|[Dynamo](https://www.bg-wiki.com/ffxi/Dynamo)              |222300   |                               
-|[Condenser](https://www.bg-wiki.com/ffxi/Condenser)           |222300   |                               
-|[Optic Fiber](https://www.bg-wiki.com/ffxi/Optic_Fiber)         |222300   |                               
-|[Economizer](https://www.bg-wiki.com/ffxi/Economizer)          |222300   |  
+|[Magniplug](https://www.bg-wiki.com/ffxi/Magniplug)           |82,992    |                                                      
+|[Arcanoclutch](https://www.bg-wiki.com/ffxi/Arcanoclutch)        |82,992    |                              
+|[Resister II](https://www.bg-wiki.com/ffxi/Resister_II)         |88,920    |                              
+|[Auto-Repair Kit III](https://www.bg-wiki.com/ffxi/Auto-Rep._Kit_III) |88,920    |                              
+|[Arcanic Cell II](https://www.bg-wiki.com/ffxi/Arcanic_Cell_II)     |88,920    |                              
+|[Mana Tank III](https://www.bg-wiki.com/ffxi/Mana_Tank_III)       |88,920    |                              
+|[Steam Jacket](https://www.bg-wiki.com/ffxi/Steam_Jacket)        |185,250   |                               
+|[Coiler](https://www.bg-wiki.com/ffxi/Coiler)              |185,250   |                               
+|[Reactive Shield](https://www.bg-wiki.com/ffxi/Reactive_Shield)     |222,300   |                               
+|[Tranquilizer](https://www.bg-wiki.com/ffxi/Tranquilizer)        |222,300   |                               
+|[Turbo Charger](https://www.bg-wiki.com/ffxi/Turbo_Charger)       |222,300   |                               
+|[Schurzen](https://www.bg-wiki.com/ffxi/Schurzen)            |222,300   |                               
+|[Dynamo](https://www.bg-wiki.com/ffxi/Dynamo)              |222,300   |                               
+|[Condenser](https://www.bg-wiki.com/ffxi/Condenser)           |222,300   |                               
+|[Optic Fiber](https://www.bg-wiki.com/ffxi/Optic_Fiber)         |222,300   |                               
+|[Economizer](https://www.bg-wiki.com/ffxi/Economizer)          |222,300   |  
 
 ## Corsair AF3 | Against All Odds
 #### Walkthrough
