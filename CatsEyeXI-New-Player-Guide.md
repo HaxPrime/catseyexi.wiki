@@ -241,7 +241,7 @@ https://github.com/CatsAndBoats/catseyexi/wiki/CatsEyeXI-Crafting-Guide
 
 ###### Authors
 
-Toxic [@CatsEyeXI]. 2021. "Welcome to CatsEye XI Server!" _CatsEyeXI_  
+Toxic [@CatsEyeXI]. 2021. "Welcome to CatsEye XI Server!" _CatsEyeXI_    
 Fallen [@CatsEyeXI]. 2022. "CatseyeXI - New Player Guide (v2)" _CatsEyeXI_  
 GM Box [@CatsEyeXI]. 2023. "CatsEyeXI New Player Guide (V3)" _CatsEyeXI_  
 
