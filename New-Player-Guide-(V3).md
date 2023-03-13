@@ -137,8 +137,32 @@ They can be exchanged for items and equipment at the following A.M.A.N. NPCs:
 The sparks exchange amount is capped at 150000 per week, but resets on Sunday. 
 * Fastest way to make gil: exchange Sparks of Eminence for Raptor Trousers (Lv 48) for 216 points.
 * If you are using the sparks addon (approved on this server) you can use the following command:
-    * /addon load sparks
-    * /sparks buyall Raptor Trousers.   
+    * `/addon load sparks`
+    * `/sparks buyall Raptor Trousers`   
 * You can easily sell your gear without having to move by using the [!chef command](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#chef).
 * If you cap all 150000 points every week, and sell the raptor trousers, you should walk away with roughly 3.2 million gil per week.
-    * Don’t let this be your only source of making gil.  You’ll need to find additional ways to make gil as this still isn’t enough to meet all the gearing/crafting requirements you’ll come across.
+    * Don’t let this be your only source of making gil.  You’ll need to find additional ways to make gil as this still isn’t enough to meet all the gearing/crafting requirements you’ll come across.  
+
+### <b><u>Trust Magic<b/><u/>  
+
+The most effective way to level up is by using Trust Magic. These are Alter Egos of NPC’s such as Shanttoto, Prince Trion, Koru-Moru, etc. that are able to be used in battle.
+
+Starting out you can only summon 3 trusts at one time, however there are methods of summoning up to 5 trusts:
+* Levelling a craft to level 60 and talking Momiji at Lower Jeuno fountain in front of the auction house unlocks the ability to summon 4 trusts.
+* Levelling a craft to level 80 and talking to Momija unlocks the ability to summon 5 trusts. 
+    * These provide you with a Rhapsody Key Item.  The level 60 Rhapsody Key Item provides you with a ****permanent 30% more Exp,**** and an even higher rate of combat/magic skill ups.  
+
+#### <u>Initial Trust Guide<u/>  
+Once you hit your first level 5 job (shouldn’t take long with Sprout Beret or an exp ring active), talk to the NPC listed below based on your Home City. Make sure you enable the Obtain an Alter Ego: (Your home City) RoE listed above.
+
+Trust NPCs:
+* Gondebaud - South San d’Oria (L-6)  
+    * Unlocks Trust: Excenmille - Northern San d’Oria (D-9)
+* Wetata - Windurst Woods (G-10)
+    * Unlocks Trust: Kupipi - Heavens Tower (in Windurst Walls)
+* Clarion Star - Port Bastok (K-7)
+    * Unlocks Trust: Naji - Metalworks (J-8)
+
+Once you obtain your first trust, go outside the city and summon him to complete the Obtain an Alter Ego: (Your home City) RoE. You ****MUST**** go back to the most recently talked to NPC to finish the quest and the RoE.
+
+You can also go to each of the other 2 cities and obtain the first Trust, but I would do this after completing the next part of this guide.
