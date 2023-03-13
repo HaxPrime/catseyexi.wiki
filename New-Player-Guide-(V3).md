@@ -238,3 +238,10 @@ For Cooking, you can buy ALL materials to synth to level 100 at vendors around V
 
 It’s recommended you view the crafting guide listed here:
 https://github.com/CatsAndBoats/catseyexi/wiki/CatsEyeXI-Crafting-Guide
+
+###### Authors
+
+Toxic [@CatsEyeXI]. 2021. "Welcome to CatsEye XI Server!" _CatsEyeXI_  
+Fallen [@CatsEyeXI]. 2022. "CatseyeXI - New Player Guide (v2)" _CatsEyeXI_  
+GM Box [@CatsEyeXI]. 2023. "CatseyeXI -New Player Guide (V3)" _CatsEyeXI_  
+
