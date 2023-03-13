@@ -38,3 +38,12 @@ If you want to hit 100 the cheapest/fastest, do cooking.  You can always change 
     * [!mog](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#mog) - opens nomad moogle menu (can only be used in cities)
     * [!signet](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#signet), [!sigil](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#sigil), [!sanction](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#sanction) - these give you the corresponding area buffs. Make sure you keep these up (and the right ones in the right zones).
     * [!chef](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#chef) - a food shop that you can access anywhere. Very handy if you forgot to eat
+### Starting Out  
+#### Gear  
+The very first thing you should do is go grab 2 pieces of gear sold at the [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle).
+When you click on him, choose Foodstuffs, and then scroll to the bottom and buy the [Chocobo Shirt](https://github.com/CatsAndBoats/catseyexi/wiki/Chocobo-Shirt-%7C-Destrier-Beret) (Which has all Accuracies at +50) and the [Destrier Beret](https://github.com/CatsAndBoats/catseyexi/wiki/Chocobo-Shirt-%7C-Destrier-Beret) (Which has regen, refresh, auto reraise, increased skill gain, and increased running speed). This is the most effective, and the only required armor pieces until you get to level 30. 
+
+You can find the Moogle at: 
+* Port San d'Oria (J-9)
+* Port Bastok (K-13)
+* Port Windurst (M-4)
