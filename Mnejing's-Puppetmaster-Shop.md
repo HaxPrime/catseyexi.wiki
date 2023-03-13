@@ -27,5 +27,12 @@ Mnejing is a custom CatsEyeXI NPC located in [Aht Urhgan Whitegate](https://www.
 |Optic Fiber         |222300   |                               
 |Economizer          |222300   |  
 
-## Against All Odds | Corsair AF3
+## Corsair AF3 | Against All Odds
+#### Walkthrough
+* Start the quest [Against All Odds](https://www.bg-wiki.com/ffxi/Against_All_Odds).
+* Speak to Mnejing.
+* You will receive [Corsair's Tricorne](https://www.bg-wiki.com/ffxi/Corsair%27s_Tricorne) and the quest is now complete.  
+
+## Puppetmaster Artifact Attire
+
 
