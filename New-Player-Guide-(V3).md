@@ -53,4 +53,57 @@ Make sure you use your Sprout Beret daily, and get an Empress Band from the Gate
 
 ****Note****: If you created your character before June 2022, you may not have a Sprout Beret in your inventory. You will then need to do the [goblin daily quests ](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)listed on the wiki to earn one.
 
-The [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle) also sells the Kupofried trust for 500k. He has a Corsair’s Roll aura that gives you bonus exp whilst near him.  This does stack with the Experience Point buffs.
+The [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle) also sells the Kupofried trust for 500k. He has a Corsair’s Roll aura that gives you bonus exp whilst near him.  This does stack with the Experience Point buffs.  
+
+#### Records of Eminence (RoE’s)  
+
+The BEST way to gain extra XP while leveling!
+These can be found in the Quest Tab (hit Main Menu button twice to scroll to the second page).
+
+You start RoE’s by going to  
+****Quests > Objective List > Tutorial > Basics > First Steps Forward****  
+and talk to one of the NPC that is listed. This will unlock further RoE Quests.
+
+Next you should accept the following (not mandatory, but very useful):
+
+****Quests > Objective List > Tutorial > Basics****
+1. Heal without using magic - /heal after taking damage
+2. Vanquish One Enemy 
+3. Call Forth an Alter Ego - This part is covered in the Trusts section below.
+
+****Quests > Objective List > Tutorial > Quest 1****  
+1. Obtain an Alter Ego: (Your home City)
+
+****Quests > Objective List > Combat (Wide Area) > Combat (General)****  
+1. Vanquish Multiple Enemies I
+2. Deal 10-20 Damage
+3. Total Damage I
+4. Total Healing I (if you are a healer)
+5. Total Damage Taken I
+6. Weapon Skills I
+
+****Quests > Objective List > Combat (Wide Area) > Combat (Spoils) 1****  
+1. Accept all Spoils (Crystals)
+ (If you’re hitting RoE limit, you can add/remove certain crystals as you need to, like light crystal, dark crystal, depending on what you’re exping on)
+
+****Quests > Objective List > Combat (Wide Area) > Combat (Spoils) 2****  
+Here is a great exp maker. If any mob you are fighting drops any of these items, you should have the Spoil enabled. I will list the ones I nearly always have enabled, but check this periodically if you need to add any others.  
+1. Spoils (Bat Wing)
+2. Spoils (Flint Stone)
+3. Spoils (Rabbit Hide)
+4. Spoils (Honey)
+5. Spoils (Sheep Skin)
+6. Spoils (Lizard Skin) - ****super important levelling 39-75 in Crawler’s Nest.****
+7. Spoils (Treant Bulb)
+8. Spoils (Wild Onion)
+9. Spoils (Sleepshroom)
+10. Spoils (Zinc Ore)
+11. Spoils (Beehive Chip)
+
+****Quests > Objective List > Combat Region) > Conflict: Area****  
+While this one is not currently available when starting out, every new zone you enter will populate with a Conflict: Area RoE, that is very helpful in boosting your exp. Remember to always set the one for the zone you are in!
+
+****Quests > Objective List > Other > Daily Objectives****   
+1. Vanquish Multiple Enemies (D)
+
+****Note****: Certain RoE quests give items. If your inventory is full you will get an error message. Once you make space in inventory you must go to Quest tab Records of Eminence under Current and accept reward on the completed task.
