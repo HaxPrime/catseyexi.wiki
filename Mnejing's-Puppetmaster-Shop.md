@@ -27,3 +27,5 @@ Mnejing is a custom CatsEyeXI NPC located in [Aht Urhgan Whitegate](https://www.
 |Optic Fiber         |222300   |                               
 |Economizer          |222300   |  
 
+## Against All Odds | Corsair AF3
+
