@@ -23,3 +23,18 @@ If you need anything, don’t be afraid to ask in the Catseye linkshell! Let's g
 * https://github.com/CatsAndBoats/catseyexi/wiki
 The wiki for CatsEyeXI. Everything you need to know can be found between this, and the discord. The wiki has detailed documentation for any custom changes on CatsEyeXI. 
 
+### Quick Tips  
+* ****Apururu Unity Leader and Sylvie (UC) are the only ones that are fully coded. Do not choose any others until they are working!****  
+* Daily reset is Japanese Midnight (15:00 UTC, 09:00 CST)  
+* Fastest way to make gil: exchange Sparks of Eminence for items to NPC/sell on AH.  
+    * The sparks exchange amount is capped at 150,000 per week, but resets on Sunday.  
+* Best places to farm vendor items for gil and small AH profit: I found Castle Oztroja drops TONS of gear and spells, quite a bit goes for 10-30k on the AH, or NPC for a fair chunk.  Using the [!chef command](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#chef) to sell these items and scrolls as you go is a nice way to make some pocket change.
+    * This goes for most high-level areas with spellcasters (Sea Serpent's Grotto, etc.)
+* You can obtain a free Relic Weapon for levelling your first craft to 100. 
+* You gain the 4th and 5th Trust slots for getting a craft to level 60 and 80 respectively.
+    * Working on a craft is one of the first things you should be doing once you hit 75!
+If you want to hit 100 the cheapest/fastest, do cooking.  You can always change later.
+* There are a few handy shortcuts that you can use:
+    * [!mog](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#mog) - opens nomad moogle menu (can only be used in cities)
+    * [!signet](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#signet), [!sigil](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#sigil), [!sanction](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#sanction) - these give you the corresponding area buffs. Make sure you keep these up (and the right ones in the right zones).
+    * [!chef](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#chef) - a food shop that you can access anywhere. Very handy if you forgot to eat
