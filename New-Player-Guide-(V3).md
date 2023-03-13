@@ -9,7 +9,7 @@ If you need anything, don’t be afraid to ask in the Catseye linkshell! Let's g
 
 ### <b><u>Important Links<b/><u/>  
 * https://www.catseyexi.com  
-   Features links to access the discord, wiki, and user area. The database tools tab has some very useful features such as 
+   Features links to access the discord, wiki, and user area. The database tools tab has some very useful features such as: 
     * ****Auction House****
     * ****Bazaar Lookup****
     * ****Character Lookup****
@@ -107,3 +107,22 @@ While this one is not currently available when starting out, every new zone you 
 1. Vanquish Multiple Enemies (D)
 
 ****Note****: Certain RoE quests give items. If your inventory is full you will get an error message. Once you make space in inventory you must go to Quest tab Records of Eminence under Current and accept reward on the completed task.
+
+#### <u>Unity RoE’s and joining a Unity<u/>  
+In order to participate, players must satisfy the following:
+
+Players must have completed ****ten**** or more Records of Eminence objectives and then visit one of the following areas:  
+* Southern San d'Oria / Northern San d'Oria / Port San d'Oria
+* Bastok Mines / Bastok Markets / Port Bastok
+* Windurst Waters / Port Windurst / Windurst Woods
+
+Players may then join a Unity by setting the Records of Eminence objective ****All for One****, and speaking to one of the NPCs given below, and selecting a Unity to join:
+* All for One is found under the ****Tutorial**** section of the Records of Eminence menu.
+* Unity Service NPCs:
+    * Urbiolaine in Southern San d'Oria (G-10)
+    * Igsli in Bastok Markets (E-11)
+    * Teldro-Kesdrodo in Windurst Woods (J-10)
+    * Yonolala in Windurst Woods (J-10)
+
+****Note: Apururu (UC) and Sylvie (UC) are the only Unity Leader Trust Magic that are coded.  
+ Please select one from the choices given at this time.****
