@@ -1,13 +1,13 @@
 ---
 ![image](https://user-images.githubusercontent.com/108164867/224587590-876e39b1-1ae6-420b-a156-a83be44b7c25.png)
-### Introduction
+### <b><u>Introduction<b/><u/>
 Depending on if (and when) you played FFXI, a lot has changed over the years.
 
 Whilst this is a level 75 era private server, there are tons of quality of life improvements added to alleviate the grind. Everybody is very friendly, helpful, and proactive. 
 
 If you need anything, don’t be afraid to ask in the Catseye linkshell! Let's get right into it!
 
-### Important Links  
+### <b><u>Important Links<b/><u/>  
 * https://www.catseyexi.com  
    Features links to access the discord, wiki, and user area. The database tools tab has some very useful features such as 
     * ****Auction House****
@@ -23,7 +23,7 @@ If you need anything, don’t be afraid to ask in the Catseye linkshell! Let's g
 * https://github.com/CatsAndBoats/catseyexi/wiki
 The wiki for CatsEyeXI. Everything you need to know can be found between this, and the discord. The wiki has detailed documentation for any custom changes on CatsEyeXI. 
 
-### Quick Tips  
+### <b><u>Quick Tips<b/><u/>  
 * ****Apururu Unity Leader and Sylvie (UC) are the only ones that are fully coded. Do not choose any others until they are working!****  
 * Daily reset is Japanese Midnight (15:00 UTC, 09:00 CST)  
 * Fastest way to make gil: exchange Sparks of Eminence for items to NPC/sell on AH.  
@@ -38,8 +38,8 @@ If you want to hit 100 the cheapest/fastest, do cooking.  You can always change 
     * [!mog](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#mog) - opens nomad moogle menu (can only be used in cities)
     * [!signet](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#signet), [!sigil](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#sigil), [!sanction](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#sanction) - these give you the corresponding area buffs. Make sure you keep these up (and the right ones in the right zones).
     * [!chef](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#chef) - a food shop that you can access anywhere. Very handy if you forgot to eat
-### Starting Out  
-#### Gear  
+### <b><u>Starting Out<b/><u/>  
+#### ****Gear****  
 The very first thing you should do is go grab 2 pieces of gear sold at the [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle).
 When you click on him, choose Foodstuffs, and then scroll to the bottom and buy the [Chocobo Shirt](https://github.com/CatsAndBoats/catseyexi/wiki/Chocobo-Shirt-%7C-Destrier-Beret) (Which has all Accuracies at +50) and the [Destrier Beret](https://github.com/CatsAndBoats/catseyexi/wiki/Chocobo-Shirt-%7C-Destrier-Beret) (Which has regen, refresh, auto reraise, increased skill gain, and increased running speed). This is the most effective, and the only required armor pieces until you get to level 30. 
 
@@ -47,8 +47,8 @@ You can find the Moogle at:
 * Port San d'Oria (J-9)
 * Port Bastok (K-13)
 * Port Windurst (M-4)
-
 #### Experience Points
+#### ****Experience Points****
 Make sure you use your Sprout Beret daily, and get an Empress Band from the Gate Guard once you have enough CP points. Always run with Signet/Sigil/Sanction, depending on where you are exping! 
 
 ****Note****: If you created your character before June 2022, you may not have a Sprout Beret in your inventory. You will then need to do the [goblin daily quests ](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)listed on the wiki to earn one.
