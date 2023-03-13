@@ -125,4 +125,20 @@ Players may then join a Unity by setting the Records of Eminence objective ****A
     * Yonolala in Windurst Woods (J-10)
 
 ****Note: Apururu (UC) and Sylvie (UC) are the only Unity Leader Trust Magic that are coded.  
- Please select one from the choices given at this time.****
+ Please select one from the choices given at this time.****  
+
+#### <u>Spending Sparks of Eminence (Sparks)<u/>  
+
+They can be exchanged for items and equipment at the following A.M.A.N. NPCs:
+* Rolandienne - Southern San d'Oria (G-10)
+* Isakoth - Bastok Markets (E-11)
+* Fhelm Jobeizat - Windurst Woods (J-10)
+
+The sparks exchange amount is capped at 150000 per week, but resets on Sunday. 
+* Fastest way to make gil: exchange Sparks of Eminence for Raptor Trousers (Lv 48) for 216 points.
+* If you are using the sparks addon (approved on this server) you can use the following command:
+    * /addon load sparks
+    * /sparks buyall Raptor Trousers.   
+* You can easily sell your gear without having to move by using the [!chef command](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands#chef).
+* If you cap all 150000 points every week, and sell the raptor trousers, you should walk away with roughly 3.2 million gil per week.
+    * Don’t let this be your only source of making gil.  You’ll need to find additional ways to make gil as this still isn’t enough to meet all the gearing/crafting requirements you’ll come across.
