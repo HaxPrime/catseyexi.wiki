@@ -187,4 +187,38 @@ If for some reason you do not get a Cipher after summoning one of these Trusts (
 
 The [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle) has some very good additional trust ciphers, including; Kupofried, Zeid II, Qultada.  
 
-****Note****: as this is a private server, not all trusts are coded and working 100% the same as retail. Many have been customized and have unique features. Read in detail about our custom [trust magic system](https://github.com/CatsAndBoats/catseyexi/wiki/Trust-Magic) on our wiki.
+****Note****: as this is a private server, not all trusts are coded and working 100% the same as retail. Many have been customized and have unique features. Read in detail about our custom [trust magic system](https://github.com/CatsAndBoats/catseyexi/wiki/Trust-Magic) on our wiki.  
+
+### <b><u>Getting Around Vana'diel<b/><u/>  
+#### <u>Outpost Warps<u/>  
+All Outpost Warps are unlocked from level 1, however your main job must meet the [level requirement](https://www.bg-wiki.com/ffxi/Outpost#Teleportation) for the region to which you wish to teleport.
+
+Outpost Warp NPCs:
+* Conrad - Bastok Mines (K-8)
+* Jeanvirgaud - Northern San d’Oria (L-10)
+* Rottata - Port Windurst (L-4)  
+
+#### <u>Homepoint Crystals<u/>
+Once you initially click on any home point crystal you find, you unlock the ability to teleport to it for a fee. They also restore your HP/MP back to full.
+* Fee’s are lowered 80% by getting a craft to level 60.  
+
+#### <u>Survival Guides<u/>  
+Once you initially click on a survival guide you find, you unlock the ability to teleport to it for a fee of gil or tabs (the currency obtained from completing ground tomes). There are typically 1 Survival Guide in every zone (with some exceptions).  Cities only have 1 Survival Guide located somewhere in the city zones.
+
+#### <u>Chocobos and Mounts<u/>  
+At level 20, head to Jeuno to unlock the ability to ride on Chocobos, and subsequently unlock a Raptor mount that you can summon at-will. An in-depth guide to the quest can be found [here](https://www.bg-wiki.com/ffxi/Chocobo%27s_Wounds), but to summarise:
+  
+
+* Talk to Brutus - Upper Jeuno (G-7) (May need to talk multiple times to trigger the right quest)  
+* Feed the chocobo 4 clumps of gausebit grass  
+    * You only need to wait 1 real-life minute between each feed
+
+Congratulations, you can now ride a Chocobo from any city! The next step is to unlock the Raptor mount. The full guide of how to complete this quest can be found [here](https://www.bg-wiki.com/ffxi/Full_Speed_Ahead!), but to summarise:
+
+* Speak with Mapitoto in Upper Jeuno (G-7) after completing the chocobo quest above
+* Run around Batallia Downs on the mount, looking for the food.
+    * They are located on your map, and they are inside the hills - you have to go in!
+* If the mount slows down (motivation <50%), use /cheer to increase it’s motivation back up
+    * Sometimes the food inside the hills will not load.  You still need to go inside the hills all the way to the center and get the message prompt that your raptor overcame the munchies.  You will need to do this 5 times total, then head over to the west end of Batallia where [Syrillia](https://www.bg-wiki.com/ffxi/Syrillia) is located.
+
+Once you complete the quest, you unlock the ability to use `/mount Raptor` in any zone it’s possible to ride a chocobo in.
