@@ -221,4 +221,20 @@ Congratulations, you can now ride a Chocobo from any city! The next step is to u
 * If the mount slows down (motivation <50%), use /cheer to increase it’s motivation back up
     * Sometimes the food inside the hills will not load.  You still need to go inside the hills all the way to the center and get the message prompt that your raptor overcame the munchies.  You will need to do this 5 times total, then head over to the west end of Batallia where [Syrillia](https://www.bg-wiki.com/ffxi/Syrillia) is located.
 
-Once you complete the quest, you unlock the ability to use `/mount Raptor` in any zone it’s possible to ride a chocobo in.
+Once you complete the quest, you unlock the ability to use `/mount Raptor` in any zone it’s possible to ride a chocobo in.  
+
+#### <u>Unity Warp<u/>  
+You can teleport to certain Wanted areas. Some of the warps have been disabled on this server.  
+### <b><u>Auction House<b/><u/>   
+The AH is pre-stocked with some specific items, most notably crafting tier increase test items, and some materials. Anything that is pre-stocked will have 3 items on the AH, and this restocks every 3 hours.
+
+### <b><u>Crafting<b/><u/>  
+The cheapest craft to level is Cooking, and it’s also typically the fastest.
+* All crafts are relatively quick to level from 1-50, as the crafting kits are sold at the guilds.
+
+You can farm Crystals or Clusters, or buy Clusters from the Curio Vender Moogle for 20k each.
+
+For Cooking, you can buy ALL materials to synth to level 100 at vendors around Vana’diel. As mentioned above. all of the crafting test items are sold at the Auction House.
+
+It’s recommended you view the crafting guide listed here:
+https://github.com/CatsAndBoats/catseyexi/wiki/CatsEyeXI-Crafting-Guide
