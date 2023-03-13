@@ -3,6 +3,7 @@
 
 Mnejing is a custom CatsEyeXI NPC located in [Aht Urhgan Whitegate](https://www.bg-wiki.com/ffxi/Aht_Urhgan_Whitegate) (G-10).  
 * Accepts trades for Puppetmaster artifact attire commission.
+* Gives players the reward for Puppetmaster AF3 quest when requirements are met.
 * Sells otherwise unobtainable Puppetmaster attachments. 
 * Will complete Corsair artifact quest 3, [Against All Odds](https://www.bg-wiki.com/ffxi/Against_All_Odds).
 
@@ -31,8 +32,12 @@ Mnejing is a custom CatsEyeXI NPC located in [Aht Urhgan Whitegate](https://www.
 #### Walkthrough
 * Start the quest [Against All Odds](https://www.bg-wiki.com/ffxi/Against_All_Odds).
 * Speak to Mnejing.
-* You will receive [Corsair's Tricorne](https://www.bg-wiki.com/ffxi/Corsair%27s_Tricorne) and the quest is now complete.  
+* You will receive the [Corsair's Tricorne](https://www.bg-wiki.com/ffxi/Corsair%27s_Tricorne) and the quest is now complete.  
 
 ## Puppetmaster Artifact Attire
-
+### Walkthrough
+#### Puppetry Taj?
+* You must complete the quest [Operation Teatime](https://www.bg-wiki.com/ffxi/Operation_Teatime).
+* Speak to Mnejing.
+* You will receive the [Puppetry Taj](https://www.bg-wiki.com/ffxi/Pup._Taj).
 
