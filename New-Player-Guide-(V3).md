@@ -166,3 +166,25 @@ Trust NPCs:
 Once you obtain your first trust, go outside the city and summon him to complete the Obtain an Alter Ego: (Your home City) RoE. You ****MUST**** go back to the most recently talked to NPC to finish the quest and the RoE.
 
 You can also go to each of the other 2 cities and obtain the first Trust, but I would do this after completing the next part of this guide.
+
+#### <u>RoE Trusts<u/>  
+Upon summoning your first Trust, you will obtain a Cipher of Valaineral’s alter ego. 
+1. Trade this item to a Trust NPC listed above. Once you do this, and after a short cutscene, you will learn Trust: Valaineral. 
+2. You ****MUST**** accept ROE quest:   
+****Quests > Objective List > Tutorial > Basics > Alter Ego: Valaineral****  
+to continue on questline.
+3. Now go outside and summon Valaineral. Because You enabled the RoE quest, upon summoning the Trust you will obtain a Cipher of Mihli’s alter ego. 
+
+If you repeat steps 1-3, you will obtain the following
+1. Valaineral - Paladin / Warrior
+2. Mihli Aliapoh - White Mage
+3. Tenzen - Samurai
+4. Adelheid - Scholar / Black Mage
+5. Joachim - Bard
+
+If for some reason you do not get a Cipher after summoning one of these Trusts (with the exception of Joachim - he is the final Trust obtained via this method) make sure you have the RoE quest relating to the Trust enabled.   
+****Note****: Joachim will not start casting songs until around level 35-40
+
+The [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle) has some very good additional trust ciphers, including; Kupofried, Zeid II, Qultada.  
+
+****Note****: as this is a private server, not all trusts are coded and working 100% the same as retail. Many have been customized and have unique features. Read in detail about our custom [trust magic system](https://github.com/CatsAndBoats/catseyexi/wiki/Trust-Magic) on our wiki.
