@@ -51,6 +51,6 @@ You can find the Moogle at:
 #### Experience Points
 Make sure you use your Sprout Beret daily, and get an Empress Band from the Gate Guard once you have enough CP points. Always run with Signet/Sigil/Sanction, depending on where you are exping! 
 
-Note: If you created your character before June 2022, you may not have a Sprout Beret in your inventory. You will then need to do the [goblin daily quests ](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)listed on the wiki to earn one.
+****Note****: If you created your character before June 2022, you may not have a Sprout Beret in your inventory. You will then need to do the [goblin daily quests ](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System)listed on the wiki to earn one.
 
 The [Curio Vendor Moogle](https://github.com/CatsAndBoats/catseyexi/wiki/Curio-Vendor-Moogle) also sells the Kupofried trust for 500k. He has a Corsair’s Roll aura that gives you bonus exp whilst near him.  This does stack with the Experience Point buffs.
