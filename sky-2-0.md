@@ -42,7 +42,7 @@ Casting any magic of an element matching the Vana’diel day will result in an a
 Many of Genbu’s resistances can be nullified by proccing him using a Samurai 5-step skillchain.
 ### Seiryu
 Alternates between physical and magic shield phases. Players must be careful not to do the wrong type of damage to Seiryu during a phase change, or this can result in healing him.
-If any member of the alliance dies during battle, Seiryu unlocks benediction which can be used when he is under 25%.
+If any member of the alliance dies during battle, Seiryu unlocks benediction which can be used when he is under 25%. Can teleport often.
 Successfully hitting Seiryu with a [Zephyr](https://www.bg-wiki.com/ffxi/Zephyr) will remove some of his resistances and additional effects.
 ### Suzaku
 This battle is a DPS check. Periodically Suzaku will spawn a minion, with a self-destruct timer of 25 seconds. Each time a minion spawns, it will buff Suzaku’s damage rating. The more minions that are allowed to spawn, the higher his damage rating can get.
