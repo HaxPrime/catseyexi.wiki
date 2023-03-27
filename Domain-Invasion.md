@@ -1,3 +1,6 @@
+---  
+![Screenshot 2023-03-27 180758](https://user-images.githubusercontent.com/108164867/228090621-584bd5b2-7c51-4f95-987f-af4f6bb70209.png)
+
 # Welcome to Domain Invasion!
 
 Based off the retail implementation, our domain invasion system will take players through several areas to engage in battle versus formidable foes. All players in the zone will be able to participate, whether they are grouped up or not. Trusts may also be used!
