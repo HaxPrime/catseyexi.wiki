@@ -20,6 +20,13 @@ _**NOTE:** Players can use the !whereisdi command to determine the current locat
 
 ## **Notorious Monsters**
 
+| <b>Enemy<b/> | <b>Zone<b/> |<b>Entrance<b/> | 
+|:---:  |:-----:|  :-----:| 
+|       |       |         |
+|       |       |         |
+|       |       |         | 
+|       |       |         |
+
 **Amphisbaena – Behemoth family, can use:**
 ![Screenshot 2023-03-27 175929](https://user-images.githubusercontent.com/108164867/228394979-5ef1041f-8d7f-49e8-be50-74f194d76bd3.png)
 
