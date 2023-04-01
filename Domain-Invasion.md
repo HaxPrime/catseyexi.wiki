@@ -6,9 +6,25 @@
 Based off the retail implementation, our domain invasion system will take players through several areas to engage in battle versus formidable foes. All players in the zone will be able to participate, whether they are grouped up or not. Trusts may also be used!
 
 ## Entry Points
-* 	**Black Cloud**, Xarcabard (H-8), directly across Teleport-Vazhl crystal
-* 	**Dimensional Portals**: Crag of Holla, Dem, Mea
-* 	**Undulating Confluence**, Qufim Island (G-8), near Home Point #1
+* 	**Black Cloud**   
+    * [Xarcabard](https://www.bg-wiki.com/ffxi/Xarcabard) (H-8) near the Teleport-Vazhl telepoint  
+    * Takes you to the battle in Kamihr Drifts    
+<img src="https://user-images.githubusercontent.com/108164867/229289074-a8c18a72-3f37-4c6a-b268-d8fe35b57610.png" width="600" height="300">
+
+* 	**Dimensional Portals**  
+    * [Konschtat Highlands](https://www.bg-wiki.com/ffxi/Konschtat_Highlands) (I-7) Crag of Dem  
+    * [La Theine Plateau](https://www.bg-wiki.com/ffxi/La_Theine_Plateau) (K-9) Crag of Holla
+    * [Tahrongi Canyon](https://www.bg-wiki.com/ffxi/Tahrongi_Canyon) (I-6) Crag of Mea  
+    * Select Reisenjima
+    * Takes you to the battle in Reisenjima Henge  
+<img src="https://user-images.githubusercontent.com/108164867/229290122-5c957039-87ad-4391-8aff-926cbf95a04f.png" width="600" height="300">
+
+* 	**Undulating Confluence**  
+    * [Qufim Island](https://www.bg-wiki.com/ffxi/Qufim_Island) (G-8) near Home Point #1  
+    * Select Provenance 
+    * Takes you to the battle in Provenance   
+<img src="https://user-images.githubusercontent.com/108164867/229294017-09ef890f-0ded-471c-ac02-61deb5252042.png" width="600" height="300">
+
 
 ## **Basic Information**
 Bosses spawn sequentially in the order above, with a cooldown of 3-5 minutes between them, giving players an opportunity to travel to the next area before the battle begins.
