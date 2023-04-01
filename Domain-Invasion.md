@@ -26,7 +26,7 @@ Based off the retail implementation, our domain invasion system will take player
 <img src="https://user-images.githubusercontent.com/108164867/229294017-09ef890f-0ded-471c-ac02-61deb5252042.png" width="600" height="300">
 
 
-## **Basic Information**
+# **Battle Information**
 Bosses spawn sequentially in the order below, with a cooldown of 3-5 minutes between them, giving players an opportunity to travel to the next area before the battle begins.
 | <b>Enemy<b/> | <b>Zone<b/> |<b>Entrance<b/> | 
 |:---:  |:-----:|  :-----:| 
@@ -35,8 +35,8 @@ Bosses spawn sequentially in the order below, with a cooldown of 3-5 minutes bet
 |  Tortuga     | Reisenjima Henge      | Dimensional Portals        | 
 | Battosai <br/>or<br/> Bahamut    | Provenance      |  Undulating Confluence       |  
 
-Upon admission to the battlefield, each player will receive the effect of Elvorseal. The player must keep this status effect on them through the end of the battle to receive credit. A death will result in loss of this status. Using their escha beads, players can purchase a custom item called a “Pearlscale” (a delicious Mithra fishsnack) to temporarily replace their Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once each boss is defeated, all players in that zone will lose the effect of Elvorseal. This is to prevent people from going AFK in zone while continuing to leech.
-
+Upon admission to the battlefield, each player will receive the effect of Elvorseal. The player must keep this status effect on them through the end of the battle to receive credit. A death will result in loss of this status. Players can purchase a custom item called a “Pearlscale” (a delicious Mithra fishsnack) to temporarily replace their Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once each boss is defeated, all players in that zone will lose the effect of Elvorseal. This is to prevent people from going AFK in zone while continuing to leech.  
+##
 _**NOTE:** Players can use the !whereisdi command to determine the current location of the domain invasion battle._
 
 
