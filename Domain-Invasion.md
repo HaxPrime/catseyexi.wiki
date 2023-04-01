@@ -67,9 +67,12 @@ _**NOTE:** Players can use the !whereisdi command to determine the current locat
 *	Nerve Gas
 
 **??? - ???**
-*	???
+*	???   
+## **Gaining Credit**  
 
-## ****Reward Information:****
+## **Daily Bonus**  
+
+## **Rewards**
 Upon downing each boss, players will be rewarded with a random amount of escha beads which can be stored up to a maximum of 65,535. These beads can be redeemed for consumables, items and weaponskills by Nolan, Norg (I-7). 
 
 | Item | Price (Escha Beads) |  
