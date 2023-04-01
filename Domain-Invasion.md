@@ -42,26 +42,18 @@ _**NOTE:** Players can use the !whereisdi command to determine the current locat
 
 ## **Notorious Monsters**
 
-| <b>Enemy<b/> | <b>Zone<b/> |<b>Entrance<b/> | 
-|:---:  |:-----:|  :-----:| 
-|       |       |         |
-|       |       |         |
-|       |       |         | 
-|       |       |         |
+*  **Amphisbaena** - Behemoth family, can use the following abilities:
+    * Howl
+    * Wild Horn
+    * Thunderbolt
+    * Flame Armor  
+<img src="https://user-images.githubusercontent.com/108164867/228394979-5ef1041f-8d7f-49e8-be50-74f194d76bd3.png" width="600" height="300">  
 
-**Amphisbaena – Behemoth family, can use:**
-![Screenshot 2023-03-27 175929](https://user-images.githubusercontent.com/108164867/228394979-5ef1041f-8d7f-49e8-be50-74f194d76bd3.png)
-
-*  	Howl
-*  	Wild Horn
-*  	Thunderbolt
-*  	Flame Armor
-
-**Tortuga – Adamantoise family, can use:**
-*	Head Butt
-*	Tortoise Stomp
-*	Aqua Breath
-*	High-tier Water spells
+**Tortuga** – Adamantoise family, can use the following abilities and spells:
+    * Head Butt
+    * Tortoise Stomp
+    * Aqua Breath
+    * High-tier Water spells
 
 **Battosai – Hydra family, can use:**
 *	Pyric Blast
