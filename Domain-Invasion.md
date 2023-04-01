@@ -50,21 +50,23 @@ Behemoth family, can use the following abilities:
 * Flame Armor  
 <img src="https://user-images.githubusercontent.com/108164867/228394979-5ef1041f-8d7f-49e8-be50-74f194d76bd3.png" width="600" height="300">  
 
-**Tortuga** – Adamantoise family, can use the following abilities and spells:  
+## **Tortuga**  
+Adamantoise family, can use the following abilities and spells:  
 * Head Butt  
 * Tortoise Stomp  
 * Aqua Breath  
 * High-tier Water spells  
 <img src="https://user-images.githubusercontent.com/108164867/229296655-b7381909-ddf4-4aa4-938e-0f8b81666942.png" width="600" height="300"> 
 
-**Battosai** – Hydra family, can use the following abilities:  
-    * Pyric Blast  
-    * Pyric Bulwark  
-    * Polar Blast  
-    * Polar Bulwark  
-    * Trembling  
-    * Serpentine Tail  
-    * Nerve Gas   
+## **Battosai**  
+Hydra family, can use the following abilities:  
+* Pyric Blast  
+* Pyric Bulwark  
+* Polar Blast  
+* Polar Bulwark  
+* Trembling  
+* Serpentine Tail  
+* Nerve Gas   
 <img src="https://user-images.githubusercontent.com/108164867/229296774-7dbcee62-c25b-477c-9a34-3b1a2f80a976.png" width="600" height="300"> 
 
 **??? - ???**
