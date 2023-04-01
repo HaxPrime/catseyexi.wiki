@@ -67,11 +67,15 @@ Hydra family, can use the following abilities:
 * Trembling  
 * Serpentine Tail  
 * Nerve Gas   
-<img src="https://user-images.githubusercontent.com/108164867/229296774-7dbcee62-c25b-477c-9a34-3b1a2f80a976.png" width="600" height="300"> 
+<img src="https://user-images.githubusercontent.com/108164867/229296774-7dbcee62-c25b-477c-9a34-3b1a2f80a976.png" width="600" height="300">  
+
+## **Bahamut**  
+Avatar family, can use the following abilities:  
+* ? 
 
 **??? - ???**
 *	???   
-## **Gaining Credit**  
+# **Gaining Credit**  
 
 ## **Daily Bonus**  
 
