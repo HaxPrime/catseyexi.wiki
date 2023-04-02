@@ -28,12 +28,12 @@ Based off the retail implementation, our domain invasion system will take player
 
 # **Battle Information**
 Bosses spawn sequentially in the order below, with a cooldown of 3-5 minutes between them, giving players an opportunity to travel to the next area before the battle begins.
-| <b>Enemy<b/> | <b>Zone<b/> |<b>Entrance<b/> | 
-|:---:  |:-----:|  :-----:| 
-|       |       |         |
-| Amphisbaena      | Kamihr Drifts      | Black Cloud        |
-|  Tortuga     | Reisenjima Henge      | Dimensional Portals        | 
-| Battosai <br/>or<br/> Bahamut    | Provenance      |  Undulating Confluence       |  
+| <b>Order<b/>| <b>Enemy<b/> | <b>Zone<b/> |<b>Entrance<b/> | 
+|:---:|:---:  |:-----:|  :-----:| 
+| |       |       |         |
+|1st| Amphisbaena      | [Kamihr Drifts](https://www.bg-wiki.com/ffxi/Kamihr_Drifts)      | Black Cloud        |
+|2nd|  Tortuga     | [Reisenjima Henge](https://www.bg-wiki.com/ffxi/Reisenjima_Henge)      | Dimensional Portals        | 
+|3rd| Battosai <br/>or<br/> Bahamut    | [Provenance](https://www.bg-wiki.com/ffxi/Provenance)      |  Undulating Confluence       |  
 
 Upon admission to the battlefield, each player will receive the effect of Elvorseal. The player must keep this status effect on them through the end of the battle to receive credit. A death will result in loss of this status. Players can purchase a custom item called a “Pearlscale” (a delicious Mithra fishsnack) to temporarily replace their Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once each boss is defeated, all players in that zone will lose the effect of Elvorseal. This is to prevent people from going AFK in zone while continuing to leech.  
 ##
@@ -69,12 +69,16 @@ Hydra family, can use the following abilities:
 * Nerve Gas   
 <img src="https://user-images.githubusercontent.com/108164867/229296774-7dbcee62-c25b-477c-9a34-3b1a2f80a976.png" width="600" height="300">  
 
-## **Bahamut**  
-Avatar family, can use the following abilities:  
-* ? 
+## **Bahamut**   
+May rarely appear instead of Battosai.  
+Avatar family, can use the following abilities and spells:    
+* Mega Flare  
+* Giga Flare  
+* High-tier enfeebling spells   
+* High-tier Fire spells  
+* High-tier Healing spells  
+<img src="https://user-images.githubusercontent.com/108164867/229343877-f2e844db-e5f6-42f1-89e1-b60fe1c98eff.png" width="600" height="300">  
 
-**??? - ???**
-*	???   
 # **Gaining Credit**  
 
 ## **Daily Bonus**  
