@@ -43,6 +43,11 @@ Bosses spawn sequentially in the order below, with a cooldown of 3-5 minutes bet
 |4th| Helga | [Ra'Kaznar Turris](https://www.bg-wiki.com/ffxi/Ra%27Kaznar_Turris) | Lower Jeuno Waypoint |
 
 Upon admission to the battlefield, each player will receive the effect of Elvorseal. The player must keep this status effect on them through the end of the battle to receive credit. A death will result in loss of this status. Players can purchase a custom item called a “Pearlscale” (a delicious Mithra fishsnack) to temporarily replace their Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once each boss is defeated, all players in that zone will lose the effect of Elvorseal. This is to prevent people from going AFK in zone while continuing to leech.  
+todo:
+when battle ends you warp out unless you had elvorseal  
+pic of pearlscale  
+
+
 ##
 _**NOTE:** Players can use the !whereisdi command to determine the current location of the domain invasion battle._
 
