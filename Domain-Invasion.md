@@ -86,6 +86,13 @@ Avatar family, can use the following abilities and spells:
 * High-tier Healing spells  
 <img src="https://user-images.githubusercontent.com/108164867/229343877-f2e844db-e5f6-42f1-89e1-b60fe1c98eff.png" width="600" height="300">  
 
+## **Helga**  
+Belladonna family, can use the following abilities and spells:  
+* Comet, meteor, impact, slowga, and dispelga
+* Has a unique battle mechanic  
+<img src="https://user-images.githubusercontent.com/108164867/229346703-1174bc0c-c52f-4a41-8840-7209e9eb0cbd.png" width="600" height="300"> 
+
+
 # **Gaining Credit**  
 
 ## **Daily Bonus**  
