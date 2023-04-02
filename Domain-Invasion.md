@@ -42,12 +42,13 @@ Bosses spawn sequentially in the order below, with a cooldown of 3-5 minutes bet
 |3rd| Battosai <br/>or<br/> Bahamut    | [Provenance](https://www.bg-wiki.com/ffxi/Provenance)      |  Undulating Confluence       |  
 |4th| Helga | [Ra'Kaznar Turris](https://www.bg-wiki.com/ffxi/Ra%27Kaznar_Turris) | Lower Jeuno Waypoint |
 
-Upon admission to the battlefield, each player will receive the effect of Elvorseal. The player must keep this status effect on them through the end of the battle to receive credit. A death will result in loss of this status. Players can purchase a custom item called a “Pearlscale” (a delicious Mithra fishsnack) to temporarily replace their Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once each boss is defeated, all players in that zone will lose the effect of Elvorseal. This is to prevent people from going AFK in zone while continuing to leech.  
+Upon admission to the battlefield, each player will receive the effect of Elvorseal. The player must keep this status effect on them through the end of the battle to receive credit. A death will result in loss of this status.   
+## **Pearlscale**
+![image](https://user-images.githubusercontent.com/108164867/229382940-bf496485-e1ff-413e-8b48-46fc78ce6835.png)
 
-todo:
-when battle ends you warp out unless you had elvorseal  
-pic of pearlscale  
+Players can purchase a custom item called Pearlscale from Nolan in Norg (I-7). Using this item will replace your Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once each boss is defeated, all players in that zone will lose the effect of Elvorseal.  
 
+:warning:**WARNING**:warning: Players that do not have the Elvorseal status when the notorious monster dies will be instantly warped from the battlefield to their homepoint. This is a counter measure against being away from keyboard in these battlefields.  
 
 ##
 _**NOTE:** Players can use the !whereisdi command to determine the current location of the domain invasion battle._
