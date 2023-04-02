@@ -90,7 +90,7 @@ Avatar family, can use the following abilities and spells:
 Belladonna family, can use the following abilities and spells:  
 * Comet, meteor, impact, slowga, and dispelga
 * Has a unique battle mechanic  
-<img src="https://user-images.githubusercontent.com/108164867/229346703-1174bc0c-c52f-4a41-8840-7209e9eb0cbd.png" width="600" height="300"> 
+<img src="https://user-images.githubusercontent.com/108164867/229347334-f783641d-893e-4c88-9d7a-20945cfb09fe.png" width="600" height="300"> 
 
 
 # **Gaining Credit**  
