@@ -126,31 +126,31 @@ All domain invasion notorious monsters have an escha bead reward bonus dependent
 
 You can exchange your escha beads for powerful items, crafting materials, or [aeonic weapon skill unlocks](https://github.com/CatsAndBoats/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock) from Nolan located in [Norg](https://www.bg-wiki.com/ffxi/Norg) (I-7).
 
-| Reward |Amount<br />of<br /> Escha Beads |  
+| ****Reward**** |****Escha Beads**** |  
 |     :---:    |     :---:      |
 |||
-Pearlscale | 250 |
-Siren's hair | 5,000 |
-Scintillant ingot | 5,000|
-Teleport ring: Holla | 5,000 |
-Teleport ring: Mea | 5,000 |
-Teleport ring: Dem | 5,000 |
-Emico mantle | 10,000 |
-Crested torque | 10,000 |
-Setae ring | 10,000 |
-Megasco earring | 10,000 |
-Salire belt | 10,000 |
-Charitoni sling | 10,000 |
-Dew silk cape  | 10,000 |
-Adsilio boots | 10,000 |
-Fylgja torque | 15,000 |
-Dew silk cape +1 | 15,000 |
-Adsilio boots +1 | 15,000 |
-Carver's torque | 15,000 |
-Tanner's torque | 15,000 |
-Smithy's torque | 15,000 |
-Goldsmith's torque | 15,000 |
-Boneworker's torque | 15,000 |
-Weaver's torque | 15,000 |
-Fylgja torque +1 | 25,000 |
-Aeonic Weapon skills | 50,000 |
+[Pearlscale](https://www.bg-wiki.com/ffxi/Pearlscale) | 250 |
+[Siren's hair](https://www.bg-wiki.com/ffxi/Siren%27s_Hair) | 5,000 |
+[Scintillant ingot](https://www.bg-wiki.com/ffxi/Scintillant_Ingot) | 5,000|
+[Teleport ring: Holla](https://www.bg-wiki.com/ffxi/Holla_Ring) | 5,000 |
+[Teleport ring: Mea](https://www.bg-wiki.com/ffxi/Mea_Ring) | 5,000 |
+[Teleport ring: Dem](https://www.bg-wiki.com/ffxi/Dem_Ring) | 5,000 |
+[Emico mantle](https://www.bg-wiki.com/ffxi/Emico_Mantle) | 10,000 |
+[Crested torque](https://www.bg-wiki.com/ffxi/Crested_Torque) | 10,000 |
+[Setae ring](https://www.bg-wiki.com/ffxi/Setae_Ring) | 10,000 |
+[Megasco earring](https://www.bg-wiki.com/ffxi/Megasco_Earring) | 10,000 |
+[Salire belt](https://www.bg-wiki.com/ffxi/Salire_Belt) | 10,000 |
+[Charitoni sling](https://www.bg-wiki.com/ffxi/Charitoni_Sling) | 10,000 |
+[Dew silk cape](https://www.bg-wiki.com/ffxi/Dew_Silk_Cape)  | 10,000 |
+[Adsilio boots](https://www.bg-wiki.com/ffxi/Adsilio_Boots) | 10,000 |
+[Fylgja torque](https://www.bg-wiki.com/ffxi/Fylgja_Torque) | 15,000 |
+[Dew silk cape +1](https://www.bg-wiki.com/ffxi/Dew_Silk_Cape_%2B1) | 15,000 |
+[Adsilio boots +1](https://www.bg-wiki.com/ffxi/Adsilio_Boots_%2B1) | 15,000 |
+[Carver's torque](https://www.bg-wiki.com/ffxi/Carver%27s_Torque) | 15,000 |
+[Tanner's torque](https://www.bg-wiki.com/ffxi/Tanner%27s_Torque) | 15,000 |
+[Smithy's torque](https://www.bg-wiki.com/ffxi/Smithy%27s_Torque) | 15,000 |
+[Goldsmith's torque](https://www.bg-wiki.com/ffxi/Goldsm._Torque) | 15,000 |
+[Boneworker's torque](https://www.bg-wiki.com/ffxi/Bone._Torque) | 15,000 |
+[Weaver's torque](https://www.bg-wiki.com/ffxi/Weaver%27s_Torque) | 15,000 |
+[Fylgja torque +1](https://www.bg-wiki.com/ffxi/Fylgja_Torque_%2B1) | 25,000 |
+[Aeonic Weapon skills](https://github.com/CatsAndBoats/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock) | 50,000 |
