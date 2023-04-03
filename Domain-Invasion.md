@@ -102,7 +102,8 @@ Belladonna family, can use the following abilities and spells:
 
 
 # **Gaining Credit**  
-To earn escha beads you must take offensive actions against the notorious monster. Your actions are counted and will determine your escha bead reward. Do more damage and you will earn more beads. 
+To earn escha beads you must take offensive actions against the notorious monster. Your actions are counted and will determine your escha bead reward. Each action including auto attacks, spells, and abilities will give different amount of points that factor into your % of beads earned. Pets and trusts actions count towards their master/summoner.
+
 
 ## **Daily Bonus**  
 
