@@ -124,7 +124,7 @@ All domain invasion notorious monsters have an escha bead reward bonus dependent
 
 
 
-You can exchange your escha beads for powerful items, crafting materials, or aeonic weapon skill unlocks from Nolan located in [Norg](https://www.bg-wiki.com/ffxi/Norg) (I-7).
+You can exchange your escha beads for powerful items, crafting materials, or [aeonic weapon skill unlocks](https://github.com/CatsAndBoats/catseyexi/wiki/Breaking-Through-%7C-Aeonic-Weaponskill-Unlock) from Nolan located in [Norg](https://www.bg-wiki.com/ffxi/Norg) (I-7).
 
 | Item |Amount<br />of<br /> Escha Beads |  
 |     :---:    |     :---:      |
