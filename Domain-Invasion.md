@@ -50,8 +50,8 @@ Players can purchase a custom item called Pearlscale from Nolan in [Norg](https:
 
 :warning:**WARNING**:warning: Players that do not have the Elvorseal status when the notorious monster dies will be instantly warped from the battlefield to their homepoint. This is a counter measure to stop players from being away from keyboard in these battlefields.  
 
-##
-_**NOTE:** Players can use the !whereisdi command to determine the current location of the domain invasion battle._
+## Battle Updates
+Players can use the `!whereisdi` [custom command](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands) to determine the current location of the active domain invasion battle.
 
 
 # **Notorious Monsters**
