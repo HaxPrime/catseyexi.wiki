@@ -102,13 +102,22 @@ Belladonna family, can use the following abilities and spells:
 
 
 # **Gaining Credit**  
-To earn escha beads you must take offensive actions against the notorious monster. Your actions are counted and will determine your escha bead reward. Each action, including auto attacks, spells, and abilities, will give different amounts of points that factor into your escha bead reward. Pet and trust actions count towards the player character that summoned them.
+To earn escha beads you must take offensive actions against the notorious monster. Your actions are counted and will determine your escha bead reward. Each action, including auto attacks, spells, and abilities, will give different amounts of points that factor into your escha bead reward. Pet and trust actions count towards the player character that summoned them.  
 
 
 ## **Daily Quest Bonus**  
-All domain invasion notorious monsters have a escha bead reward bonus dependent on the amount of [daily quests](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System) done: +10% * daily_quests_done.
+All domain invasion notorious monsters have an escha bead reward bonus dependent on the amount of [daily quests](https://github.com/CatsAndBoats/catseyexi/wiki/Daily-Quest-System) completed for the day. This bonus is cumulative and resets everyday at JP midnight. 
 
-The esc
+| **Daily Quest<br />Completed** | **Escha Bead <br />Reward Bonus** |  
+|:---:|:---:|  
+|||
+|1  |+ 10 % escha bead reward |
+| 2 | + 20 % escha bead reward |
+| 3 | + 30 % escha bead reward |
+| 4 | + 40 % escha bead reward |
+| 5 | + 50 % escha bead reward |
+
+
 ## **Rewards**
 Upon downing each notorious monster, players will be rewarded with a random amount of escha beads which can be stored up to a maximum of 65,535. These beads can be redeemed for consumables, items and weaponskills by Nolan, Norg (I-7). 
 
