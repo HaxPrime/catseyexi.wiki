@@ -119,7 +119,7 @@ All domain invasion notorious monsters have an escha bead reward bonus dependent
 | 5 | + 50 % escha bead reward |
 
 
-## **Escha Bead Exchange**
+# **Escha Bead Exchange**
 <img src="https://user-images.githubusercontent.com/108164867/229402473-1199bfb5-be52-4dbb-8b9d-1641e219a999.png" width="600" height="300">  
 You can exchange your escha beads for powerful items, crafting materials ,or aeonic weaponskill unlocks from Nolan, Norg (I-7). 
 
