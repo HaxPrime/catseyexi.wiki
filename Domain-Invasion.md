@@ -48,7 +48,8 @@ Upon admission to the battlefield, each player will receive the effect of Elvors
 
 Players can purchase a custom item called Pearlscale from Nolan in [Norg](https://www.bg-wiki.com/ffxi/Norg) (I-7). Using this item will replace your Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once the notorious monster is defeated all players in that zone will lose the effect of Elvorseal. Escha beads will be rewarded and treasure may drop. See [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops) for potential treasure.
 
-:warning:**WARNING**:warning: Players that do not have the Elvorseal status when the notorious monster dies will be instantly warped from the battlefield to their homepoint. This is a counter measure to stop players from being away from keyboard in these battlefields.  
+:warning:**WARNING**:warning:  
+ Players that do not have the Elvorseal status when the notorious monster dies will be instantly warped from the battlefield to their homepoint. This is a counter measure to stop players from being away from keyboard in these battlefields.  
 
 ## Battle Updates
 Players can use the `!whereisdi` [custom command](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Commands) to determine the current location of the active domain invasion battle.
