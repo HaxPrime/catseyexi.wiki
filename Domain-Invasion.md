@@ -33,7 +33,7 @@ Based off the retail implementation, our domain invasion system will take player
 
 
 # **Battle Information**
-Bosses spawn sequentially in the order below, with a cooldown of 3-5 minutes between them, giving players an opportunity to travel to the next area before the battle begins.
+Notorious monsters spawn sequentially in the order below, with a cooldown of 3-5 minutes between them, giving players an opportunity to travel to the next area before the battle begins.
 | <b>Order<b/>| <b>Enemy<b/> | <b>Zone<b/> |<b>Entrance<b/> | 
 |:---:|:---:  |:-----:|  :-----:| 
 | |       |       |         |
@@ -46,7 +46,7 @@ Upon admission to the battlefield, each player will receive the effect of Elvors
 ## **Pearlscale**
 ![image](https://user-images.githubusercontent.com/108164867/229382940-bf496485-e1ff-413e-8b48-46fc78ce6835.png)
 
-Players can purchase a custom item called Pearlscale from Nolan in Norg (I-7). Using this item will replace your Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once the boss is defeated all players in that zone will lose the effect of Elvorseal. Escha beads will be rewarded and treasure may drop. See [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops) for potenial treasure.
+Players can purchase a custom item called Pearlscale from Nolan in Norg (I-7). Using this item will replace your Elvorseal status. We strongly encourage players to keep a few of these on hand once they’ve accumulated enough points. Once the notorious monster is defeated all players in that zone will lose the effect of Elvorseal. Escha beads will be rewarded and treasure may drop. See [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops) for potenial treasure.
 
 :warning:**WARNING**:warning: Players that do not have the Elvorseal status when the notorious monster dies will be instantly warped from the battlefield to their homepoint. This is a counter measure against being away from keyboard in these battlefields.  
 
@@ -105,7 +105,7 @@ Belladonna family, can use the following abilities and spells:
 ## **Daily Bonus**  
 
 ## **Rewards**
-Upon downing each boss, players will be rewarded with a random amount of escha beads which can be stored up to a maximum of 65,535. These beads can be redeemed for consumables, items and weaponskills by Nolan, Norg (I-7). 
+Upon downing each notorious monster, players will be rewarded with a random amount of escha beads which can be stored up to a maximum of 65,535. These beads can be redeemed for consumables, items and weaponskills by Nolan, Norg (I-7). 
 
 | Item | Price (Escha Beads) |  
 |     :---:    |     :---:      |
