@@ -37,7 +37,7 @@ Notorious monsters spawn sequentially in the order below, with a cooldown of 3-5
 | <b>Order<b/>| <b>Enemy<b/> | <b>Zone<b/> |<b>Entrance<b/> | 
 |:---:|:---:  |:-----:|  :-----:| 
 | |       |       |         |
-|1st| Amphisbaena      | [Kamihr Drifts](https://www.bg-wiki.com/ffxi/Kamihr_Drifts)      | Black Cloud        |
+|1st| Amphisbaena      | [Kamihr Drifts](https://www.bg-wiki.com/ffxi/Kamihr_Drifts)      | [Black Cloud](https://github.com/HaxPrime/catseyexi/wiki/Domain-Invasion#black-cloud)        |
 |2nd|  Tortuga     | [Reisenjima Henge](https://www.bg-wiki.com/ffxi/Reisenjima_Henge)      | Dimensional Portals        | 
 |3rd| Battosai <br/>or<br/> Bahamut    | [Provenance](https://www.bg-wiki.com/ffxi/Provenance)      |  Undulating Confluence       |  
 |4th| Helga | [Ra'Kaznar Turris](https://www.bg-wiki.com/ffxi/Ra%27Kaznar_Turris) | Lower Jeuno Waypoint |
