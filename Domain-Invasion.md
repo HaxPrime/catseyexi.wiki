@@ -123,27 +123,29 @@ Upon downing each notorious monster, players will be rewarded with a random amou
 
 | Item | Price (Escha Beads) |  
 |     :---:    |     :---:      |
+|||
 Pearlscale | 250 |
-Siren's hair | 5000 |
-Teleport ring: Holla | 5000 |
-Teleport ring: Mea | 5000 |
-Teleport ring: Dem | 5000 |
-Emico mantle | 10000 |
-Crested torque | 10000 |
-Setae ring | 10000 |
-Megasco earring | 10000 |
-Salire belt | 10000 |
-Charitoni sling | 10000 |
-Dew silk cape  | 10000 |
-Adsilio boots | 10000 |
-Fylgja torque | 15000 |
-Dew silk cape +1 | 15000 |
-Adsilio boots +1 | 15000 |
-Carver's torque | 15000 |
-Tanner's torque | 15000 |
-Smithy's torque | 15000 |
-Goldsmith's torque | 15000 |
-Boneworker's torque | 15000 |
-Weaver's torque | 15000 |
-Fylgja torque +1 | 25000 |
-Aeonic Weaponskills | 50000 |
+Siren's hair | 5,000 |
+Scintillant ingot | 5,000|
+Teleport ring: Holla | 5,000 |
+Teleport ring: Mea | 5,000 |
+Teleport ring: Dem | 5,000 |
+Emico mantle | 10,000 |
+Crested torque | 10,000 |
+Setae ring | 10,000 |
+Megasco earring | 10,000 |
+Salire belt | 10,000 |
+Charitoni sling | 10,000 |
+Dew silk cape  | 10,000 |
+Adsilio boots | 10,000 |
+Fylgja torque | 15,000 |
+Dew silk cape +1 | 15,000 |
+Adsilio boots +1 | 15,000 |
+Carver's torque | 15,000 |
+Tanner's torque | 15,000 |
+Smithy's torque | 15,000 |
+Goldsmith's torque | 15,000 |
+Boneworker's torque | 15,000 |
+Weaver's torque | 15,000 |
+Fylgja torque +1 | 25,000 |
+Aeonic Weaponskills | 50,000 |
