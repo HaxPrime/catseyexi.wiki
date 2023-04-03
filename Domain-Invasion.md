@@ -120,11 +120,14 @@ All domain invasion notorious monsters have an escha bead reward bonus dependent
 
 
 # **Escha Bead Exchange**
-<img src="https://user-images.githubusercontent.com/108164867/229402473-1199bfb5-be52-4dbb-8b9d-1641e219a999.png" width="600" height="300">  
-You can exchange your escha beads for powerful items, crafting materials ,or aeonic weaponskill unlocks from Nolan, Norg (I-7). 
+<img src="https://user-images.githubusercontent.com/108164867/229403491-a926b92c-dd7d-438c-a68a-6d26b06f90ca.png" width="600" height="300">  
 
 
-| Item | Price (Escha Beads) |  
+
+You can exchange your escha beads for powerful items, crafting materials, or aeonic weapon skill unlocks from Nolan, [Norg](https://www.bg-wiki.com/ffxi/Norg) (I-7).
+
+
+| Item | Escha Beads |  
 |     :---:    |     :---:      |
 |||
 Pearlscale | 250 |
@@ -151,4 +154,4 @@ Goldsmith's torque | 15,000 |
 Boneworker's torque | 15,000 |
 Weaver's torque | 15,000 |
 Fylgja torque +1 | 25,000 |
-Aeonic Weaponskills | 50,000 |
+Aeonic Weapon skills | 50,000 |
