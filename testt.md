@@ -1,45 +1,14 @@
-### You're Breathtaking
+# Ares' Armor
 
-<img align="left" width="100" height="100"padding: 25px src="https://media.tenor.com/images/6a136e1c2d7b30298a5b657348097a60/tenor.gif">    
+<img src="https://user-images.githubusercontent.com/108164867/224527942-99156738-2ae7-4fe7-a7ab-0dd72acb2848.png" align="left">
 
-![image](https://user-images.githubusercontent.com/108164867/224527942-99156738-2ae7-4fe7-a7ab-0dd72acb2848.png)
-
-| **Addons**    |          | **Plug-ins**|
-| ------------- |----------|------------|
-| autojoin      |          |ashitacast     |
-| blumon        |          |dashcam        |
-| blusets       |          |dats           |
-| checker       |          |deeps          |
-| clock         |          |duration       |
-| debuff        |          |hardwaremouse  |
-| distance      |          |legacyac       |
-| drawdistance  |          |lootwhore      |  
-| enternity     |          |minimap        |
-| fastcs        |          |multisend      |
-| filters       |          |screenshot     |
-| find          |          |shorthand      |
-| findall       |          |statustimers   |
-| fps           |          |watchexp       |      
-| hxui          |
-| ibar          |
-| macrofix      |
-| mapdot        |
-| mobdb         |
-| npcit         |
-| pbar          |
-| petinfo       |
-| points        |
-| pupsets       |
-| recast        |
-| rolltracker   |
-| scoreboard    |
-| sellnpc       |
-| sexchange     |
-| skillchains   |
-| sparks        |
-| status        |
-| timers        |
-| timestamp     |
-| tparty        |
-| xipivot       |         
+|**Level 15**|**Level 25**|**Level 35**|**Required Material**|**Imperial Currency**|Reward
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|||||||
+|   |   |   |   |   |[Ares' Mask](https://www.bg-wiki.com/ffxi/Ares%27_Mask)|
+|   |   |   |   |   |[Ares' Cuirass](https://www.bg-wiki.com/ffxi/Ares%27_Cuirass)|
+|   |   |   |   |   |[Ares' Gauntlets](https://www.bg-wiki.com/ffxi/Ares%27_Gauntlets)|
+|   |   |   |   |   |[Ares' Flanchard](https://www.bg-wiki.com/ffxi/Ares%27_Flanchard)|
+|   |   |   |   |   |[Ares' Sollerets](https://www.bg-wiki.com/ffxi/Ares%27_Sollerets)|
+    
  
