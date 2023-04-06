@@ -1,6 +1,6 @@
 # Ares' Armor
 
-<img src="https://user-images.githubusercontent.com/108164867/230210736-fd84b417-cf39-4d6a-907a-5c9f4e3a19ea.png" width="350" height="500" align="left">
+<img src="https://user-images.githubusercontent.com/108164867/230210736-fd84b417-cf39-4d6a-907a-5c9f4e3a19ea.png" width="250" height="400" align="left">
 
 |**Level 15**|**Level 25**|**Level 35**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
