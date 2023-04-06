@@ -1,7 +1,5 @@
 # Ares' Armor
 
-<img src="https://user-images.githubusercontent.com/108164867/230210736-fd84b417-cf39-4d6a-907a-5c9f4e3a19ea.png" width="300" height="500">   
-
 
 Equippable by: [WAR](https://www.bg-wiki.com/ffxi/WAR)/[DRK](https://www.bg-wiki.com/ffxi/DRK)/[PLD](https://www.bg-wiki.com/ffxi/PLD)/[DRG](https://www.bg-wiki.com/ffxi/DRG)  
 
