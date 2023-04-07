@@ -3,7 +3,6 @@ $${\color{red}Preview  text}$$
 
 Equippable by: [WAR](https://www.bg-wiki.com/ffxi/WAR)/[DRK](https://www.bg-wiki.com/ffxi/DRK)/[PLD](https://www.bg-wiki.com/ffxi/PLD)/[DRG](https://www.bg-wiki.com/ffxi/DRG)  
 
-
 |**Level 15 Base<br/>Zone<br/>Monster**|**Level 25 Base<br/>Zone<br/>Monster**|**Level 35 Base<br/>Zone<br/>Monster**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||
