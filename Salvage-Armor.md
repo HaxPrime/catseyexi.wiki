@@ -16,7 +16,7 @@ This NPC will create your final form salvage equipment if you trade him the thre
 ## Ares' Armor
 
 
-Equippable by: [WAR](https://www.bg-wiki.com/ffxi/WAR)/[DRK](https://www.bg-wiki.com/ffxi/DRK)/[PLD](https://www.bg-wiki.com/ffxi/PLD)/[DRG](https://www.bg-wiki.com/ffxi/DRG)  
+Equippable by: [WAR](https://www.bg-wiki.com/ffxi/WAR)/[DRK](https://www.bg-wiki.com/ffxi/DRK)/[PLD](https://www.bg-wiki.com/ffxi/PLD)/[DRG](https://www.bg-wiki.com/ffxi/DRG) + [RUN](https://www.bg-wiki.com/ffxi/Rune_Fencer)
 
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -28,21 +28,21 @@ Equippable by: [WAR](https://www.bg-wiki.com/ffxi/WAR)/[DRK](https://www.bg-wiki
 |[Enyo's Leggings](https://www.bg-wiki.com/ffxi/Enyo%27s_Leggings)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Suzaku 10%|[Phobos's Sabatons](https://www.bg-wiki.com/ffxi/Phobos%27s_Sabat.)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Seiryu 10%|[Deimos's Leggings](https://www.bg-wiki.com/ffxi/Deimos%27s_Leggings)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Byakko 10%|[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Ares' Sollerets](https://www.bg-wiki.com/ffxi/Ares%27_Sollerets)|
 
 ## Marduk's Attire
-Equippable by: [WHM](https://www.bg-wiki.com/ffxi/WHM)/[BRD](https://www.bg-wiki.com/ffxi/BRD)/[SMN](https://www.bg-wiki.com/ffxi/SMN)  
+Equippable by: [WHM](https://www.bg-wiki.com/ffxi/WHM)/[BRD](https://www.bg-wiki.com/ffxi/BRD)/[SMN](https://www.bg-wiki.com/ffxi/SMN) + [SCH](https://www.bg-wiki.com/ffxi/Scholar)
 
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||
 ## Morrigan's Attire
 
-Equippable by: [BLM](https://www.bg-wiki.com/ffxi/BLM)/[RDM](https://www.bg-wiki.com/ffxi/RDM)/[BLU](https://www.bg-wiki.com/ffxi/BLU)  
+Equippable by: [BLM](https://www.bg-wiki.com/ffxi/BLM)/[RDM](https://www.bg-wiki.com/ffxi/RDM)/[BLU](https://www.bg-wiki.com/ffxi/BLU) + [GEO](https://www.bg-wiki.com/ffxi/Geomancer)
 
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||
 ## Skadi's Attire
 
-Equippable by: [THF](https://www.bg-wiki.com/ffxi/THF)/[RNG](https://www.bg-wiki.com/ffxi/RNG)/[BST](https://www.bg-wiki.com/ffxi/BST)/[COR](https://www.bg-wiki.com/ffxi/COR)  
+Equippable by: [THF](https://www.bg-wiki.com/ffxi/THF)/[RNG](https://www.bg-wiki.com/ffxi/RNG)/[BST](https://www.bg-wiki.com/ffxi/BST)/[COR](https://www.bg-wiki.com/ffxi/COR) + [DNC](https://www.bg-wiki.com/ffxi/Dancer)  
 
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
