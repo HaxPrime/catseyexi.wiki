@@ -1,6 +1,6 @@
 ---
+![Logo_1](https://user-images.githubusercontent.com/108164867/230698494-f15f6435-4ebb-4ee8-a43a-cf5e0b1223c7.png)
 
-cool picture here
 
 # About
 
