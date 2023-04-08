@@ -33,11 +33,11 @@ Equippable by: [WHM](https://www.bg-wiki.com/ffxi/WHM)/[BRD](https://www.bg-wiki
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||
-|   |   |   |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
-|   |   |   |[Imperial Wootz Ingot](https://www.bg-wiki.com/ffxi/Imperial_Wootz_Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
-|   |   |   |[Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bloodwood_Lumber) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
-|   |   |   |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
-|   |   |   |[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|[Anu's Tiara](https://www.bg-wiki.com/ffxi/Anu%27s_Tiara)   |[Ea's Tiara](https://www.bg-wiki.com/ffxi/Ea%27s_Tiara)   |[Enlil's Tiara](https://www.bg-wiki.com/ffxi/Enlil%27s_Tiara)   |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Marduk's Tiara](https://www.bg-wiki.com/ffxi/Marduk%27s_Tiara)   |
+|[Anu's Doublet](https://www.bg-wiki.com/ffxi/Anu%27s_Doublet)   |[Ea's Doublet](https://www.bg-wiki.com/ffxi/Ea%27s_Doublet)   |[Enlil's Gambison](https://www.bg-wiki.com/ffxi/Enlil%27s_Gambison)   |[Imperial Wootz Ingot](https://www.bg-wiki.com/ffxi/Imperial_Wootz_Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Marduk's Jubbah](https://www.bg-wiki.com/ffxi/Marduk%27s_Jubbah)   |
+|[Anu's Gages](https://www.bg-wiki.com/ffxi/Anu%27s_Gages)   |[Ea's Dastanas](https://www.bg-wiki.com/ffxi/Ea%27s_Dastanas)   |[Enlil's Kolluks](https://www.bg-wiki.com/ffxi/Enlil%27s_Kolluks)   |[Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bloodwood_Lumber) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Marduk's Dastanas](https://www.bg-wiki.com/ffxi/Marduk%27s_Dastanas)   |
+|[Anu's Brais](https://www.bg-wiki.com/ffxi/Anu%27s_Brais)   |[Ea's Brais](https://www.bg-wiki.com/ffxi/Ea%27s_Brais)   |[Enlil's Brayettes](https://www.bg-wiki.com/ffxi/Enlil%27s_Brayettes)   |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Marduk's Shalwar](https://www.bg-wiki.com/ffxi/Marduk%27s_Shalwar)   |
+|[Anu's Gaiters](https://www.bg-wiki.com/ffxi/Anu%27s_Gaiters)   |[Ea's Crackows](https://www.bg-wiki.com/ffxi/Ea%27s_Crackows)   |[Enlil's Crackows](https://www.bg-wiki.com/ffxi/Enlil%27s_Crackows)   |[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Marduk's Crackows](https://www.bg-wiki.com/ffxi/Marduk%27s_Crackows)   |
 
 
 ## Morrigan's Attire
