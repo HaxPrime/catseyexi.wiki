@@ -33,6 +33,13 @@ Equippable by: [WHM](https://www.bg-wiki.com/ffxi/WHM)/[BRD](https://www.bg-wiki
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||
+|   |   |   |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Imperial Wootz Ingot](https://www.bg-wiki.com/ffxi/Imperial_Wootz_Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bloodwood_Lumber) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+
+
 ## Morrigan's Attire
 
 Equippable by: [BLM](https://www.bg-wiki.com/ffxi/BLM)/[RDM](https://www.bg-wiki.com/ffxi/RDM)/[BLU](https://www.bg-wiki.com/ffxi/BLU) + [GEO](https://www.bg-wiki.com/ffxi/Geomancer)
@@ -40,6 +47,11 @@ Equippable by: [BLM](https://www.bg-wiki.com/ffxi/BLM)/[RDM](https://www.bg-wiki
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||
+|   |   |   |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Imperial Wootz Ingot](https://www.bg-wiki.com/ffxi/Imperial_Wootz_Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bloodwood_Lumber) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
 ## Skadi's Attire
 
 Equippable by: [THF](https://www.bg-wiki.com/ffxi/THF)/[RNG](https://www.bg-wiki.com/ffxi/RNG)/[BST](https://www.bg-wiki.com/ffxi/BST)/[COR](https://www.bg-wiki.com/ffxi/COR) + [DNC](https://www.bg-wiki.com/ffxi/Dancer)  
@@ -47,6 +59,11 @@ Equippable by: [THF](https://www.bg-wiki.com/ffxi/THF)/[RNG](https://www.bg-wiki
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||
+|   |   |   |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Imperial Wootz Ingot](https://www.bg-wiki.com/ffxi/Imperial_Wootz_Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bloodwood_Lumber) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
 ## Usukane Armor
 
 Equippable by: [MNK](https://www.bg-wiki.com/ffxi/MNK)/[NIN](https://www.bg-wiki.com/ffxi/NIN)/[SAM](https://www.bg-wiki.com/ffxi/SAM)/[PUP](https://www.bg-wiki.com/ffxi/PUP)  
@@ -54,6 +71,11 @@ Equippable by: [MNK](https://www.bg-wiki.com/ffxi/MNK)/[NIN](https://www.bg-wiki
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||
+|   |   |   |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Imperial Wootz Ingot](https://www.bg-wiki.com/ffxi/Imperial_Wootz_Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bloodwood_Lumber) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|   |   |   |[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
     
  
 
