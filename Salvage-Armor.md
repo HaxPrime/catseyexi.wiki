@@ -8,7 +8,9 @@ Base salvage equipment can be collected and assembled into the final form equipm
 ## Equipment Commission  
 ![image](https://user-images.githubusercontent.com/108164867/230723503-4c710030-f166-49b6-9ce7-76dc97d31064.png)
 
- 
+Ghanraam is a CatsEyeXI NPC located in [Aht Urhgan Whitegate](https://www.bg-wiki.com/ffxi/Aht_Urhgan_Whitegate) (K-10).  
+This NPC will create your final form salvage equipment if you trade him the three base items, crafting material, and imperial currency. Trade all items together at once. See below for the exact requested items Ghanraam needs to commission each equipment.  
+
 ## Ares' Armor
 
 
