@@ -56,3 +56,11 @@ Equippable by: [MNK](https://www.bg-wiki.com/ffxi/MNK)/[NIN](https://www.bg-wiki
 |||||||
     
  
+
+
+
+
+
+
+
+
