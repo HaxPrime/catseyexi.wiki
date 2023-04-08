@@ -71,11 +71,11 @@ Equippable by: [MNK](https://www.bg-wiki.com/ffxi/MNK)/[NIN](https://www.bg-wiki
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |||||||
-|   |   |   |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
-|   |   |   |[Imperial Wootz Ingot](https://www.bg-wiki.com/ffxi/Imperial_Wootz_Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
-|   |   |   |[Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bloodwood_Lumber) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
-|   |   |   |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
-|   |   |   |[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|   |
+|[Hoshikazu Hachimaki](https://www.bg-wiki.com/ffxi/H.kazu_Hachimaki)   |[Tsukikazu Jinpachi](https://www.bg-wiki.com/ffxi/T.kazu_Jinpachi)   |[Hikazu Kabuto](https://www.bg-wiki.com/ffxi/Hikazu_Kabuto)   |[Orichalcum Ingot](https://www.bg-wiki.com/ffxi/Ocl._Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Usukane Somen](https://www.bg-wiki.com/ffxi/Usukane_Somen)   |
+|[Hoshikazu Gi](https://www.bg-wiki.com/ffxi/Hoshikazu_Gi)   |[Tsukikazu Togi](https://www.bg-wiki.com/ffxi/Tsukikazu_Togi)   |[Hikazu Hara-Ate](https://www.bg-wiki.com/ffxi/Hikazu_Hara-Ate)   |[Imperial Wootz Ingot](https://www.bg-wiki.com/ffxi/Imperial_Wootz_Ingot) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Usukane Haramaki](https://www.bg-wiki.com/ffxi/Usukane_Haramaki)   |
+|[Hoshikazu Tekko](https://www.bg-wiki.com/ffxi/Hoshikazu_Tekko)   |[Tsukikazu Gote](https://www.bg-wiki.com/ffxi/Tsukikazu_Gote)   |[Hikazu Gote](https://www.bg-wiki.com/ffxi/Hikazu_Gote)   |[Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bloodwood_Lumber) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Usukane Gote](https://www.bg-wiki.com/ffxi/Usukane_Gote)   |
+|[Hoshikazu Hakama](https://www.bg-wiki.com/ffxi/Hoshikazu_Hakama)   |[Tsukikazu Haidate](https://www.bg-wiki.com/ffxi/Tsukikazu_Haidate)   |[Hikazu Hakama](https://www.bg-wiki.com/ffxi/Hikazu_Hakama)   |[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Usukane Hizayoroi](https://www.bg-wiki.com/ffxi/Usukane_Hizayoroi)   |
+|[Hoshikazu Kyahan](https://www.bg-wiki.com/ffxi/H.kazu_Kyahan)   |[Tsukikazu Sune-Ate](https://www.bg-wiki.com/ffxi/T.kazu_Sune-Ate)   |[Hikazu Sune-Ate](https://www.bg-wiki.com/ffxi/Hikazu_Sune-Ate)   |[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Usukane Sune-Ate](https://www.bg-wiki.com/ffxi/Usukane_Sune-Ate)   |
     
  
 
