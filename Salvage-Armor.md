@@ -3,9 +3,11 @@
 
 
 # About  
-Salvage equipment can be collected from notorious monsters as csu
+Base salvage equipment can be collected and assembled into the final form equipment. The base items ha
 
-## Equipment Commission
+## Equipment Commission  
+![image](https://user-images.githubusercontent.com/108164867/230723503-4c710030-f166-49b6-9ce7-76dc97d31064.png)
+
  
 ## Ares' Armor
 
