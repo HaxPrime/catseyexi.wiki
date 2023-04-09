@@ -13,7 +13,7 @@ Base salvage equipment can be collected and assembled into the final form equipm
 Ghanraam is a CatsEyeXI NPC located in [Aht Urhgan Whitegate](https://www.bg-wiki.com/ffxi/Aht_Urhgan_Whitegate) (K-10).  
 This NPC will create your final form salvage equipment if you trade him the three base items, crafting material, and imperial currency. Trade all items together at once. See below for the exact requested items Ghanraam needs to commission each equipment.  
 
-## Ares' Armor
+### Ares' Armor
 
 
 Equippable by: [WAR](https://www.bg-wiki.com/ffxi/WAR)/[DRK](https://www.bg-wiki.com/ffxi/DRK)/[PLD](https://www.bg-wiki.com/ffxi/PLD)/[DRG](https://www.bg-wiki.com/ffxi/DRG) + [RUN](https://www.bg-wiki.com/ffxi/Rune_Fencer)
@@ -27,7 +27,7 @@ Equippable by: [WAR](https://www.bg-wiki.com/ffxi/WAR)/[DRK](https://www.bg-wiki
 |[Enyo's Cuisses](https://www.bg-wiki.com/ffxi/Enyo%27s_Cuisses)<br/>[<i>Arrapago Reef<i/>](https://www.bg-wiki.com/ffxi/Arrapago_Reef)<br/>[Medusa](https://www.catseyexi.com/index.php?p=monsters&id=16998862) 15%|[Phobos's Cuisses](https://www.bg-wiki.com/ffxi/Phobos%27s_Cuisses)<br><i>[Mamook](https://www.bg-wiki.com/ffxi/Mamook)<i/><br/>[Gulool Ja Ja](https://www.catseyexi.com/index.php?p=monsters&id=17043875) 15%|[Deimos's Cuisses](https://www.bg-wiki.com/ffxi/Deimos%27s_Cuisses)<br/>[<i>Halvung<i/>](https://www.bg-wiki.com/ffxi/Halvung)<br/>[Gurfurlur the Menacing](https://www.catseyexi.com/index.php?p=monsters&id=17031592) 15%|[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Ares' Flanchard](https://www.bg-wiki.com/ffxi/Ares%27_Flanchard)|
 |[Enyo's Leggings](https://www.bg-wiki.com/ffxi/Enyo%27s_Leggings)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Suzaku 10%|[Phobos's Sabatons](https://www.bg-wiki.com/ffxi/Phobos%27s_Sabat.)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Seiryu 10%|[Deimos's Leggings](https://www.bg-wiki.com/ffxi/Deimos%27s_Leggings)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Byakko 10%|[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Ares' Sollerets](https://www.bg-wiki.com/ffxi/Ares%27_Sollerets)|
 
-## Marduk's Attire
+### Marduk's Attire
 Equippable by: [WHM](https://www.bg-wiki.com/ffxi/WHM)/[BRD](https://www.bg-wiki.com/ffxi/BRD)/[SMN](https://www.bg-wiki.com/ffxi/SMN) + [SCH](https://www.bg-wiki.com/ffxi/Scholar)
 
 |**Level 15 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 25 Base<br/>Zone<br/>Monster & Drop Rate**|**Level 35 Base<br/>Zone<br/>Monster & Drop Rate**|**Required Material**|**Imperial Currency**|Reward
@@ -40,7 +40,7 @@ Equippable by: [WHM](https://www.bg-wiki.com/ffxi/WHM)/[BRD](https://www.bg-wiki
 |[Anu's Gaiters](https://www.bg-wiki.com/ffxi/Anu%27s_Gaiters)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Suzaku 10%|[Ea's Crackows](https://www.bg-wiki.com/ffxi/Ea%27s_Crackows)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Seiryu 10%|[Enlil's Crackows](https://www.bg-wiki.com/ffxi/Enlil%27s_Crackows)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Byakko 10%|[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Marduk's Crackows](https://www.bg-wiki.com/ffxi/Marduk%27s_Crackows)   |
 
 
-## Morrigan's Attire
+### Morrigan's Attire
 
 Equippable by: [BLM](https://www.bg-wiki.com/ffxi/BLM)/[RDM](https://www.bg-wiki.com/ffxi/RDM)/[BLU](https://www.bg-wiki.com/ffxi/BLU) + [GEO](https://www.bg-wiki.com/ffxi/Geomancer)
 
@@ -53,7 +53,7 @@ Equippable by: [BLM](https://www.bg-wiki.com/ffxi/BLM)/[RDM](https://www.bg-wiki
 |[Nemain's Slops](https://www.bg-wiki.com/ffxi/Nemain%27s_Slops)<br/>[<i>Arrapago Reef<i/>](https://www.bg-wiki.com/ffxi/Arrapago_Reef)<br/>[Medusa](https://www.catseyexi.com/index.php?p=monsters&id=16998862) 15%|[Bodb's Slops](https://www.bg-wiki.com/ffxi/Bodb%27s_Slops)<br><i>[Mamook](https://www.bg-wiki.com/ffxi/Mamook)<i/><br/>[Gulool Ja Ja](https://www.catseyexi.com/index.php?p=monsters&id=17043875) 15%|[Macha's Slops](https://www.bg-wiki.com/ffxi/Macha%27s_Slops)<br/>[<i>Halvung<i/>](https://www.bg-wiki.com/ffxi/Halvung)<br/>[Gurfurlur the Menacing](https://www.catseyexi.com/index.php?p=monsters&id=17031592) 15%|[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Morrigan's Slops](https://www.bg-wiki.com/ffxi/Morrigan%27s_Slops)   |
 |[Nemain's Sabots](https://www.bg-wiki.com/ffxi/Nemain%27s_Sabots)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Suzaku 10%|[Bodb's Pigaches](https://www.bg-wiki.com/ffxi/Bodb%27s_Pigaches)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Seiryu 10%|[Macha's Pigaches](https://www.bg-wiki.com/ffxi/Macha%27s_Pigaches)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Byakko 10%|[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Morrigan's Pigaches](https://www.bg-wiki.com/ffxi/Morrigan%27s_Pgch.)   |
 
-## Skadi's Attire
+### Skadi's Attire
 
 Equippable by: [THF](https://www.bg-wiki.com/ffxi/THF)/[RNG](https://www.bg-wiki.com/ffxi/RNG)/[BST](https://www.bg-wiki.com/ffxi/BST)/[COR](https://www.bg-wiki.com/ffxi/COR) + [DNC](https://www.bg-wiki.com/ffxi/Dancer)  
 
@@ -65,7 +65,7 @@ Equippable by: [THF](https://www.bg-wiki.com/ffxi/THF)/[RNG](https://www.bg-wiki
 |[Njord's Gloves](https://www.bg-wiki.com/ffxi/Njord%27s_Gloves)<br/>[<i>Dragon's Aery<i/>](https://www.bg-wiki.com/ffxi/Dragon%27s_Aery)<br/>[Nidhogg](https://www.catseyexi.com/index.php?p=monsters&id=17408019) 15%|[Freyr's Gloves](https://www.bg-wiki.com/ffxi/Freyr%27s_Gloves)<br/>[<i>Valley of Sorrows<i/>](https://www.bg-wiki.com/ffxi/Valley_of_Sorrows)<br/>[Aspidochelone](https://www.catseyexi.com/index.php?p=monsters&id=17301538) 15%|[Freya's Gloves](https://www.bg-wiki.com/ffxi/Freya%27s_Gloves)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Genbu 10%|[Bloodwood Lumber](https://www.bg-wiki.com/ffxi/Bloodwood_Lumber) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Skadi's Bazubands](https://www.bg-wiki.com/ffxi/Skadi%27s_Bazubands)   |
 |[Njord's Trousers](https://www.bg-wiki.com/ffxi/Njord%27s_Trousers)<br/>[<i>Arrapago Reef<i/>](https://www.bg-wiki.com/ffxi/Arrapago_Reef)<br/>[Medusa](https://www.catseyexi.com/index.php?p=monsters&id=16998862) 15%|[Freyr's Trousers](https://www.bg-wiki.com/ffxi/Freyr%27s_Trousers)<br><i>[Mamook](https://www.bg-wiki.com/ffxi/Mamook)<i/><br/>[Gulool Ja Ja](https://www.catseyexi.com/index.php?p=monsters&id=17043875) 15%|[Freya's Trousers](https://www.bg-wiki.com/ffxi/Freya%27s_Trousers)<br/>[<i>Halvung<i/>](https://www.bg-wiki.com/ffxi/Halvung)<br/>[Gurfurlur the Menacing](https://www.catseyexi.com/index.php?p=monsters&id=17031592) 15%|[Wamoura Cloth](https://www.bg-wiki.com/ffxi/Wamoura_Cloth) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Skadi's Chausses](https://www.bg-wiki.com/ffxi/Skadi%27s_Chausses)   |
 |[Njord's Ledelsens](https://www.bg-wiki.com/ffxi/Njord%27s_Ledelsens)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Suzaku 10%|[Freyr's Ledelsens](https://www.bg-wiki.com/ffxi/Freyr%27s_Ledelsens)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Seiryu 10%|[Freya's Ledelsens](https://www.bg-wiki.com/ffxi/Freya%27s_Ledelsens)<br/>[<i>Escha - Ru'Aun<i/>](https://www.bg-wiki.com/ffxi/Escha_-_Ru%27Aun)<br/>Escha Byakko 10%|[Marid Leather](https://www.bg-wiki.com/ffxi/Marid_Leather) x6|[Imperial Gold Pieces](https://www.bg-wiki.com/ffxi/Imp._Gold_Piece) x10|[Skadi's Jambeaux](https://www.bg-wiki.com/ffxi/Skadi%27s_Jambeaux)   |
-## Usukane Armor
+### Usukane Armor
 
 Equippable by: [MNK](https://www.bg-wiki.com/ffxi/MNK)/[NIN](https://www.bg-wiki.com/ffxi/NIN)/[SAM](https://www.bg-wiki.com/ffxi/SAM)/[PUP](https://www.bg-wiki.com/ffxi/PUP)  
 
