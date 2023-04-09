@@ -3,7 +3,7 @@
 
 
 # About  
-Base salvage equipment can be collected and assembled into the final form equipment. The base items have been added to high level notorious monsters, check [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops). Additional jobs have been added to equipment sets, see [Custom Changes to Equipment | Spells | Weapons](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Changes-to-Equipment-%7C-Spells-%7C-Weapons).  
+Base salvage equipment can be collected and assembled into the final form equipment. The base items have been added to high level notorious monsters, check [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops). Additional jobs have been added to the equipment sets, see [Custom Changes to Equipment | Spells | Weapons](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Changes-to-Equipment-%7C-Spells-%7C-Weapons).  
 
 **NOTE**: You must use our launcher to see these changes in game.
 
