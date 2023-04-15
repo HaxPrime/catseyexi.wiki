@@ -8,7 +8,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Zone<b/> | <b>Item<b/> | <b>Notes<b/> | 
 |:---:|:---:|:---:| 
 |<!--blank-->|<!--blank-->|<!--blank-->|
-|   |   |   |
+|   |   |<!--example Rate increased-->   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
