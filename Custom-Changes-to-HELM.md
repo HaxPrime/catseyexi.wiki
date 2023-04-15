@@ -6,28 +6,36 @@ This is the documentation for our custom changes to HELM.
 ## Harvesting  
 [Harvesting](https://www.bg-wiki.com/ffxi/Harvesting) changes  
 | <b>Zone<b/> | <b>Item<b/> | <b>Notes<b/> | 
-|:---:  |:-----:|:-----:| 
+|:---:|:---:|:---:| 
+|<!--blank-->|<!--blank-->|<!--blank-->|
+|   |   |   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
 ## Excavation  
 [Excavation](https://www.bg-wiki.com/ffxi/Excavation) changes  
 | <b>Zone<b/> | <b>Item<b/> | <b>Notes<b/> | 
-|:---:  |:-----:|:-----:| 
+|:---:|:---:|:---:| 
+|<!--blank-->|<!--blank-->|<!--blank-->|
+|   |   |   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
 ## Logging  
 [Logging](https://www.bg-wiki.com/ffxi/Logging) changes  
 | <b>Zone<b/> | <b>Item<b/> | <b>Notes<b/> | 
-|:---:  |:-----:|:-----:| 
+|:---:|:---:|:---:| 
+|<!--blank-->|<!--blank-->|<!--blank-->|
+|   |   |   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
 ## Mining  
 [Mining](https://www.bg-wiki.com/ffxi/Mining) changes  
 | <b>Zone<b/> | <b>Item<b/> | <b>Notes<b/> | 
-|:---:  |:-----:|:-----:| 
+|:---:|:---:|:---:| 
+|<!--blank-->|<!--blank-->|<!--blank-->|
+|   |   |   |
 |   |   |   |
 |   |   |   |
 |   |   |   |
