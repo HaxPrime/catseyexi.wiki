@@ -80,9 +80,9 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|Dark Ore | Very rar |
-|Darksteel |Ore  Rar |
-|Earth Ore |Very rar |
+|Dark Ore | Very rare |
+|Darksteel |Ore  Rare |
+|Earth Ore |Very rare |
 |Fire Ore |Very rare |
 |Gold Ore  |Rare|
 |Ice Ore Very| rare|
