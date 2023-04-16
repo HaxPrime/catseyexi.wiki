@@ -110,7 +110,6 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
 |[Adaman Ore](https://www.bg-wiki.com/ffxi/Adaman_Ore)      |
-|Colored Rock    |
 |[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)        |
 |[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore) Ore   |
 |[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)       |
@@ -144,9 +143,9 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|Aluminum Ore  |Rare  |
+|[Aluminum Ore](https://www.bg-wiki.com/ffxi/Aluminum_Ore)  |Rare  |
 |[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |Very rare|
-|[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore) Ore |Rare  |
+|[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore) |Rare  |
 |[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |Very rare|
 |[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |Very rare|
 |[Gold Ore](https://www.bg-wiki.com/ffxi/Gold_Ore)      |Very rare|
