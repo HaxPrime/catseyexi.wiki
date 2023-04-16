@@ -77,7 +77,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 ## Mining  
 [Mining](https://www.bg-wiki.com/ffxi/Mining) changes.
 
-### Gusgen Mines
+### [Gusgen Mines](https://www.bg-wiki.com/ffxi/Gusgen_Mines)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
@@ -91,7 +91,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Light Ore      |
 |Dark Ore       |
 
-### Halvung
+### [Halvung](https://www.bg-wiki.com/ffxi/Halvung)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
@@ -106,7 +106,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore    |
 |Wind Ore     |
 
-### Ifrit's Cauldron
+### [Ifrit's Cauldron](https://www.bg-wiki.com/ffxi/Ifrit%27s_Cauldron)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
@@ -124,7 +124,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore       |
 |Wind Ore        |
 
-### Mount Zhayolm
+### [Mount Zhayolm](https://www.bg-wiki.com/ffxi/Mount_Zhayolm)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
@@ -140,7 +140,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore     |
 |Wind Ore      |
 
-### Newton Movalpolas
+### [Newton Movalpolos](https://www.bg-wiki.com/ffxi/Newton_Movalpolos)
 
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
@@ -158,7 +158,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore     |Very rare|
 |Wind Ore      |Very rare|
 
-### North Gustaberg (S)
+### [North Gustaberg (S)](https://www.bg-wiki.com/ffxi/North_Gustaberg_(S))
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
@@ -171,7 +171,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore     |
 |Wind Ore      |
 
-### Oldton Movalpolos
+### [Oldton Movalpolos](https://www.bg-wiki.com/ffxi/Oldton_Movalpolos)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
@@ -188,7 +188,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore |Very rare|
 |Wind Ore  |Very rare|
 
-### Palborough Mines
+### [Palborough Mines](https://www.bg-wiki.com/ffxi/Palborough_Mines)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
@@ -203,7 +203,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 
 
 
-### Yughott Grotto
+### [Yughott Grotto](https://www.bg-wiki.com/ffxi/Yughott_Grotto)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
@@ -219,7 +219,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 
 
 
-### Zeruhn Mines
+### [Zeruhn Mines](https://www.bg-wiki.com/ffxi/Zeruhn_Mines)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
