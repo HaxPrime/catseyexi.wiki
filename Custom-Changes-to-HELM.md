@@ -110,3 +110,120 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Mythril Ore   |Rare  |
 |Water Ore     |Very rare|
 |Wind Ore      |Very rare|
+
+### Mount Zhayolm
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Adaman Ore    |
+|Dark Ore      |
+|Demon Horn    |
+|Earth Ore     |
+|Fire Ore      |
+|Ice Ore       |
+|Khroma Ore    |
+|Lightning Ore |
+|Light Ore     |
+|Water Ore     |
+|Wind Ore      |
+
+### Halvung
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Dark Ore     |
+|Earth Ore    |
+|Fire Ore     |
+|Ice Ore      |
+|Khroma Ore   |
+|Lightning Ore|
+|Light Ore    |
+|Luminium Ore |
+|Water Ore    |
+|Wind Ore     |
+
+### North Gustaberg [S]
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Dark Ore      |
+|Earth Ore     |
+|Fire Ore      |
+|Ice Ore       |
+|Lightning Ore |
+|Light Ore     |
+|Water Ore     |
+|Wind Ore      |
+
+### Yughott Grotto
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Dark Ore      |
+|Earth Ore     |
+|Fire Ore      |
+|Gold Ore      |
+|Ice Ore       |
+|Lightning Ore |
+|Light Ore     |
+|Water Ore     |
+|Wind Ore      |
+
+### Palborough Mines
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Dark Ore       |
+|Earth Ore      |
+|Fire Ore       |
+|Ice Ore        |
+|Lightning Ore  |
+|Light Ore      |
+|Water Ore      |
+|Wind Ore       |
+
+### Zeruhn Mines
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Dark Ore       |
+|Darksteel Ore  |
+|Earth Ore      |
+|Fire Ore       |
+|Ice Ore        |
+|Lightning Ore  |
+|Light Ore      |
+|Water Ore      |
+|Wind Ore       |
+
+### Gusgen Mines
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Gold Ore       |
+|Fire Ore       |
+|Ice Ore        |
+|Wind Ore       |
+|Earth Ore      |
+|Lightning Ore  |
+|Water Ore      |
+|Light Ore      |
+|Dark Ore       |
+
+### Ifrit's Cauldron
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Adaman Ore      |
+|Colored Rock    |
+|Dark Ore        |
+|Darksteel Ore   |
+|Earth Ore       |
+|Fire Ore        |
+|Ice Ore         |
+|Khroma Ore      |
+|Lightning Ore   |
+|Light Ore       |
+|Orichalcum Ore  |
+|Water Ore       |
+|Wind Ore        |
