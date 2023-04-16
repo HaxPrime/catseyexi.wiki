@@ -81,62 +81,62 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
 |[Gold Ore](https://www.bg-wiki.com/ffxi/Gold_Ore)       |
-|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)      |
-|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)        |
-|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)       |
-|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)      |
-|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)  |
-|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)       |
-|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)      |
-|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)       |
+|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)      |Very rare|
+|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)        |Very rare|
+|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)       |Very rare|
+|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)      |Very rare|
+|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)  |Very rare|
+|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)       |Very rare|
+|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)      |Very rare|
+|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)       |Very rare|
 
 ### [Halvung](https://www.bg-wiki.com/ffxi/Halvung)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)     |
-|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)    |
-|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)    |
-|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)      |
+|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)     |Very rare|
+|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)    |Very rare|
+|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)    |Very rare|
+|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)      |Very rare|
 |[Khroma Ore](https://www.bg-wiki.com/ffxi/Khroma_Ore)   |
-|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)|
-|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)    |
+|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)|Very rare|
+|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)    |Very rare|
 |[Luminium Ore](https://www.bg-wiki.com/ffxi/Luminium_Ore) |
-|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)     |
-|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)     |
+|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)     |Very rare|
+|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)     |Very rare|
 
 ### [Ifrit's Cauldron](https://www.bg-wiki.com/ffxi/Ifrit%27s_Cauldron)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
 |[Adaman Ore](https://www.bg-wiki.com/ffxi/Adaman_Ore)      |
-|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)        |
+|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)        |Very rare|
 |[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore) Ore   |
-|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)       |
-|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)       |
-|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)         |
+|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)       |Very rare|
+|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)       |Very rare|
+|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)         |Very rare|
 |[Khroma Ore](https://www.bg-wiki.com/ffxi/Khroma_Ore)      |
-|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)   |
-|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)       |
+|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)   |Very rare|
+|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)       |Very rare|
 |[Orichalcum Ore](https://www.bg-wiki.com/ffxi/Demon_Horn)  |
-|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)        |
-|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)        |
+|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)        |Very rare|
+|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)        |Very rare|
 
 ### [Mount Zhayolm](https://www.bg-wiki.com/ffxi/Mount_Zhayolm)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
 |[Adaman Ore](https://www.bg-wiki.com/ffxi/Adaman_Ore)    |
-|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |
+|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |Very rare|
 |[Demon Horn](https://www.bg-wiki.com/ffxi/Demon_Horn)    |
-|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |
-|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |
-|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |
+|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |Very rare|
+|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |Very rare|
+|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |Very rare|
 |[Khroma Ore](https://www.bg-wiki.com/ffxi/Khroma_Ore)    |
-|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore) |
-|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)     |
-|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |
-|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)      |
+|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore) |Very rare|
+|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)     |Very rare|
+|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |Very rare|
+|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)      |Very rare|
 
 ### [Newton Movalpolos](https://www.bg-wiki.com/ffxi/Newton_Movalpolos)
 
@@ -160,14 +160,14 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |
-|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |
-|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |
-|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |
-|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore) |
-|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)     |
-|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |
-|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)      |
+|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |Very rare|
+|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |Very rare|
+|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |Very rare|
+|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |Very rare|
+|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore) |Very rare|
+|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)     |Very rare|
+|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |Very rare|
+|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)      |Very rare|
 
 ### [Oldton Movalpolos](https://www.bg-wiki.com/ffxi/Oldton_Movalpolos)
 | <b>Item<b/> |<b>Rarity<b/> | 
@@ -190,14 +190,14 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)       |
-|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)      |
-|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)      |
-|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)        |
-|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)  |
-|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)      |
-|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)       |
-|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)       |
+|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)       |Very rare|
+|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)      |Very rare|
+|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)      |Very rare|
+|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)        |Very rare|
+|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)  |Very rare|
+|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)      |Very rare|
+|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)       |Very rare|
+|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)       |Very rare|
 
 
 
@@ -205,15 +205,15 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |
-|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |
-|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |
-|[Gold Ore ](https://www.bg-wiki.com/ffxi/Gold_Ore)     |
-|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |
-|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore) |
-|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)     |
-|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |
-|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)      |
+|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |Very rare|
+|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |Very rare|
+|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |Very rare|
+|[Gold Ore ](https://www.bg-wiki.com/ffxi/Gold_Ore)     |Rare|
+|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |Very rare|
+|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore) |Very rare|
+|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)     |Very rare|
+|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |Very rare|
+|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)      |Very rare|
 
 
 
@@ -221,15 +221,15 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |
-|[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore)  |
-|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |
-|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |
-|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |
-|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore) |
-|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)     |
-|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |
-|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)      |
+|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |Very rare|
+|[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore)  |Rare|
+|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |Very rare|
+|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |Very rare|
+|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |Very rare|
+|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore) |Very rare|
+|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)     |Very rare|
+|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |Very rare|
+|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)      |Very rare|
 
 
 
