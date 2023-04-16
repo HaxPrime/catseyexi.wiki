@@ -93,3 +93,20 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore |Very rare|
 |Wind Ore  |Very rare|
 
+### Newton Movalpolas
+
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Aluminum Ore  |Rare  |
+|Dark Ore      |Very rare|
+|Darksteel Ore |Rare  |
+|Earth Ore     |Very rare|
+|Fire Ore      |Very rare|
+|Gold Ore      |Very rare|
+|Ice Ore       |Very rare|
+|Lightning Ore |Very rare|
+|Light Ore     |Very rare|
+|Mythril Ore   |Rare  |
+|Water Ore     |Very rare|
+|Wind Ore      |Very rare|
