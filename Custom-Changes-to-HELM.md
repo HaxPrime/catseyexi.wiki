@@ -5,11 +5,8 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
  Only items that have been modified or added will be listed below. All other [HELM](https://www.bg-wiki.com/ffxi/Category:Gathering) results will follow [BG Wiki](https://www.bg-wiki.com/ffxi/Main_Page). 
 
 ## Harvesting  
- <details><summary> Harvesting </summary> 
-                               
 
-
-
+                              
 [Harvesting](https://www.bg-wiki.com/ffxi/Harvesting)  changes.
 ### [Bhaflau Thickets](https://www.bg-wiki.com/ffxi/Bhaflau_Thickets)
 | <b>Item<b/> |<b>Rarity<b/> | 
@@ -37,7 +34,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |<!--blank-->|<!--blank-->|
 |[Agaricus](https://www.bg-wiki.com/ffxi/Agaricus)  | Uncommon|
 
-</details>
+
 
 
 <!--## Excavation  
