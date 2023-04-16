@@ -74,4 +74,22 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |[Kitron](https://www.bg-wiki.com/ffxi/Kitron)|Common|
 
 ## Mining  
-[Mining](https://www.bg-wiki.com/ffxi/Mining) changes  
+[Mining](https://www.bg-wiki.com/ffxi/Mining) changes.
+
+### Oldton Movalpolos
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|Dark Ore | Very rar |
+|Darksteel |Ore  Rar |
+|Earth Ore |Very rar |
+|Fire Ore |Very rare |
+|Gold Ore  |Rare|
+|Ice Ore Very| rare|
+|Lightning Ore| Very rare|
+|Light Ore |Very rare|
+|Mythril Ore | Rare  |
+|Platinum Ore |Rare  |
+|Water Ore |Very rare|
+|Wind Ore  |Very rare|
+
