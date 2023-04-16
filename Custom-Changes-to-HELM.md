@@ -191,25 +191,18 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore |Very rare|
 |Wind Ore  |Very rare|
 
-
-
-### Mount Zhayolm
+### Palborough Mines
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|Adaman Ore    |
-|Dark Ore      |
-|Demon Horn    |
-|Earth Ore     |
-|Fire Ore      |
-|Ice Ore       |
-|Khroma Ore    |
-|Lightning Ore |
-|Light Ore     |
-|Water Ore     |
-|Wind Ore      |
-
-
+|Dark Ore       |
+|Earth Ore      |
+|Fire Ore       |
+|Ice Ore        |
+|Lightning Ore  |
+|Light Ore      |
+|Water Ore      |
+|Wind Ore       |
 
 
 
@@ -227,18 +220,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore     |
 |Wind Ore      |
 
-### Palborough Mines
-| <b>Item<b/> |<b>Rarity<b/> | 
-|:---:|:---:| 
-|<!--blank-->|<!--blank-->|
-|Dark Ore       |
-|Earth Ore      |
-|Fire Ore       |
-|Ice Ore        |
-|Lightning Ore  |
-|Light Ore      |
-|Water Ore      |
-|Wind Ore       |
+
 
 ### Zeruhn Mines
 | <b>Item<b/> |<b>Rarity<b/> | 
