@@ -85,7 +85,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Earth Ore |Very rare |
 |Fire Ore |Very rare |
 |Gold Ore  |Rare|
-|Ice Ore Very| rare|
+|Ice Ore |Very rare|
 |Lightning Ore| Very rare|
 |Light Ore |Very rare|
 |Mythril Ore | Rare  |
