@@ -174,7 +174,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
 |[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore) | Very rare |
-|[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore) |Ore  Rare |
+|[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore) |Rare |
 |[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore) |Very rare |
 |[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)|Very rare |
 |[Gold Ore](https://www.bg-wiki.com/ffxi/Gold_Ore)  |Rare|
