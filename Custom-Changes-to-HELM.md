@@ -36,18 +36,42 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 
 
 
-## Excavation  
-[Excavation](https://www.bg-wiki.com/ffxi/Excavation) changes 
+<!--## Excavation  
+[Excavation](https://www.bg-wiki.com/ffxi/Excavation) changes.  
+
+### Zone
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+
+-->
 
 ## Logging  
-[Logging](https://www.bg-wiki.com/ffxi/Logging) changes  
-| <b>Zone<b/> | <b>Item<b/> | <b>Notes<b/> | 
-|:---:|:---:|:---:| 
-|<!--blank-->|<!--blank-->|<!--blank-->|
-| [East Ronfaure (S)](https://www.bg-wiki.com/ffxi/East_Ronfaure_(S))  |[Jacaranda Log](https://www.bg-wiki.com/ffxi/Jacaranda_Log)   | Rarity decreased    |
-|  [East Ronfaure (S)](https://www.bg-wiki.com/ffxi/East_Ronfaure_(S)) | [Persikos](https://www.bg-wiki.com/ffxi/Persikos)       | Custom results, common rarity|
-| [Jugner Forest (S)](https://www.bg-wiki.com/ffxi/Jugner_Forest_(S))   | [Jacaranda Log](https://www.bg-wiki.com/ffxi/Jacaranda_Log) | Rarity decreased   |
-|[Yhoator Jungle](https://www.bg-wiki.com/ffxi/Yhoator_Jungle)| [Kitron](https://www.bg-wiki.com/ffxi/Kitron)| Custom results, common rarity|
-|[Yuhtunga Jungle](https://www.bg-wiki.com/ffxi/Yuhtunga_Jungle)| [Kitron](https://www.bg-wiki.com/ffxi/Kitron)|Custom results, common rarity|
+[Logging](https://www.bg-wiki.com/ffxi/Logging) changes.  
+
+### [East Ronfaure (S)](https://www.bg-wiki.com/ffxi/East_Ronfaure_(S))
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|[Jacaranda Log](https://www.bg-wiki.com/ffxi/Jacaranda_Log)| Uncommon|
+|[Persikos](https://www.bg-wiki.com/ffxi/Persikos) | Common|
+
+### [Jugner Forest (S)](https://www.bg-wiki.com/ffxi/Jugner_Forest_(S))
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|[Jacaranda Log](https://www.bg-wiki.com/ffxi/Jacaranda_Log)| uncommon|
+
+### [Yhoator Jungle](https://www.bg-wiki.com/ffxi/Yhoator_Jungle)
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|[Kitron](https://www.bg-wiki.com/ffxi/Kitron)|Common|
+
+### [Yuhtunga Jungle](https://www.bg-wiki.com/ffxi/Yuhtunga_Jungle)
+| <b>Item<b/> |<b>Rarity<b/> | 
+|:---:|:---:| 
+|<!--blank-->|<!--blank-->|
+|[Kitron](https://www.bg-wiki.com/ffxi/Kitron)|Common|
+
 ## Mining  
 [Mining](https://www.bg-wiki.com/ffxi/Mining) changes  
