@@ -146,7 +146,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |Water Ore    |
 |Wind Ore     |
 
-### North Gustaberg [S]
+### North Gustaberg (S)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
