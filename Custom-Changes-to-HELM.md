@@ -4,37 +4,38 @@
 This is the documentation for our custom changes to [HELM](https://www.bg-wiki.com/ffxi/Category:Gathering).  
  Only items that have been modified or added will be listed below. All other [HELM](https://www.bg-wiki.com/ffxi/Category:Gathering) results will follow [BG Wiki](https://www.bg-wiki.com/ffxi/Main_Page). 
 
-## [Harvesting](https://www.bg-wiki.com/ffxi/Harvesting) 
-
+## Harvesting  
+ 
+[Harvesting](https://www.bg-wiki.com/ffxi/Harvesting)  changes.
 ### [Bhaflau Thickets](https://www.bg-wiki.com/ffxi/Bhaflau_Thickets)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
+|<!--blank-->|<!--blank-->|
 |[Felicifruit](https://www.bg-wiki.com/ffxi/Felicifruit)| Rare|
+|[Kitron](https://www.bg-wiki.com/ffxi/Kitron)| Uncommon|
 
 ### [Wajoam Woodlands](https://www.bg-wiki.com/ffxi/Wajaom_Woodlands)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
+|<!--blank-->|<!--blank-->|
 |[Felicifruit](https://www.bg-wiki.com/ffxi/Felicifruit)| Rare|
+|[Kitron](https://www.bg-wiki.com/ffxi/Kitron)| Uncommon|
 
 ### [Yhoator Jungle](https://www.bg-wiki.com/ffxi/Yhoator_Jungle) 
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
+|<!--blank-->|<!--blank-->|
 |[Agaricus](https://www.bg-wiki.com/ffxi/Agaricus)  | Uncommon|
 
 ### [Yuhtunga Jungle](https://www.bg-wiki.com/ffxi/Yuhtunga_Jungle)
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
+|<!--blank-->|<!--blank-->|
 |[Agaricus](https://www.bg-wiki.com/ffxi/Agaricus)  | Uncommon|
 
 
 
-| <b>Zone<b/> | <b>Item<b/> | <b>Notes<b/> | 
-|:---:|:---:|:---:| 
-|<!--blank-->|<!--blank-->|<!--blank-->|
-| [Bhaflau Thickets](https://www.bg-wiki.com/ffxi/Bhaflau_Thickets)  |[Felicifruit](https://www.bg-wiki.com/ffxi/Felicifruit)|Custom results, rare result  |
-| [Wajoam Woodlands](https://www.bg-wiki.com/ffxi/Wajaom_Woodlands)  | [Felicifruit](https://www.bg-wiki.com/ffxi/Felicifruit) | Custom results, rare result  |
-|[Yhoator Jungle](https://www.bg-wiki.com/ffxi/Yhoator_Jungle)   | [Agaricus](https://www.bg-wiki.com/ffxi/Agaricus)  | Custom results, semi-rare result  |
-|[Yuhtunga Jungle](https://www.bg-wiki.com/ffxi/Yuhtunga_Jungle)   |[ Agaricus](https://www.bg-wiki.com/ffxi/Agaricus)  | Custom results, semi-rare result  |
+
 ## Excavation  
 [Excavation](https://www.bg-wiki.com/ffxi/Excavation) changes 
 
