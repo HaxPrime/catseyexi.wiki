@@ -80,7 +80,7 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|[Gold Ore](https://www.bg-wiki.com/ffxi/Gold_Ore)       |
+|[Gold Ore](https://www.bg-wiki.com/ffxi/Gold_Ore)       |Uncommon|
 |[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)      |Very rare|
 |[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)        |Very rare|
 |[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)       |Very rare|
@@ -98,10 +98,10 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 |[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)    |Very rare|
 |[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)    |Very rare|
 |[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)      |Very rare|
-|[Khroma Ore](https://www.bg-wiki.com/ffxi/Khroma_Ore)   |
+|[Khroma Ore](https://www.bg-wiki.com/ffxi/Khroma_Ore)   |Uncommon|
 |[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)|Very rare|
 |[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)    |Very rare|
-|[Luminium Ore](https://www.bg-wiki.com/ffxi/Luminium_Ore) |
+|[Luminium Ore](https://www.bg-wiki.com/ffxi/Luminium_Ore) |Uncommon|
 |[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)     |Very rare|
 |[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)     |Very rare|
 
@@ -109,16 +109,16 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|[Adaman Ore](https://www.bg-wiki.com/ffxi/Adaman_Ore)      |
+|[Adaman Ore](https://www.bg-wiki.com/ffxi/Adaman_Ore)      |Uncommon|
 |[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)        |Very rare|
 |[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore) Ore   |
 |[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)       |Very rare|
 |[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)       |Very rare|
 |[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)         |Very rare|
-|[Khroma Ore](https://www.bg-wiki.com/ffxi/Khroma_Ore)      |
+|[Khroma Ore](https://www.bg-wiki.com/ffxi/Khroma_Ore)      |Uncommon|
 |[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)   |Very rare|
 |[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)       |Very rare|
-|[Orichalcum Ore](https://www.bg-wiki.com/ffxi/Demon_Horn)  |
+|[Orichalcum Ore](https://www.bg-wiki.com/ffxi/Demon_Horn)  |Uncommon|
 |[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)        |Very rare|
 |[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)        |Very rare|
 
@@ -126,13 +126,13 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|[Adaman Ore](https://www.bg-wiki.com/ffxi/Adaman_Ore)    |
+|[Adaman Ore](https://www.bg-wiki.com/ffxi/Adaman_Ore)    |Uncommon|
 |[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)      |Very rare|
-|[Demon Horn](https://www.bg-wiki.com/ffxi/Demon_Horn)    |
+|[Demon Horn](https://www.bg-wiki.com/ffxi/Demon_Horn)    |Uncommon|
 |[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |Very rare|
 |[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)     |Very rare|
 |[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |Very rare|
-|[Khroma Ore](https://www.bg-wiki.com/ffxi/Khroma_Ore)    |
+|[Khroma Ore](https://www.bg-wiki.com/ffxi/Khroma_Ore)    |Uncommon|
 |[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore) |Very rare|
 |[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)     |Very rare|
 |[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |Very rare|
