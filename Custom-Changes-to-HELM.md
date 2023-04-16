@@ -5,7 +5,6 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
  Only items that have been modified or added will be listed below. All other [HELM](https://www.bg-wiki.com/ffxi/Category:Gathering) results will follow [BG Wiki](https://www.bg-wiki.com/ffxi/Main_Page). 
 
 ## Harvesting  
-
                               
 [Harvesting](https://www.bg-wiki.com/ffxi/Harvesting)  changes.
 ### [Bhaflau Thickets](https://www.bg-wiki.com/ffxi/Bhaflau_Thickets)
@@ -223,15 +222,15 @@ This is the documentation for our custom changes to [HELM](https://www.bg-wiki.c
 | <b>Item<b/> |<b>Rarity<b/> | 
 |:---:|:---:| 
 |<!--blank-->|<!--blank-->|
-|Dark Ore       |
-|Darksteel Ore  |
-|Earth Ore      |
-|Fire Ore       |
-|Ice Ore        |
-|Lightning Ore  |
-|Light Ore      |
-|Water Ore      |
-|Wind Ore       |
+|[Dark Ore](https://www.bg-wiki.com/ffxi/Dark_Ore)       |
+|[Darksteel Ore](https://www.bg-wiki.com/ffxi/Darksteel_Ore)  |
+|[Earth Ore ](https://www.bg-wiki.com/ffxi/Earth_Ore)     |
+|[Fire Ore ](https://www.bg-wiki.com/ffxi/Fire_Ore)      |
+|[Ice Ore ](https://www.bg-wiki.com/ffxi/Ice_Ore)       |
+|[Lightning Ore](https://www.bg-wiki.com/ffxi/Lightning_Ore)  |
+|[Light Ore](https://www.bg-wiki.com/ffxi/Light_Ore)      |
+|[Water Ore](https://www.bg-wiki.com/ffxi/Water_Ore)      |
+|[Wind Ore](https://www.bg-wiki.com/ffxi/Wind_Ore)       |
 
 
 
