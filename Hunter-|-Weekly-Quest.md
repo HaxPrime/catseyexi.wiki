@@ -7,21 +7,21 @@ The objective is to defeat a powerful notorious monster and obtain the title. Th
 |<b>Enemy<b/>|<b>Title<b/>|
 |:---:|:---:|  
 |<!--blank-->|<!--blank-->|
-|Aspidochelone     | `Aspidochelone Sinker`     |
-|Cerberus          | `Cerberus Muzzler`     |
-|Dynamis Lord      |`Lifter of Shadows`      |
-|Hydra             | `Hydra Headhunter`     |
-|Jormungand        | `World Serpent Slayer`     |
-|Khimaira          | `Khimaira Carver`     |
-|King Behemoth     | `Behemoth Dethroner`     |
-|King Vinegarroon  |`Vinegar Evaporator`      |
-|Kirin             |   `Kirin Captivator`   |
-|Nidhogg           | `Nidhogg Slayer`     |
-|Oupire            | `Oupire Impaler`     |
-|Proto-Omega       | `Apollyon Ravager`     |
-|Proto-Ultima      | `Temenos Liberator`     |
-|Tiamat            | `Tiamat Trouncer`     |
-|Vrtra             | `Vrtra Vanquisher`     |
+|[Aspidochelone](https://www.bg-wiki.com/ffxi/Aspidochelone)     | `Aspidochelone Sinker`     |
+|[Cerberus](https://www.bg-wiki.com/ffxi/Category:Cerberus)          | `Cerberus Muzzler`     |
+|[Dynamis Lord](https://www.bg-wiki.com/ffxi/Dynamis_Lord)      |`Lifter of Shadows`      |
+|[Hydra](https://www.bg-wiki.com/ffxi/Category:Hydra)             | `Hydra Headhunter`     |
+|[Jormungand](https://www.bg-wiki.com/ffxi/Jormungand)        | `World Serpent Slayer`     |
+|[Khimaira](https://www.bg-wiki.com/ffxi/Khimaira)          | `Khimaira Carver`     |
+|[King Behemoth](https://www.bg-wiki.com/ffxi/King_Behemoth)     | `Behemoth Dethroner`     |
+|[King Vinegarroon](https://www.bg-wiki.com/ffxi/King_Vinegarroon)  |`Vinegar Evaporator`      |
+|[Kirin](https://www.bg-wiki.com/ffxi/Kirin)             |   `Kirin Captivator`   |
+|[Nidhogg](https://www.bg-wiki.com/ffxi/Nidhogg)           | `Nidhogg Slayer`     |
+|[Oupire](https://www.bg-wiki.com/ffxi/Oupire)            | `Oupire Impaler`     |
+|[Proto-Omega](https://www.bg-wiki.com/ffxi/Proto-Omega)       | `Apollyon Ravager`     |
+|[Proto-Ultima](https://www.bg-wiki.com/ffxi/Proto-Ultima)      | `Temenos Liberator`     |
+|[Tiamat](https://www.bg-wiki.com/ffxi/Tiamat)            | `Tiamat Trouncer`     |
+|[Vrtra](https://www.bg-wiki.com/ffxi/Vrtra)             | `Vrtra Vanquisher`     |
 
 ### Rewards  
 |<b>Item<b/>|<b>Amount<b/>|
