@@ -28,55 +28,55 @@ The objective is to defeat a powerful notorious monster and obtain the title. Th
 |:---:|:---:|  
 |<!--blank-->|<!--blank-->|
 |Ancient Beastcoin       | 1 ~ 40   |
-|Ancient Lumber          |    |
-|Angel Skin              |    |
-|Aquarian Tatter         |    |
-|Behemoth Leather        |    |
-|Byakko Scrap            |    |
-|Cashmere Cloth          |    |
-|Cerberus Leather        |    |
-|Chunk of Kunwu Ore      |    |
-|Divine Lumber           |    |
-|Dragon Blood            |    |
-|Dragon Meat             |    |
-|Dryadic Tatter          |    |
-|Earthen Tatter          |    |
-|Genbu Scrap             |    |
-|Hadean Tatter           |    |
-|Imperial Tea Leaves     |    |
-|Imperial Wootz Ingot    |    |
-|Jacaranda Lumber        |    |
-|Kapor Log               |    |
-|Lacquer Tree Log        |    |
-|Lungo-Nango Jadeshell   |    |
-|Martial Tatter          |    |
-|Montiont Silverpiece    |    |
-|Neptunal Tatter         |    |
-|Orichalcum Ingot        |    |
-|Petrified Log           |    |
-|Phantasmal Tatter       |    |
-|Seiryu Scrap            |    |
-|Shining Cloth           |    |
-|Siren's Hair            |    |
-|Siren's Macrame         |    |
-|Square Of Galateia      |    |
-|Square of Kejusu Satin  |    |
-|Suzaku Scrap            |    |
-|Teak Log                |    |
-|Wyrmal Tatter           |    |
-|cashmere thread         |    |
-|cashmere wool           |    |
-|damascus_ingot          |    |
-|linen coin purse        |    |
-|nethercant_chain        |    |
-|nethereye_chain         |    |
-|netherfield_chain       |    |
-|netherpact_chain        |    |
-|netherspirit chain      |    |
-|one_hundred_byne_bill   |    |
-|rubber chausses         |    |
-|rubber gloves           |    |
-|rubber soles            |    |
-|rubber_cap              |    |
-|rubber_harness          |    |
-|venomous claw           |    |
+|Ancient Lumber          | 1 ~ 2   |
+|Angel Skin              | 1 ~ 2   |
+|Aquarian Tatter         | 1 ~ 10   |
+|Behemoth Leather        | 1 ~ 2  |
+|Byakko Scrap            | 1 ~ 10   |
+|Cashmere Cloth          | 1 ~ 2   |
+|Cerberus Leather        | 1 ~ 2   |
+|Chunk of Kunwu Ore      | 1 ~ 3   |
+|Divine Lumber           | 1 ~ 2   |
+|Dragon Blood            | 1 ~ 2   |
+|Dragon Meat             |  1 ~ 2  |
+|Dryadic Tatter          |  1 ~ 10  |
+|Earthen Tatter          | 1 ~ 10   |
+|Genbu Scrap             | 1 ~ 10   |
+|Hadean Tatter           | 1 ~ 10   |
+|Imperial Tea Leaves     | 1 ~ 10   |
+|Imperial Wootz Ingot    |  1 ~ 2  |
+|Jacaranda Lumber        |  1 ~ 2  |
+|Kapor Log               | 1 ~ 5   |
+|Lacquer Tree Log        | 1 ~ 2   |
+|Lungo-Nango Jadeshell   | 1 ~ 2   |
+|Martial Tatter          | 1 ~ 10   |
+|Montiont Silverpiece    | 1 ~ 2   |
+|Neptunal Tatter         | 1 ~ 10   |
+|Orichalcum Ingot        |  1 ~ 2  |
+|Petrified Log           |  1 ~ 2  |
+|Phantasmal Tatter       |  1 ~ 10  |
+|Seiryu Scrap            | 1 ~ 10   |
+|Shining Cloth           | 1 ~ 2    |
+|Siren's Hair            | 1 ~ 2    |
+|Siren's Macrame         | 1 ~ 2   |
+|Square Of Galateia      |  1 ~ 2  |
+|Square of Kejusu Satin  | 1    |
+|Suzaku Scrap            | 1 ~ 10   |
+|Teak Log                |  1 ~ 5  |
+|Wyrmal Tatter           | 1 ~ 10   |
+|cashmere thread         | 1 ~ 2   |
+|cashmere wool           |1 ~ 2    |
+|damascus_ingot          | 1 ~ 2   |
+|linen coin purse        | 1 ~ 4   |
+|nethercant_chain        | 1   |
+|nethereye_chain         |  1  |
+|netherfield_chain       |  1  |
+|netherpact_chain        |  1  |
+|netherspirit chain      |  1  |
+|one_hundred_byne_bill   | 1 ~ 2   |
+|rubber chausses         | 1   |
+|rubber gloves           |  1  |
+|rubber soles            |  1  |
+|rubber_cap              | 1   |
+|rubber_harness          | 1   |
+|venomous claw           | 1 ~ 2   |
