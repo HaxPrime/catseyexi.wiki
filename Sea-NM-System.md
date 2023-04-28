@@ -13,6 +13,7 @@ The [Sea endgame area](https://www.bg-wiki.com/ffxi/Category:Sea_NM_System) has 
 
 * Heavily resistant to bind, gravity, lullaby, paralyze, poison, silence, sleep, and stun  
 * Resist thunder based spells  
+* Warrior job
 * High double attack rate  
 * When it uses aerial collision it will immediately follow it up with a second aerial collision  
 * Uses mighty strikes every 90 seconds, starting at 95%HPP or lower  
@@ -25,6 +26,7 @@ The [Sea endgame area](https://www.bg-wiki.com/ffxi/Category:Sea_NM_System) has 
 <img src="https://user-images.githubusercontent.com/108164867/235052230-ccfd867b-6cd3-4277-af57-ab7886fb1d45.png" width="600" height="300">  
 
 * Heavily resistant to bind, gravity, lullaby, paralyze, poison, silence, sleep, and stun  
+* Beastmaster job
 * High double attack rate  
 * Can aoe charm every 4 minutes  
 * Has a 30 minute rage timer  
@@ -35,4 +37,30 @@ The [Sea endgame area](https://www.bg-wiki.com/ffxi/Category:Sea_NM_System) has 
 * Qn'xzomit are level 82 and have 5,000 HP  
 
 ## Jailer of Prudence  
+<img src="https://user-images.githubusercontent.com/108164867/235056251-0465ad35-8521-421b-a6fc-1e8c65cf386f.png" width="600" height="300">  
+
+* Heavily resistant to bind, gravity, lullaby, paralyze, poison, silence, sleep, and stun  
+* Thief job  
+* Has a 30 minute rage timer  
+* Will use perfect dodge every 10% HPP starting at 95% HPP  
+* When one Prudence uses a weapon skill, the other will mimic and also use a weapon skill  
+* Has evasion bonus  
+* Has unique battle mechanics based on it's animation 
+* These alternate every 20 to 45 seconds     
+    * Mouth open animation  
+         * Attack bonus  
+         * Lowered defense  
+         * Triple attack bonus  
+         * Weak to magic damage
+    * Mouth closed animation 
+         * Attack lowered  
+         * Defense bonus  
+         * Triple attack reduced  
+         * Immune to magic damage
+* Has customized drops, see [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops)
+* Each Jailer of Prudence is level 92 and has 50,000 HP  
+
+
+## Jailer of Love  
+
 
