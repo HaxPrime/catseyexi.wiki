@@ -63,4 +63,10 @@ The [Sea endgame area](https://www.bg-wiki.com/ffxi/Category:Sea_NM_System) has 
 
 ## Jailer of Love  
 
+<img src="https://user-images.githubusercontent.com/108164867/235058488-d17d8b03-b015-480a-b603-794e0a84a4b6.png" width="600" height="300">  
+
+* Heavily resistant to bind, gravity, lullaby, paralyze, poison, silence, sleep, and stun  
+* Black mage and summoner job  
+* Has a 2 hour rage timer   
+* 
 
