@@ -7,6 +7,7 @@ On CatsEyeXI players are eligible to receive an item of their choice from a set 
 ## Rules  
 * You may claim <b><u>ONE</b></u> reward per <b><u>PLAYER</b></u>.    
 * You may <b><u>NOT</b></u> claim a reward on more than one character.  
+* Pick your item carefully, there are no exchanges, returns, or do-overs.
 
 :warning: Failure to follow the rules may result in forfeiture of earned rewards or reward eligibility can be revoked.  
 
