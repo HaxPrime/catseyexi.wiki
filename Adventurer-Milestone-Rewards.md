@@ -17,6 +17,10 @@ On CatsEyeXI players are eligible to receive an item of their choice from a set 
 
 ## Existing Players
 ### Current Objective  
+The existing player milestone for the current campaign is to defeat:  
+[Jailer of Love](https://github.com/CatsAndBoats/catseyexi/wiki/Sea-NM-System#jailer-of-love)    
+<b>NOTE:</b> You must be in the alliance that has claim when it dies to receive credit.  
+
 ## Rewards 
 
 ## Future Campaigns  
