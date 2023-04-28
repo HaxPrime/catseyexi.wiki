@@ -1,3 +1,14 @@
-:star2:  
-:sparkles: :star2: :star:
-![image (1)](https://user-images.githubusercontent.com/108164867/235183014-5b1c4585-20e6-4f4f-815d-8f5ccd99d3bb.png)
+---  
+![Logo_1](https://user-images.githubusercontent.com/108164867/235184141-75a9d30b-3d44-45e9-b7cc-e9c3bdfb895b.png)
+
+# About 
+
+## Rules
+
+## New Players  
+
+## Existing Players
+
+## Rewards 
+
+## Future Campaigns  
