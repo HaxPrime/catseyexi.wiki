@@ -16,7 +16,7 @@ On CatsEyeXI players are eligible to receive an item of their choice from a set 
 ## New Players  
 
 ## Existing Players
-
+### Current Objective  
 ## Rewards 
 
 ## Future Campaigns  
