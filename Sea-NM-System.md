@@ -68,5 +68,22 @@ The [Sea endgame area](https://www.bg-wiki.com/ffxi/Category:Sea_NM_System) has 
 * Heavily resistant to bind, gravity, lullaby, paralyze, poison, silence, sleep, and stun  
 * Black mage and summoner job  
 * Has a 2 hour rage timer   
-* 
+* Has evasion bonus   
+* Has additional melee effect of en-paralyze  
+* All enfeeble spells are area of effect  
+* On spawn it is unkillable, it has very high regen and MDEF  
+    * Once you kill 9 Qn'xzomit and 9 Qn'hpemde Jailer of Love will become weakened, lowering it's regen and MDEF
+    * Ruphuabo's do not count towards weaking Jailer of Love  
+* Uses astral flow every 10% HPP starting at 90% HPP and once more at 5% HPP  
+    * Any Qn'xzomit, Qn'hpemde, or Ruphuabo alive will weapon skill during astral flow
+* Can have a maximum of 9 pets out at once  
+* Pets are summoned every 2.5 minutes  
+* Every 2 minutes Jailer of Love will change it's elemental phase  
+    * This is visible by a special animation  
+    * It's spells available change  
+    * Casting the same element it's current on will **CURE** Jailer of Love
+* Has customized drops, see [Custom Treasure Drops](https://github.com/CatsAndBoats/catseyexi/wiki/Custom-Treasure-Drops)
+* Jailer of Love is level 95 and has 125,000 HP  
+* Qn'xzomit, Qn'hpemde, and Ruphuabo are level 82 and have 5,000 HP  
+* Qn'xzomit are ninja job, will cast ninjitsu spells and use mijin gakure    
 
