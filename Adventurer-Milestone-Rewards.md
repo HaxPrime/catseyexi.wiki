@@ -37,7 +37,7 @@ Use the drop down menu for the campaign you qualify for and select your reward.
 ![image](https://user-images.githubusercontent.com/108164867/235276740-5c8e8f01-b5a8-4e6e-9e40-e11e55692baf.png)  
 Click the submit claim button.  
 ![image](https://user-images.githubusercontent.com/108164867/235276827-9baece9f-163d-4805-be41-1cba45155497.png)
-Item distribution is reviewed by staff when available, this is not an immediate process. 
+Item distribution is reviewed by staff when available, this is not an immediate process.   
 If approved your selected item will arrive in your delivery box.   
 
 ### New Players  
