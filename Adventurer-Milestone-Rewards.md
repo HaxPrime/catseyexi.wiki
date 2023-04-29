@@ -26,11 +26,25 @@ The existing player milestone for the current campaign is to defeat:
 [Jailer of Love](https://github.com/CatsAndBoats/catseyexi/wiki/Sea-NM-System#jailer-of-love)    
 <b>NOTE:</b> You must be in the alliance that has claim when it dies to receive credit.  
 
-## Rewards 
+## Rewards  
+
+Once you have completed the required objective visit  
+https://www.catseyexi.com/
+Login with your account credentials.  
+Click account tools and then Milestone Rewards.  
+![image](https://user-images.githubusercontent.com/108164867/235276625-dec16b2e-281e-4654-9aae-8835426bfc53.png)  
+Use the drop down menu for the campaign you qualify for and select your reward.    
+![image](https://user-images.githubusercontent.com/108164867/235276740-5c8e8f01-b5a8-4e6e-9e40-e11e55692baf.png)  
+Click the submit claim button.  
+![image](https://user-images.githubusercontent.com/108164867/235276827-9baece9f-163d-4805-be41-1cba45155497.png)
+Item distribution is reviewed by staff when available, this is not an immediate process. 
+If approved your selected item will arrive in your delivery box.   
+
 ### New Players  
 Click below to view the rewards available for new players.  
 </details>
-<details><summary><b>Adventurer Milestone Rewards for new players.<b/></summary>
+<details><summary><b>Adventurer Milestone Rewards for new players.<b/></summary>  
+
 
 Conqueror  
 Glanzfaust  
@@ -287,5 +301,6 @@ Marduks Jubbah
 Marduks Dastanas  
 Marduks Shalwar  
 Marduks Crackows  
-</details>
+</details>  
+
 ## Future Campaigns  
