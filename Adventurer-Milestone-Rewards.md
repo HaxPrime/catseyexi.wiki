@@ -2,7 +2,7 @@
 ![Logo_1](https://user-images.githubusercontent.com/108164867/235184141-75a9d30b-3d44-45e9-b7cc-e9c3bdfb895b.png)  
 
 # <b><u>ADVENTURER MILESTONE REWARDS CAMPAIGN IS ACTIVE!</b></u>  
-The existing player limited time Adventurer Milestone is active from
+The existing player limited time Adventurer Milestone campaign is active from  
 May 1 2023 to June 30 2023  
 <!-- comment the above out when it's over-->
 # About  
