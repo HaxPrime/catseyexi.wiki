@@ -13,14 +13,17 @@ On CatsEyeXI players are eligible to receive an item of their choice from a set 
 
 :warning: Adventurer Milestone Reward items are subject to change without notice, plan accordingly! Server staff reserve the right to deny a milestone reward for any reason.  
 
-## New Players  
+## New Player Milestone  
+The New player milestone is a static objective and is always active.  
+New players must obtain rank 10 in any nation and at least one job leveled to 75. 
 
-## Existing Players
-### Current Objective  
+## Existing Player Milestone  
 The existing player milestone for the current campaign is to defeat:  
 [Jailer of Love](https://github.com/CatsAndBoats/catseyexi/wiki/Sea-NM-System#jailer-of-love)    
 <b>NOTE:</b> You must be in the alliance that has claim when it dies to receive credit.  
 
 ## Rewards 
+### New Players  
 
+### Existing Players
 ## Future Campaigns  
