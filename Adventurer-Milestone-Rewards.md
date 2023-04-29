@@ -29,10 +29,10 @@ The existing player milestone for the current campaign is to defeat:
 ## Rewards 
 ### New Players  
 Click below to view the rewards available for new players.  
-
+</details>
+<details><summary><b>Adventurer Milestone Rewards for new players.<b/></summary>
 
 Conqueror
---
 Glanzfaust
 Yagrush
 Laevateinn
@@ -155,7 +155,7 @@ Marduks Jubbah
 Marduks Dastanas
 Marduks Shalwar
 Marduks Crackows
-
+</details>
 
 
 ### Existing Players
