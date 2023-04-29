@@ -32,129 +32,129 @@ Click below to view the rewards available for new players.
 </details>
 <details><summary><b>Adventurer Milestone Rewards for new players.<b/></summary>
 
-Conqueror
-Glanzfaust
-Yagrush
-Laevateinn
-Murgleis
-Vajra
-Burtgang
-Liberator
-Aymur
-Carnwenhan
-Gastraphetes
-Kogarasumaru
-Nagi
-Ryunohige
-Nirvana
-Tizona
-Death Penalty
-Kenkonken
-Terpsichore
-Tupsimati
+Conqueror  
+Glanzfaust  
+Yagrush  
+Laevateinn  
+Murgleis  
+Vajra  
+Burtgang  
+Liberator  
+Aymur  
+Carnwenhan  
+Gastraphetes  
+Kogarasumaru  
+Nagi  
+Ryunohige  
+Nirvana  
+Tizona  
+Death Penalty  
+Kenkonken  
+Terpsichore  
+Tupsimati  
+   
+Spharai  
+Mandau  
+Excalibur  
+Ragnarok  
+Guttler  
+Bravura  
+Apocalpyse  
+Gungnir  
+Kikoku  
+Amanomurakumo  
+Mjollnir  
+Claustrum  
+Yoichinoyumi  
+Annihilator  
+Gjallarhorn   
+Aegis  
+   
+Velocious Belt  
+Octave Club  
+Defending Ring  
+   
+Blood Mask  
+Blood Scale Mail  
+Blood Finger Gauntlets  
+Blood Cuisses  
+Blood Greaves   
+Zenith Crown +1  
+Dalmatica +1   
+Zenith Mitts +1   
+Zenith Slacks +1  
+Zenith Pumps +1   
+Shura Zunari Kabuto +1  
+Shura Togi +1   
+Shura Kote +1   
+Shura Haidate +1   
+Shura Sune-ate +1  
+Valkyrie's Hat  
+Valkyrie's Coat  
+Valkyrie's Cuffs  
+Valkyrie's Trews  
+Valkyrie's Clogs  
+Kaiser Schaller  
+Kaiser Cuirass   
+Kaiser Handscuhs  
+Kaiser Diechlings  
+Kaiser Schuhs  
+Hecatomb Cap +1  
+Hecatomb Harness +1  
+Hecatomb Mittens +1  
+Hecatomb Subligar +1  
+Hecatomb Leggings +1  
+Valkyrie's Helm  
+Valkyrie's Breastplate  
+Valkyrie's Gauntlets  
+Valkyrie's Cuishes  
+Valkyrie's Sabatons  
+Armada Celata  
+Armada Hauberk  
+Armada Mufflers  
+Armada Breeches  
+Armada Sollerets  
+   
+Sarissa  
+Majestas  
+Galatyn  
+Concordia  
+Machismo  
  
-Spharai
-Mandau
-Excalibur
-Ragnarok
-Guttler
-Bravura
-Apocalpyse
-Gungnir
-Kikoku
-Amanomurakumo
-Mjollnir
-Claustrum
-Yoichinoyumi
-Annihilator
-Gjallarhorn
-Aegis
- 
-Velocious Belt
-Octave Club
-Defending Ring
- 
-Blood Mask
-Blood Scale Mail
-Blood Finger Gauntlets
-Blood Cuisses
-Blood Greaves 
-Zenith Crown +1
-Dalmatica +1
-Zenith Mitts +1
-Zenith Slacks +1
-Zenith Pumps +1
-Shura Zunari Kabuto +1
-Shura Togi +1
-Shura Kote +1
-Shura Haidate +1
-Shura Sune-ate +1
-Valkyrie's Hat
-Valkyrie's Coat
-Valkyrie's Cuffs
-Valkyrie's Trews
-Valkyrie's Clogs
-Kaiser Schaller
-Kaiser Cuirass
-Kaiser Handscuhs
-Kaiser Diechlings
-Kaiser Schuhs
-Hecatomb Cap +1
-Hecatomb Harness +1
-Hecatomb Mittens +1
-Hecatomb Subligar +1
-Hecatomb Leggings +1
-Valkyrie's Helm
-Valkyrie's Breastplate
-Valkyrie's Gauntlets
-Valkyrie's Cuishes
-Valkyrie's Sabatons
-Armada Celata
-Armada Hauberk
-Armada Mufflers
-Armada Breeches
-Armada Sollerets
- 
-Sarissa
-Majestas
-Galatyn
-Concordia
-Machismo
- 
-Genbu's Kabuto
-Genbu's Shield
-Suzaku's Sune-Ate
-Suzaku's Scythe
-Byakko's Haidate
-Byakko's Axe
-Seiryu's Kote
-Seiryu's Sword
- 
-Morrigan's Coronal
-Morrigan's Robe
-Morrigan's Cuffs
-Morrigan's Slops
-Morrigan's Pigaches
-Ares Mask
-Ares Cuirass
-Ares Gauntlets
-Ares Flanchard
-Ares Sollerets
-Skadis Visor
-Skadis Curie
-Skadis Bazubands
-Skadis Chausses
-Skadis Jambeaux
-Usukane Somen
-Usukane Haramaki
-Usukane Gote
-Usukane Hizayoroi
-Usukane Sune-ate
-Marduks Tiara
-Marduks Jubbah
-Marduks Dastanas
-Marduks Shalwar
-Marduks Crackows
+Genbu's Kabuto  
+Genbu's Shield  
+Suzaku's Sune-Ate  
+Suzaku's Scythe  
+Byakko's Haidate  
+Byakko's Axe  
+Seiryu's Kote  
+Seiryu's Sword  
+   
+Morrigan's Coronal  
+Morrigan's Robe  
+Morrigan's Cuffs  
+Morrigan's Slops  
+Morrigan's Pigaches  
+Ares Mask  
+Ares Cuirass  
+Ares Gauntlets  
+Ares Flanchard  
+Ares Sollerets  
+Skadis Visor  
+Skadis Curie  
+Skadis Bazubands  
+Skadis Chausses  
+Skadis Jambeaux  
+Usukane Somen  
+Usukane Haramaki  
+Usukane Gote  
+Usukane Hizayoroi  
+Usukane Sune-ate  
+Marduks Tiara  
+Marduks Jubbah  
+Marduks Dastanas  
+Marduks Shalwar  
+Marduks Crackows  
 </details>
 
 
