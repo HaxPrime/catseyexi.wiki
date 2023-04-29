@@ -11,7 +11,7 @@ On CatsEyeXI players are eligible to receive an item of their choice from a set 
 * You may <b><u>NOT</b></u> claim a reward on more than one character.  
 * Pick your item carefully, there are no exchanges, returns, or do-overs.
 
-:warning: Failure to follow the rules may result in forfeiture of earned rewards or reward eligibility can be revoked.  
+:warning: Failure to follow the rules may result in forfeiture of earned rewards or reward eligibility may be revoked.  
 
 :warning: Adventurer Milestone Reward items are subject to change without notice, plan accordingly! Server staff reserve the right to deny a milestone reward for any reason.  
 
