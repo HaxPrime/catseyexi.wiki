@@ -1,7 +1,7 @@
 ---  
 ![Logo_1](https://user-images.githubusercontent.com/108164867/235184141-75a9d30b-3d44-45e9-b7cc-e9c3bdfb895b.png)  
 
-# :tada: <b><u>ADVENTURER MILESTONE REWARDS CAMPAIGN IS ACTIVE!</b></u>
+# <b><u>ADVENTURER MILESTONE REWARDS CAMPAIGN IS ACTIVE!</b></u>
 <!-- comment the above out when it's over-->
 # About  
 On CatsEyeXI players are eligible to receive an item of their choice from a set reward list. To participate in the Adventurer Milestone Rewards players must complete objectives, these vary for new or existing players. Rewards for new players are always active. Rewards for existing players are active four times a year for a limited time.    
@@ -78,7 +78,7 @@ Blood Mask
 Blood Scale Mail
 Blood Finger Gauntlets
 Blood Cuisses
-Blood Graves
+Blood Greaves 
 Zenith Crown +1
 Dalmatica +1
 Zenith Mitts +1
