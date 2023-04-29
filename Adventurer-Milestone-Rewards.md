@@ -3,26 +3,27 @@
 
 # <b><u>ADVENTURER MILESTONE REWARDS CAMPAIGN IS ACTIVE!</b></u>  
 The existing player limited time Adventurer Milestone campaign is active from  
-May 1 2023 to June 30 2023  
+May 1st, 2023  to June 30th, 2023   
 <!-- comment the above out when it's over-->
 # About  
-On CatsEyeXI players are eligible to receive an item of their choice from a set reward list. To participate in the Adventurer Milestone Rewards players must complete objectives, these vary for new or existing players. Rewards for new players are always active. Rewards for existing players are active four times a year for a limited time.    
+To participate in the Adventurer Milestone Rewards players must complete objectives.  These objectives vary for new or existing players.  Rewards for new players are always active. Rewards for existing players are active four times a year for a limited time.   
 
 ## Rules  
 * You may claim <b><u>ONE</b></u> reward per <b><u>PLAYER</b></u> per campaign.    
 * You may <b><u>NOT</b></u> claim a reward on more than one character.  
-* Pick your item carefully, there are no exchanges, returns, or do-overs.
+* Pick your item carefully, there are no exchanges, returns, or do-overs.  
+* You may only participate in one Adventurer Milestone campaign per quarter. _example_: New player can claim item, but cannot go and kill existing player objective to get another claim.  
 
 :warning: Failure to follow the rules may result in forfeiture of earned rewards or reward eligibility may be revoked.  
 
-:warning: Adventurer Milestone Reward items are subject to change without notice, plan accordingly! Server staff reserve the right to deny a milestone reward for any reason.  
+:warning: Adventurer Milestone Reward items are subject to change without notice, so plan accordingly!  Server staff reserve the right to deny a milestone reward for any reason.  
 
 ## New Player Milestone  
-The New player milestone is a static objective and is always active.  
+The New Player milestone is a static objective and is always active.  
 New players must obtain rank 10 in any nation and at least one job leveled to 75. 
 
 ## Existing Player Milestone  
-Existing player milestones are limited time events and the objectives change.  
+Existing Player milestones are limited time events and the objectives change.  
 
 The existing player milestone for the current campaign is to defeat:  
 [Jailer of Love](https://github.com/CatsAndBoats/catseyexi/wiki/Sea-NM-System#jailer-of-love)    
@@ -136,7 +137,7 @@ Majestas
 Galatyn  
 Concordia  
 Machismo  
- 
+
 Genbu's Kabuto  
 Genbu's Shield  
 Suzaku's Sune-Ate  
@@ -268,7 +269,7 @@ Majestas
 Galatyn  
 Concordia  
 Machismo  
- 
+  
 Genbu's Kabuto  
 Genbu's Shield  
 Suzaku's Sune-Ate  
