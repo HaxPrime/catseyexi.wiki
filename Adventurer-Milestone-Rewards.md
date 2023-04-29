@@ -7,7 +7,7 @@
 On CatsEyeXI players are eligible to receive an item of their choice from a set reward list. To participate in the Adventurer Milestone Rewards players must complete objectives, these vary for new or existing players. Rewards for new players are always active. Rewards for existing players are active four times a year for a limited time.    
 
 ## Rules  
-* You may claim <b><u>ONE</b></u> reward per <b><u>PLAYER</b></u>.    
+* You may claim <b><u>ONE</b></u> reward per <b><u>PLAYER</b></u> per campaign.    
 * You may <b><u>NOT</b></u> claim a reward on more than one character.  
 * Pick your item carefully, there are no exchanges, returns, or do-overs.
 
