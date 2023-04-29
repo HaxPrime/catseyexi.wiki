@@ -3,7 +3,7 @@
 
 # <b><u>ADVENTURER MILESTONE REWARDS CAMPAIGN IS ACTIVE!</b></u>  
 The existing player limited time Adventurer Milestone is active from
-May 1, 2023 to June 30 2023  
+May 1 2023 to June 30 2023  
 <!-- comment the above out when it's over-->
 # About  
 On CatsEyeXI players are eligible to receive an item of their choice from a set reward list. To participate in the Adventurer Milestone Rewards players must complete objectives, these vary for new or existing players. Rewards for new players are always active. Rewards for existing players are active four times a year for a limited time.    
