@@ -28,10 +28,10 @@ The existing player milestone for the current campaign is to defeat:
 
 ## Rewards  
 
-Once you have completed the required objective visit  
-https://www.catseyexi.com/
-Login with your account credentials.  
-Click account tools and then Milestone Rewards.  
+Once you have completed the required objective visit   
+https://www.catseyexi.com/  
+Login with your account credentials.    
+Click account tools and then Milestone Rewards.    
 ![image](https://user-images.githubusercontent.com/108164867/235276625-dec16b2e-281e-4654-9aae-8835426bfc53.png)  
 Use the drop down menu for the campaign you qualify for and select your reward.    
 ![image](https://user-images.githubusercontent.com/108164867/235276740-5c8e8f01-b5a8-4e6e-9e40-e11e55692baf.png)  
