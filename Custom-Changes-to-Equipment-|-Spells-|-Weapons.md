@@ -79,7 +79,7 @@ Dancer has been added to the Skadi's Attire Set.
 </details>
 <details><summary><b>Geo-Frailty<b/></summary>  
 
-This spell is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
+[Geo-Frailty](https://www.bg-wiki.com/ffxi/Geo-Frailty) is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
 The spell is usable at level 74.
 
 ![image](https://user-images.githubusercontent.com/108164867/224524349-0044b353-aa47-4ebe-b082-e1413cda7653.png)
@@ -87,7 +87,7 @@ The spell is usable at level 74.
 </details>
 <details><summary><b>Geo-Haste<b/></summary>
 
-This spell is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
+[Geo-Haste](https://www.bg-wiki.com/ffxi/Geo-Haste) is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
 The spell is usable at level 74.
 
 ![image](https://user-images.githubusercontent.com/108164867/224524479-a3cea914-b080-404e-bf1d-2ca3ecd71a2c.png)
@@ -95,7 +95,7 @@ The spell is usable at level 74.
 </details>
 <details><summary><b>Indi-Frailty<b/></summary>
 
-This spell is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
+[Indi-Frailty](https://www.bg-wiki.com/ffxi/Indi-Frailty) is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
 The spell is usable at level 74.
 
 ![image](https://user-images.githubusercontent.com/108164867/224524495-9232978a-ef3c-4e7e-93ce-ea2d211ed33d.png)
@@ -103,7 +103,7 @@ The spell is usable at level 74.
 </details>
 <details><summary><b>Indi-Haste<b/></summary>
 
-This spell is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
+[Indi-Haste](https://www.bg-wiki.com/ffxi/Indi-Haste) is awarded directly to your spell list upon completion of the [Geomancer Artifact Armor Quest](https://github.com/CatsAndBoats/catseyexi/wiki/Geomancer-Artifact-Armor-Quest#artifact-5).  
 The spell is usable at level 74.
 
 ![image](https://user-images.githubusercontent.com/108164867/224524506-e3558703-2292-4bee-b5f6-28c30cefe730.png)
@@ -112,10 +112,37 @@ The spell is usable at level 74.
 
 ### Weapons 
 ---  
+<details><summary><b>Joyeuse<b/></summary>
+Blue mage has been added to the Joyeuse.
+
+![image](https://user-images.githubusercontent.com/108164867/235232932-1cc2a2b8-fc28-4190-82fa-f68334ebe80d.png)
+
+
+</details>
+<details><summary><b>Kraken Club<b/></summary>
+Kraken club can not be equipped while Octave Club is also equipped.  
+
+![image](https://user-images.githubusercontent.com/108164867/235044313-9dcb9b40-a5c0-426f-94c3-7778de2aacbb.png)
+
+
+
+</details>
 <details><summary><b>Mercurial Kris<b/></summary>
 Dancer has been added to the Mercurial Kris.  
 
 ![image](https://user-images.githubusercontent.com/108164867/224451465-5f1debae-a80c-4ba8-8370-93151719df6e.png)
+
+
+</details>
+<details><summary><b>Octave Club<b/></summary>
+Octave club can not be equipped while Kraken Club is also equipped.    
+
+No longer has a hidden job divisor.    
+Has the same stats and bonuses as Kraken Club.  
+ 
+![image](https://user-images.githubusercontent.com/108164867/235044723-ceac6aea-a8ee-4dc0-9246-6948b9562581.png)
+
+
 
 
 </details>
