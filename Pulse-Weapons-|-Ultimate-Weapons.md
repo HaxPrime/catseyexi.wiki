@@ -1,6 +1,9 @@
 ### Pulse Weapons 
 ---  
-These weapons have been customized and are extremely powerful. 
+These weapons have been customized and are extremely powerful.  
+Click below to view the changes.
+
+**NOTE**: You must use our launcher to see these changes in game.
 <details><summary><b>Bifrost (Borealis)<b/></summary>
 
 
